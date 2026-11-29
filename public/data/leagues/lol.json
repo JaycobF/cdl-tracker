@@ -1,8 +1,8 @@
 {
  "id": "lol",
- "updated": "2026-11-29T01:56:19.704Z",
+ "updated": "2026-11-29T18:43:04.743Z",
  "upcomingFetched": "2026-11-29T01:56:19.704Z",
- "recentFetched": "2026-11-29T10:05:24.182Z",
+ "recentFetched": "2026-11-29T18:43:04.743Z",
  "matches": [
   {
    "id": "lol-match-115660540726095121",
@@ -1983,9 +1983,9 @@
     "name": "KR迎神隊",
     "short": "kr"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 3,
+   "sb": 1,
+   "status": "completed",
    "event": "Asia Esports Championship 2026",
    "bestOf": 5
   },
@@ -2001,9 +2001,9 @@
     "name": "GONGJI",
     "short": "gongji"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 3,
+   "sb": 1,
+   "status": "completed",
    "event": "Breeze of Glory 2026",
    "bestOf": 5
   },

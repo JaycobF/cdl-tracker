@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29T10:05:24.182Z",
+ "at": "2026-11-29T18:43:04.743Z",
  "leagues": {
   "cdl": {
    "ok": true,
@@ -87,7 +87,15 @@
       ],
       "nested": {
        "vetoOrder": [
-        "[array]"
+        "[array]",
+        "map",
+        "order",
+        "action",
+        "teamId",
+        "teamName",
+        "mapName",
+        "mapNumber",
+        "played"
        ],
        "event": [
         "id",
@@ -115,6 +123,8 @@
         "countryName",
         "countryCode",
         "worldRanking",
+        "alternateLogoUrl",
+        "darkUiLogoUrl",
         "worldRankingStatus",
         "vrsRanking",
         "vrsRankingStatus",
