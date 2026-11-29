@@ -1,27 +1,9 @@
 {
  "id": "cs2",
- "updated": "2026-11-29T01:56:19.704Z",
+ "updated": "2026-11-29T10:05:24.182Z",
  "upcomingFetched": "2026-11-29T01:56:19.704Z",
- "recentFetched": "2026-11-29T01:56:19.704Z",
+ "recentFetched": "2026-11-29T10:05:24.182Z",
  "matches": [
-  {
-   "id": "cs2-match-2400342",
-   "at": "2026-11-13T14:35:00.000Z",
-   "a": {
-    "name": "ex-INOX",
-    "short": "EXINOX"
-   },
-   "b": {
-    "name": "BAKS",
-    "short": "BAKS",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/c925a6d446e66fd050c441c49c45bfc7.webp"
-   },
-   "sa": 0,
-   "sb": 1,
-   "status": "completed",
-   "event": "NODWIN Clutch Series 14",
-   "bestOf": 3
-  },
   {
    "id": "cs2-match-2400247",
    "at": "2026-11-13T14:55:00.000Z",
@@ -6035,6 +6017,25 @@
    "bestOf": 3
   },
   {
+   "id": "cs2-match-2400808",
+   "at": "2026-11-27T15:00:00.000Z",
+   "a": {
+    "name": "Walczaki",
+    "short": "WALCZAKI",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/60d1ef683fdb3e0b77e2d0ecd9da6207.webp"
+   },
+   "b": {
+    "name": "MAYBE",
+    "short": "MAYBE",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/49b90c488c0eeb24498a5a7339174858.webp"
+   },
+   "sa": 0,
+   "sb": 1,
+   "status": "completed",
+   "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+   "bestOf": 3
+  },
+  {
    "id": "cs2-match-2400581",
    "at": "2026-11-27T15:00:24.000Z",
    "a": {
@@ -6070,25 +6071,6 @@
    "sb": 1,
    "status": "completed",
    "event": "Exort Fiesta Series 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400808",
-   "at": "2026-11-27T15:19:21.000Z",
-   "a": {
-    "name": "Walczaki",
-    "short": "WALCZAKI",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/60d1ef683fdb3e0b77e2d0ecd9da6207.webp"
-   },
-   "b": {
-    "name": "MAYBE",
-    "short": "MAYBE",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/49b90c488c0eeb24498a5a7339174858.webp"
-   },
-   "sa": 0,
-   "sb": 1,
-   "status": "completed",
-   "event": "CCT 2026 Europe Series 16 Closed Qualifier",
    "bestOf": 3
   },
   {
@@ -6149,7 +6131,7 @@
   },
   {
    "id": "cs2-match-2400664",
-   "at": "2026-11-27T19:45:30.000Z",
+   "at": "2026-11-27T18:00:00.000Z",
    "a": {
     "name": "Butterfly",
     "short": "BUTTERFL",
@@ -6241,7 +6223,7 @@
   },
   {
    "id": "cs2-match-2400891",
-   "at": "2026-11-28T00:35:47.000Z",
+   "at": "2026-11-27T22:25:00.000Z",
    "a": {
     "name": "ZOTIX",
     "short": "ZOTIX",
@@ -6429,6 +6411,25 @@
    "bestOf": 3
   },
   {
+   "id": "cs2-match-2400900",
+   "at": "2026-11-28T09:00:00.000Z",
+   "a": {
+    "name": "KAMUI",
+    "short": "KAMUI",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/4c072bda0ee9705894394d337189da3f.webp"
+   },
+   "b": {
+    "name": "QUAZAR",
+    "short": "QUAZAR",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/a141128eb0ee5eb6c58900f1ec0106fb.webp"
+   },
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
+   "event": "Exort Fiesta Series 4",
+   "bestOf": 3
+  },
+  {
    "id": "cs2-match-2400591",
    "at": "2026-11-28T09:51:57.000Z",
    "a": {
@@ -6486,25 +6487,6 @@
    "bestOf": 1
   },
   {
-   "id": "cs2-match-2400900",
-   "at": "2026-11-28T11:32:31.000Z",
-   "a": {
-    "name": "KAMUI",
-    "short": "KAMUI",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/4c072bda0ee9705894394d337189da3f.webp"
-   },
-   "b": {
-    "name": "QUAZAR",
-    "short": "QUAZAR",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/a141128eb0ee5eb6c58900f1ec0106fb.webp"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "Exort Fiesta Series 4",
-   "bestOf": 3
-  },
-  {
    "id": "cs2-match-2400593",
    "at": "2026-11-28T11:40:50.000Z",
    "a": {
@@ -6524,6 +6506,25 @@
    "bestOf": 1
   },
   {
+   "id": "cs2-match-2400811",
+   "at": "2026-11-28T12:00:00.000Z",
+   "a": {
+    "name": "Walczaki",
+    "short": "WALCZAKI",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/60d1ef683fdb3e0b77e2d0ecd9da6207.webp"
+   },
+   "b": {
+    "name": "megoshort",
+    "short": "MEGOSHOR",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/4ad5f1da682f1504a4933cc6526b08ed.webp"
+   },
+   "sa": 0,
+   "sb": 1,
+   "status": "completed",
+   "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+   "bestOf": 3
+  },
+  {
    "id": "cs2-match-2400665",
    "at": "2026-11-28T12:08:19.000Z",
    "a": {
@@ -6537,6 +6538,25 @@
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/5edf6ccae4779dc22bb759938f629fa4.webp"
    },
    "sa": 1,
+   "sb": 2,
+   "status": "completed",
+   "event": "CCT 2026 Europe Series 15",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2400666",
+   "at": "2026-11-28T12:20:00.000Z",
+   "a": {
+    "name": "Black Phoenix",
+    "short": "BP",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/a6f93145eb55b104b99305ef3b3ba485.webp"
+   },
+   "b": {
+    "name": "Lunacy",
+    "short": "LUNACY",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/bfbc6dd5ae5abc9b6db84eff3cd5b45a.webp"
+   },
+   "sa": 0,
    "sb": 2,
    "status": "completed",
    "event": "CCT 2026 Europe Series 15",
@@ -6560,25 +6580,6 @@
    "status": "completed",
    "event": "PGL Major Singapore 2026 Stage 2",
    "bestOf": 1
-  },
-  {
-   "id": "cs2-match-2400811",
-   "at": "2026-11-28T12:52:22.000Z",
-   "a": {
-    "name": "Walczaki",
-    "short": "WALCZAKI",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/60d1ef683fdb3e0b77e2d0ecd9da6207.webp"
-   },
-   "b": {
-    "name": "megoshort",
-    "short": "MEGOSHOR",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/4ad5f1da682f1504a4933cc6526b08ed.webp"
-   },
-   "sa": 0,
-   "sb": 1,
-   "status": "completed",
-   "event": "CCT 2026 Europe Series 16 Closed Qualifier",
-   "bestOf": 3
   },
   {
    "id": "cs2-match-2400595",
@@ -6619,25 +6620,6 @@
    "bestOf": 1
   },
   {
-   "id": "cs2-match-2400666",
-   "at": "2026-11-28T13:53:52.000Z",
-   "a": {
-    "name": "Black Phoenix",
-    "short": "BP",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/a6f93145eb55b104b99305ef3b3ba485.webp"
-   },
-   "b": {
-    "name": "Lunacy",
-    "short": "LUNACY",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/bfbc6dd5ae5abc9b6db84eff3cd5b45a.webp"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "CCT 2026 Europe Series 15",
-   "bestOf": 3
-  },
-  {
    "id": "cs2-match-2400597",
    "at": "2026-11-28T14:49:46.000Z",
    "a": {
@@ -6655,6 +6637,42 @@
    "status": "completed",
    "event": "PGL Major Singapore 2026 Stage 2",
    "bestOf": 1
+  },
+  {
+   "id": "cs2-match-2400667",
+   "at": "2026-11-28T15:00:00.000Z",
+   "a": {
+    "name": "Hype Tech",
+    "short": "HYPETECH",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/7d2f0d3baa778050042bcc08c585e334.png"
+   },
+   "b": {
+    "name": "BAKS",
+    "short": "BAKS",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/c925a6d446e66fd050c441c49c45bfc7.webp"
+   },
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
+   "event": "CCT 2026 Europe Series 15",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2400896",
+   "at": "2026-11-28T15:05:00.000Z",
+   "a": {
+    "name": "OzemPEEK",
+    "short": "OZEMPEEK"
+   },
+   "b": {
+    "name": "El macaron",
+    "short": "EM"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "CIS Esports League CyberClash Women Season 1",
+   "bestOf": 3
   },
   {
    "id": "cs2-match-2400901",
@@ -6675,25 +6693,8 @@
    "bestOf": 3
   },
   {
-   "id": "cs2-match-2400896",
-   "at": "2026-11-28T16:36:16.000Z",
-   "a": {
-    "name": "OzemPEEK",
-    "short": "OZEMPEEK"
-   },
-   "b": {
-    "name": "El macaron",
-    "short": "EM"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "CIS Esports League CyberClash Women Season 1",
-   "bestOf": 3
-  },
-  {
    "id": "cs2-match-2400876",
-   "at": "2026-11-28T17:46:15.000Z",
+   "at": "2026-11-28T15:30:00.000Z",
    "a": {
     "name": "SINQU",
     "short": "SINQU",
@@ -6711,22 +6712,20 @@
    "bestOf": 3
   },
   {
-   "id": "cs2-match-2400667",
-   "at": "2026-11-28T17:54:29.000Z",
+   "id": "cs2-match-2400897",
+   "at": "2026-11-28T18:10:00.000Z",
    "a": {
-    "name": "Hype Tech",
-    "short": "HYPETECH",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/7d2f0d3baa778050042bcc08c585e334.png"
+    "name": "IDKName",
+    "short": "IDKNAME"
    },
    "b": {
-    "name": "BAKS",
-    "short": "BAKS",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/c925a6d446e66fd050c441c49c45bfc7.webp"
+    "name": "DesperateGirls",
+    "short": "DESPERAT"
    },
    "sa": 2,
-   "sb": 1,
+   "sb": 0,
    "status": "completed",
-   "event": "CCT 2026 Europe Series 15",
+   "event": "CIS Esports League CyberClash Women Season 1",
    "bestOf": 3
   },
   {
@@ -6768,25 +6767,8 @@
    "bestOf": 3
   },
   {
-   "id": "cs2-match-2400897",
-   "at": "2026-11-28T19:30:15.000Z",
-   "a": {
-    "name": "IDKName",
-    "short": "IDKNAME"
-   },
-   "b": {
-    "name": "DesperateGirls",
-    "short": "DESPERAT"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "CIS Esports League CyberClash Women Season 1",
-   "bestOf": 3
-  },
-  {
    "id": "cs2-match-2400903",
-   "at": "2026-11-28T20:24:49.000Z",
+   "at": "2026-11-28T18:40:00.000Z",
    "a": {
     "name": "Revise",
     "short": "REVISE",
@@ -6861,27 +6843,8 @@
    "bestOf": 3
   },
   {
-   "id": "cs2-match-2400598",
-   "at": "2026-11-29T06:00:00.000Z",
-   "a": {
-    "name": "100 Thieves",
-    "short": "1T",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/ac59058bd7afa346763eda6e57e98413.webp"
-   },
-   "b": {
-    "name": "Nemiga",
-    "short": "NEMIGA",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/e7cf8239c8a0af13105344085234ef8e.webp"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "PGL Major Singapore 2026 Stage 2",
-   "bestOf": 1
-  },
-  {
    "id": "cs2-match-2400599",
-   "at": "2026-11-29T06:00:00.000Z",
+   "at": "2026-11-29T06:58:03.000Z",
    "a": {
     "name": "Ninjas in Pyjamas",
     "short": "NIP",
@@ -6892,15 +6855,34 @@
     "short": "MIBR",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/46feb72013aa1719e93ab5397d22f0a0.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 0,
+   "status": "completed",
+   "event": "PGL Major Singapore 2026 Stage 2",
+   "bestOf": 1
+  },
+  {
+   "id": "cs2-match-2400598",
+   "at": "2026-11-29T06:59:56.000Z",
+   "a": {
+    "name": "100 Thieves",
+    "short": "1T",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/ac59058bd7afa346763eda6e57e98413.webp"
+   },
+   "b": {
+    "name": "Nemiga",
+    "short": "NEMIGA",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/e7cf8239c8a0af13105344085234ef8e.webp"
+   },
+   "sa": 0,
+   "sb": 1,
+   "status": "completed",
    "event": "PGL Major Singapore 2026 Stage 2",
    "bestOf": 1
   },
   {
    "id": "cs2-match-2400600",
-   "at": "2026-11-29T07:00:00.000Z",
+   "at": "2026-11-29T07:46:49.000Z",
    "a": {
     "name": "Natus Vincere",
     "short": "NV",
@@ -6911,28 +6893,9 @@
     "short": "LIQUID",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/fb6cfc41f51c973c934894481eafa229.svg"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "PGL Major Singapore 2026 Stage 2",
-   "bestOf": 1
-  },
-  {
-   "id": "cs2-match-2400601",
-   "at": "2026-11-29T07:00:00.000Z",
-   "a": {
-    "name": "The MongolZ",
-    "short": "TM",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/6d7f3daef614277d88b67fc23d6d926b.webp"
-   },
-   "b": {
-    "name": "FlyQuest",
-    "short": "FLYQUEST",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/8c4b645e4ba882c1c6e0759120597464.webp"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 0,
+   "status": "completed",
    "event": "PGL Major Singapore 2026 Stage 2",
    "bestOf": 1
   },
@@ -6949,15 +6912,34 @@
     "short": "1WIN",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/7442be8961c6da2ddc8010fc1a571e3c.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "PGL Major Singapore 2026 Stage 2",
    "bestOf": 3
   },
   {
+   "id": "cs2-match-2400601",
+   "at": "2026-11-29T08:03:19.000Z",
+   "a": {
+    "name": "The MongolZ",
+    "short": "TM",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/6d7f3daef614277d88b67fc23d6d926b.webp"
+   },
+   "b": {
+    "name": "FlyQuest",
+    "short": "FLYQUEST",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/8c4b645e4ba882c1c6e0759120597464.webp"
+   },
+   "sa": 1,
+   "sb": 0,
+   "status": "completed",
+   "event": "PGL Major Singapore 2026 Stage 2",
+   "bestOf": 1
+  },
+  {
    "id": "cs2-match-2400603",
-   "at": "2026-11-29T08:00:00.000Z",
+   "at": "2026-11-29T08:20:00.000Z",
    "a": {
     "name": "Eternal Fire",
     "short": "EF",
@@ -6968,10 +6950,28 @@
     "short": "LV",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/d402a884cf0a785e81aff54f8d15c403.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "PGL Major Singapore 2026 Stage 2",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2400669",
+   "at": "2026-11-29T08:32:57.000Z",
+   "a": {
+    "name": "ex-ENCE",
+    "short": "EXENCE"
+   },
+   "b": {
+    "name": "MAYBE",
+    "short": "MAYBE",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/49b90c488c0eeb24498a5a7339174858.webp"
+   },
+   "sa": 0,
+   "sb": 1,
+   "status": "completed",
+   "event": "CCT 2026 Europe Series 15",
    "bestOf": 3
   },
   {
