@@ -1,28 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-11-28T13:01:22.728Z",
- "upcomingFetched": "2026-11-27T22:21:20.025Z",
- "recentFetched": "2026-11-28T13:01:22.728Z",
+ "updated": "2026-11-29T01:56:19.704Z",
+ "upcomingFetched": "2026-11-29T01:56:19.704Z",
+ "recentFetched": "2026-11-29T01:56:19.704Z",
  "matches": [
-  {
-   "id": "lol-match-115660540726095127",
-   "at": "2026-11-07T22:00:00.000Z",
-   "a": {
-    "name": "Gen.G Esports",
-    "short": "GEN",
-    "logo": "https://api.citoapi.com/img/m/AQwSpx6OtprKg6YK2qL1tIXauo6g3bOoiYHFDEzmdZIx8lrS41I_SbIa0sVMr-N-QG-Yqx21ywQtgsafzt0rLkVs0tZrBxACP3cqxRN5vnh9x7962volHQc896rhzXC-.png"
-   },
-   "b": {
-    "name": "Invictus Gaming",
-    "short": "IG",
-    "logo": "https://api.citoapi.com/img/m/AURRsKJqMCC_FTnzkx2zj3N4TNyWuNk-atimvzwb9LfXrhfMbtBpRHJ_ljFPf9bKSOk9fXSFJbOAZqVgSavE8fMZHMJLU8utSXnJ0X_sUCyS-I603h2lb1o02sngfLDlnfuNFKeGzYQclINUQQ.png"
-   },
-   "sa": 3,
-   "sb": 0,
-   "status": "completed",
-   "event": "Worlds 2026",
-   "bestOf": 5
-  },
   {
    "id": "lol-match-115660540726095121",
    "at": "2026-11-08T22:00:00.000Z",
@@ -1897,6 +1878,24 @@
    "bestOf": 3
   },
   {
+   "id": "lol-off-gg-arena-by-teknosa-season-2-finals-1-fb8bef42df85",
+   "at": "2026-11-28T11:30:00.000Z",
+   "a": {
+    "name": "PCIFIC Esports",
+    "short": "PCF",
+    "logo": "https://api.citoapi.com/img/m/AZOOVr0YnFRwbco6TW-dE2U40eYKeBdMg9JdwSEr_7DstbYtntLQ5uI8bNO4MKHcMQNt3WFsq0Tfc9vC1YCsQZnAa5PW-Xprd0_bjCL-fI3qA8SUUJPfSIkkGL_oPA.png"
+   },
+   "b": {
+    "name": "Çakıl",
+    "short": "cak-l"
+   },
+   "sa": 2,
+   "sb": 3,
+   "status": "completed",
+   "event": "GG Arena by Teknosa Season 2",
+   "bestOf": 5
+  },
+  {
    "id": "lol-off-lpls5-vfb-stuttgart-vs-vlr-2026-11-28-4ec225d1c4fc",
    "at": "2026-11-28T13:00:00.000Z",
    "a": {
@@ -1916,24 +1915,6 @@
    "bestOf": 3
   },
   {
-   "id": "lol-off-gg-arena-by-teknosa-season-2-finals-1-fb8bef42df85",
-   "at": "2026-11-28T14:00:00.000Z",
-   "a": {
-    "name": "PCIFIC Esports",
-    "short": "PCF",
-    "logo": "https://api.citoapi.com/img/m/AZOOVr0YnFRwbco6TW-dE2U40eYKeBdMg9JdwSEr_7DstbYtntLQ5uI8bNO4MKHcMQNt3WFsq0Tfc9vC1YCsQZnAa5PW-Xprd0_bjCL-fI3qA8SUUJPfSIkkGL_oPA.png"
-   },
-   "b": {
-    "name": "Çakıl",
-    "short": "cak-l"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "GG Arena by Teknosa Season 2",
-   "bestOf": 5
-  },
-  {
    "id": "lol-off-lpls5-docisk-vs-gob-2026-11-28-73a3e11193d5",
    "at": "2026-11-28T16:00:00.000Z",
    "a": {
@@ -1946,11 +1927,30 @@
     "short": "GOB",
     "logo": "https://api.citoapi.com/img/m/AZoNSK2iSD0xDqyc2-EZv26S9P_HmP1fGbrkqehsCJ4s-E4XxDgish3yrbIHkZNdypGV85NPSGD_azVFLMmXHasPWh6LpoMNH5eDRaH2lGPMDSmVUGpg_RU.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "Legends Premier League Season 5",
    "bestOf": 3
+  },
+  {
+   "id": "lol-off-hellenic-legends-league-2026-season-super-cup-stage-2-round-1-1-276e0d228de4",
+   "at": "2026-11-28T16:00:00.000Z",
+   "a": {
+    "name": "WLGaming",
+    "short": "WLG",
+    "logo": "https://api.citoapi.com/img/m/AWevJ4R0zw3buILKYk4HebuSUyTc4TJBffGhY2zLF8voYARbPo0vvsXjvJq-mNYE0iywgUfk2e4XLZANvlg7unlENGjwNlkNM6ZTwQ.png"
+   },
+   "b": {
+    "name": "Gamespace M.C.",
+    "short": "GSMC",
+    "logo": "https://api.citoapi.com/img/m/AZ_Y-MTRp5yFo9hMJR3LjRiNyy6ZzNn4-ITXVYBtyU8VPAGVkZROYorAvyeLEQlOjRDsIDlbKHLVHxTkvb4J_nrqm1-W4BuJQatF_CGaZYWUzRlrBYXHR-zk-WpWFowplc3DyLlw6i4t.png"
+   },
+   "sa": 3,
+   "sb": 0,
+   "status": "completed",
+   "event": "HLL 2026 Super Cup",
+   "bestOf": 5
   },
   {
    "id": "lol-off-lpls5-zena-vs-fsk-2026-11-28-bff1f61b5a8e",
@@ -1965,9 +1965,9 @@
     "short": "FSK",
     "logo": "https://api.citoapi.com/img/m/AbEBLyD0FGFm7xo3dX19neuEsmf4_p2WhnOs5J6D22CcVqJLhnkYyo_lr5pb-z4fPukPhi2PB_N6nGE8czbUMbcEsv1PKufvwd_G1I630Z5plzSJScBjpNuihvwJEx_v.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "Legends Premier League Season 5",
    "bestOf": 3
   },
@@ -2023,6 +2023,25 @@
    "status": "upcoming",
    "event": "RIVALS LEAGUE Season 2 Playoffs",
    "bestOf": 3
+  },
+  {
+   "id": "lol-off-hellenic-legends-league-2026-season-super-cup-stage-2-round-1-2-b27560a3617b",
+   "at": "2026-11-29T17:00:00.000Z",
+   "a": {
+    "name": "Valerion",
+    "short": "VLR",
+    "logo": "https://api.citoapi.com/img/m/AeK-4P9Ovm3k8Zv7-G2QFlnmLUAIkS4OoMQaFG6DoFtCjLNe5Kk0K4L1GLy8zYklZabaO-BwXJxY4TKiDQnIvSEe8Edg_Dun35tK4R0AuAkFQ0__gafejMlDZ7tE2r0.png"
+   },
+   "b": {
+    "name": "Team Phantasma",
+    "short": "TP",
+    "logo": "https://api.citoapi.com/img/m/Af5X9oQYc7XNMEzH0jdMP1ozPuu51ozmxxf42zrzECkk0byTVFVnqTjehDdJ6ToVW4zHHxqNl-1kEONfSudOh5p2y4rmOlk6ZEBQU4EzhUE8-w.png"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "HLL 2026 Super Cup",
+   "bestOf": 5
   },
   {
    "id": "lol-off-acl26fall-final-boss-esports-vs-dorado-gaming-white-2026-11-30-bdb3f5d24efd",
@@ -2257,6 +2276,40 @@
    "b": {
     "name": "Los Chavalines",
     "short": "los-chavalines"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "ElmiilloR Invitational Cup 2026",
+   "bestOf": 2
+  },
+  {
+   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-3-2-743b6ac7c20c",
+   "at": "2026-12-02T21:00:00.000Z",
+   "a": {
+    "name": "Desqualificats",
+    "short": "desqualificats"
+   },
+   "b": {
+    "name": "Sakura",
+    "short": "sakura"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "ElmiilloR Invitational Cup 2026",
+   "bestOf": 2
+  },
+  {
+   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-4-1-f27e94964854",
+   "at": "2026-12-03T15:00:00.000Z",
+   "a": {
+    "name": "Coi",
+    "short": "coi"
+   },
+   "b": {
+    "name": "Quesazos",
+    "short": "quesazos"
    },
    "sa": null,
    "sb": null,
