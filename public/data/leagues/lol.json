@@ -1,64 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-11-29T18:43:04.743Z",
- "upcomingFetched": "2026-11-29T01:56:19.704Z",
- "recentFetched": "2026-11-29T18:43:04.743Z",
+ "updated": "2026-11-30T09:34:31.982Z",
+ "upcomingFetched": "2026-11-30T09:34:31.982Z",
+ "recentFetched": "2026-11-30T09:34:31.982Z",
  "matches": [
-  {
-   "id": "lol-match-115660540726095121",
-   "at": "2026-11-08T22:00:00.000Z",
-   "a": {
-    "name": "T1",
-    "short": "T1",
-    "logo": "https://api.citoapi.com/img/m/AVLztRQafkvA25TP2W9yW_BaCrJVw0Fao4gq52T7OYfFswL8j46ArLwGz01geszBxF1-Xsd1aACmLH0cdteJ2Y36SvOV1Mr-2aVGmhhp1nZcoiBSdj8kasZLPRxWZL0vZROel_Ycnbv2XHfrXw.png"
-   },
-   "b": {
-    "name": "BILIBILI GAMING",
-    "short": "BLG",
-    "logo": "https://api.citoapi.com/img/m/ATwYW4-u2h4kO8bivoeiB5tKIbd4DKJpg1Sxu5cZqKEVCHcIhg7E07ziTVHyun6f_NXf8-ad0iREfky-D7iqKngNaGDegXo2o5Wnp-1uEqMEFTs-Em-PNkvuTDpGnl78zHuHQl2JRB1F3k9LAw.png"
-   },
-   "sa": 1,
-   "sb": 3,
-   "status": "completed",
-   "event": "Worlds 2026",
-   "bestOf": 5
-  },
-  {
-   "id": "lol-off-lpl-youth-academy-2026-day-2-1-ca78b46eb970",
-   "at": "2026-11-09T06:00:00.000Z",
-   "a": {
-    "name": "LYA-B",
-    "short": "lya-b"
-   },
-   "b": {
-    "name": "Ultra Prime",
-    "short": "UP",
-    "logo": "https://api.citoapi.com/img/m/AbLFbLrMeUQasfU2TX76HG-VwlviOmfPVauDdD01XmmfxjM9m4DSL1ZJXUIhy-gCIf_I09LKz87qwXI8uQGgtHuayPs3LfJy5qfkdLLoQw.png"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "LPL Youth Academy 2026",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-lpl-youth-academy-2026-day-2-2-024fcd61f1b3",
-   "at": "2026-11-09T09:00:00.000Z",
-   "a": {
-    "name": "LYA-A",
-    "short": "lya-a"
-   },
-   "b": {
-    "name": "WeiboGaming",
-    "short": "WBG",
-    "logo": "https://api.citoapi.com/img/m/AVOkGHLC2sv8DxU-L22odf8Na1eBzjmo60CWEpNkr1sPwqNX9oiOdbSvr8Q4SeWmRY58w1Nzw-ybnrqFIc446weCS9j6MnWOMmzPOlbY7rIA6rdP.png"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "LPL Youth Academy 2026",
-   "bestOf": 3
-  },
   {
    "id": "lol-off-lpl-youth-academy-2026-day-2-3-fbe16797760f",
    "at": "2026-11-09T12:00:00.000Z",
@@ -1401,7 +1346,7 @@
    "sa": 2,
    "sb": 0,
    "status": "completed",
-   "event": "Nova Series 2026",
+   "event": "Nova Series 2026 Playoffs",
    "bestOf": 3
   },
   {
@@ -1415,11 +1360,11 @@
     "name": "Turbo Gaming",
     "short": "turbo-gaming"
    },
-   "sa": 0,
-   "sb": 0,
+   "sa": 1,
+   "sb": 3,
    "status": "completed",
    "event": "RIVALS LEAGUE Season 2 Playoffs",
-   "bestOf": 3
+   "bestOf": 5
   },
   {
    "id": "lol-off-breeze-of-glory-2026-round-4-2-f3a91d4d4d48",
@@ -1453,7 +1398,7 @@
    "sa": 2,
    "sb": 1,
    "status": "completed",
-   "event": "Nova Series 2026",
+   "event": "Nova Series 2026 Playoffs",
    "bestOf": 3
   },
   {
@@ -1543,11 +1488,11 @@
     "name": "Lund Esports Organization OGs",
     "short": "LUND-ESPORTS-ORGANIZ"
    },
-   "sa": 0,
-   "sb": 0,
+   "sa": 2,
+   "sb": 3,
    "status": "completed",
    "event": "RIVALS LEAGUE Season 2 Playoffs",
-   "bestOf": 3
+   "bestOf": 5
   },
   {
    "id": "lol-off-lpls5-docisk-vs-francesinhas-2026-11-22-b342a058c546",
@@ -2018,11 +1963,11 @@
     "name": "B2U",
     "short": "b2u"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 3,
+   "status": "completed",
    "event": "RIVALS LEAGUE Season 2 Playoffs",
-   "bestOf": 3
+   "bestOf": 5
   },
   {
    "id": "lol-off-hellenic-legends-league-2026-season-super-cup-stage-2-round-1-2-b27560a3617b",
@@ -2037,28 +1982,11 @@
     "short": "TP",
     "logo": "https://api.citoapi.com/img/m/Af5X9oQYc7XNMEzH0jdMP1ozPuu51ozmxxf42zrzECkk0byTVFVnqTjehDdJ6ToVW4zHHxqNl-1kEONfSudOh5p2y4rmOlk6ZEBQU4EzhUE8-w.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 3,
+   "sb": 0,
+   "status": "completed",
    "event": "HLL 2026 Super Cup",
    "bestOf": 5
-  },
-  {
-   "id": "lol-off-acl26fall-final-boss-esports-vs-dorado-gaming-white-2026-11-30-bdb3f5d24efd",
-   "at": "2026-11-30T01:00:00.000Z",
-   "a": {
-    "name": "Final Boss Esports",
-    "short": "FINAL-BOSS-ESPORTS"
-   },
-   "b": {
-    "name": "Dorado Gaming White",
-    "short": "dorado-gaming-white"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "ACL 2026 Fall",
-   "bestOf": 3
   },
   {
    "id": "lol-off-acl26fall-classic-esports-red-vs-nine-lives-esports-2026-11-30-5b58aa4ce163",
@@ -2071,9 +1999,9 @@
     "name": "Nine Lives Esports",
     "short": "nine-lives-esports"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "ACL 2026 Fall",
    "bestOf": 3
   },
@@ -2090,22 +2018,57 @@
     "short": "CCG",
     "logo": "https://api.citoapi.com/img/m/Aa7CQ_nCqYvzFBaP75YFi0403hgIdpDpGiTEsDAzAvgc7TCNZb5ltDWTQqWS3BnEYfaxXqOb1wpkKGZc2qB7WKomTlLzbTsQDGksqvh35KTguZdiyR_GQSJqk3hIdrS1.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "ACL 2026 Fall",
    "bestOf": 3
   },
   {
-   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-1-1-97b0c09f4a32",
-   "at": "2026-11-30T15:00:00.000Z",
+   "id": "lol-off-acl26fall-final-boss-esports-vs-dorado-gaming-white-2026-11-30-bdb3f5d24efd",
+   "at": "2026-11-30T01:26:00.000Z",
    "a": {
-    "name": "Desqualificats",
-    "short": "desqualificats"
+    "name": "Final Boss Esports",
+    "short": "FINAL-BOSS-ESPORTS"
    },
    "b": {
-    "name": "Coi",
-    "short": "coi"
+    "name": "Dorado Gaming White",
+    "short": "dorado-gaming-white"
+   },
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
+   "event": "ACL 2026 Fall",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-lpls5-docisk-vs-regnum4games-2026-11-30-0a9cb869facd",
+   "at": "2026-11-30T14:00:00.000Z",
+   "a": {
+    "name": "DOCISK",
+    "short": "DOC",
+    "logo": "https://api.citoapi.com/img/m/AWOQvo8CkWkS2BQVwQGEFTb0bXsmmXwLAiqpKMCqdnk6k5BvSvwOFS-PFdAamPvulEFynjv2YaAiRsQvL8RWwf8rw2ars1nTTm4bIDl75keuNQidv3MZDNHXJ-oBqgNwew.png"
+   },
+   "b": {
+    "name": "regnum4games",
+    "short": "regnum4games"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Legends Premier League Season 5",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-1-4-d55243b51d52",
+   "at": "2026-11-30T15:00:00.000Z",
+   "a": {
+    "name": "El Reinado Del Terror",
+    "short": "el-reinado-del-terror"
+   },
+   "b": {
+    "name": "Los Xokeros",
+    "short": "los-xokeros"
    },
    "sa": null,
    "sb": null,
@@ -2131,15 +2094,15 @@
    "bestOf": 2
   },
   {
-   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-1-3-d25a0c0204b5",
+   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-1-1-97b0c09f4a32",
    "at": "2026-11-30T19:00:00.000Z",
    "a": {
-    "name": "Pilates &amp; Matcha",
-    "short": "pilates-amp-matcha"
+    "name": "Desqualificats",
+    "short": "desqualificats"
    },
    "b": {
-    "name": "Los Chavalines",
-    "short": "los-chavalines"
+    "name": "Coi",
+    "short": "coi"
    },
    "sa": null,
    "sb": null,
@@ -2148,15 +2111,34 @@
    "bestOf": 2
   },
   {
-   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-1-4-d55243b51d52",
-   "at": "2026-11-30T21:00:00.000Z",
+   "id": "lol-off-lpls5-francesinhas-vs-bubliki-2026-11-30-4e6983355449",
+   "at": "2026-11-30T19:00:00.000Z",
    "a": {
-    "name": "El Reinado Del Terror",
-    "short": "el-reinado-del-terror"
+    "name": "Francesinhas",
+    "short": "FCN",
+    "logo": "https://api.citoapi.com/img/m/AU0O822hmAz2WWWM6rfGVCrw7hDgT9mxSDZ2tcRLRHFaksL3RhluKcRTa68jA5Fy1SJwS11H_0oiBGqYBAqCuyuCwb17sFrYBpw9wCuBSCxr-FhCxiok4g.png"
    },
    "b": {
-    "name": "Los Xokeros",
-    "short": "los-xokeros"
+    "name": "Bubliki",
+    "short": "BBK",
+    "logo": "https://api.citoapi.com/img/m/AfvmCHO-RZ24-ovymvj7bzf6S8H5oAYwlWXgo6MzTW0YsfNr8hVVcKzQOOJoxrUVCho1jQx8V3KzIm5jmuup-I84fmDaTM60mw-JdUi0l5AU_e43lkDSmQ.png"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Legends Premier League Season 5",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-1-3-d25a0c0204b5",
+   "at": "2026-11-30T21:00:00.000Z",
+   "a": {
+    "name": "Pilates &amp; Matcha",
+    "short": "pilates-amp-matcha"
+   },
+   "b": {
+    "name": "Los Chavalines",
+    "short": "los-chavalines"
    },
    "sa": null,
    "sb": null,
@@ -2231,6 +2213,25 @@
    "status": "upcoming",
    "event": "ElmiilloR Invitational Cup 2026",
    "bestOf": 2
+  },
+  {
+   "id": "lol-off-lpls5-vfb-stuttgart-vs-fsk-2026-12-01-024e834e94c1",
+   "at": "2026-12-01T18:00:00.000Z",
+   "a": {
+    "name": "VfB Stuttgart",
+    "short": "VFB",
+    "logo": "https://api.citoapi.com/img/m/AXlXaXeWl4JKzKw14jVhWg6WRVxK1xL3NJI8d9lIx2jjM0vn8Ap_BTLyj2mOaDr6S8IkkaJ3D-C21Vdqpbk6CFabc3Ob054qieeF8rvE3Yvr-iC9rq8.png"
+   },
+   "b": {
+    "name": "Forsaken",
+    "short": "FSK",
+    "logo": "https://api.citoapi.com/img/m/AbEBLyD0FGFm7xo3dX19neuEsmf4_p2WhnOs5J6D22CcVqJLhnkYyo_lr5pb-z4fPukPhi2PB_N6nGE8czbUMbcEsv1PKufvwd_G1I630Z5plzSJScBjpNuihvwJEx_v.png"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Legends Premier League Season 5",
+   "bestOf": 3
   },
   {
    "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-2-3-d9775cc24d78",
@@ -2310,6 +2311,74 @@
    "b": {
     "name": "Quesazos",
     "short": "quesazos"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "ElmiilloR Invitational Cup 2026",
+   "bestOf": 2
+  },
+  {
+   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-4-2-f0bd68224835",
+   "at": "2026-12-03T17:00:00.000Z",
+   "a": {
+    "name": "Desqualificats",
+    "short": "desqualificats"
+   },
+   "b": {
+    "name": "El Reinado Del Terror",
+    "short": "el-reinado-del-terror"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "ElmiilloR Invitational Cup 2026",
+   "bestOf": 2
+  },
+  {
+   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-4-3-cc0e4ef9cd91",
+   "at": "2026-12-03T19:00:00.000Z",
+   "a": {
+    "name": "Sakura",
+    "short": "sakura"
+   },
+   "b": {
+    "name": "Pilates &amp; Matcha",
+    "short": "pilates-amp-matcha"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "ElmiilloR Invitational Cup 2026",
+   "bestOf": 2
+  },
+  {
+   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-4-4-7b6ac659040c",
+   "at": "2026-12-03T21:00:00.000Z",
+   "a": {
+    "name": "Los Chavalines",
+    "short": "los-chavalines"
+   },
+   "b": {
+    "name": "Los Xokeros",
+    "short": "los-xokeros"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "ElmiilloR Invitational Cup 2026",
+   "bestOf": 2
+  },
+  {
+   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-5-1-a055d410755e",
+   "at": "2026-12-04T17:00:00.000Z",
+   "a": {
+    "name": "Coi",
+    "short": "coi"
+   },
+   "b": {
+    "name": "Sakura",
+    "short": "sakura"
    },
    "sa": null,
    "sb": null,
