@@ -1,81 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-11-30T09:34:31.982Z",
+ "updated": "2026-11-30T22:55:01.167Z",
  "upcomingFetched": "2026-11-30T09:34:31.982Z",
- "recentFetched": "2026-11-30T09:34:31.982Z",
+ "recentFetched": "2026-11-30T22:55:01.167Z",
  "matches": [
-  {
-   "id": "lol-off-lpl-youth-academy-2026-day-2-3-fbe16797760f",
-   "at": "2026-11-09T12:00:00.000Z",
-   "a": {
-    "name": "Suzhou LNG Esports",
-    "short": "LNG",
-    "logo": "https://api.citoapi.com/img/m/AbZTAoPl_82yhIlrR1qVUSDlOqFho33aX0NJVCufC7xJ-eotfevUy6TGyXU1xmRy3bbopCcIzSYPgjqSjaKvpXQNL1TNmOcRARYy3q3Ibd8iJ_UnaIksmDer.png"
-   },
-   "b": {
-    "name": "Oh My God",
-    "short": "OMG",
-    "logo": "https://api.citoapi.com/img/m/AWwvVa0TFbhK8LIIH7kWwKVZor7Rq6y85msSiagqjMrxFz8i81FLwAcJyyjZ45TnE5jR45eQ2roY6v6mq4Vyzn-4SApbJ3yEEmKEjKhPbQ-jFVoJbTS4d5_mCZi4SrlmeLC2.png"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "LPL Youth Academy 2026",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-gg-arena-by-teknosa-season-2-day-1-3-723cab124a8a",
-   "at": "2026-11-09T14:00:00.000Z",
-   "a": {
-    "name": "No macro Only Vibes",
-    "short": "no-macro-only-vibes"
-   },
-   "b": {
-    "name": "Balta Esports",
-    "short": "balta-esports"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "GG Arena by Teknosa Season 2",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-gg-arena-by-teknosa-season-2-day-1-4-3cfff01eb869",
-   "at": "2026-11-09T14:00:00.000Z",
-   "a": {
-    "name": "PCIFIC Esports",
-    "short": "PCF",
-    "logo": "https://api.citoapi.com/img/m/AZOOVr0YnFRwbco6TW-dE2U40eYKeBdMg9JdwSEr_7DstbYtntLQ5uI8bNO4MKHcMQNt3WFsq0Tfc9vC1YCsQZnAa5PW-Xprd0_bjCL-fI3qA8SUUJPfSIkkGL_oPA.png"
-   },
-   "b": {
-    "name": "BADILER",
-    "short": "badiler"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "GG Arena by Teknosa Season 2",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-gg-arena-by-teknosa-season-2-day-1-2-1924cd87ee7a",
-   "at": "2026-11-09T14:00:00.000Z",
-   "a": {
-    "name": "Bushido Wildcats",
-    "short": "BW",
-    "logo": "https://api.citoapi.com/img/m/ASY5PKIGimbsWPVUuqJnn4wDot8hOFIGbSejXqLEt9DpXxeV1tTSVj2OrF49pKhapxSWea2YiYpq_J4OB_BotQjSAcIKVyBFf0ZBbarNLjKoJw_o2KqLlghnOX0aP06ueA.png"
-   },
-   "b": {
-    "name": "Çakıl",
-    "short": "cak-l"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "GG Arena by Teknosa Season 2",
-   "bestOf": 3
-  },
   {
    "id": "lol-match-117393592614464336",
    "at": "2026-11-10T05:00:00.000Z",
@@ -2053,9 +1981,9 @@
     "name": "regnum4games",
     "short": "regnum4games"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
    "event": "Legends Premier League Season 5",
    "bestOf": 3
   },
@@ -2123,9 +2051,9 @@
     "short": "BBK",
     "logo": "https://api.citoapi.com/img/m/AfvmCHO-RZ24-ovymvj7bzf6S8H5oAYwlWXgo6MzTW0YsfNr8hVVcKzQOOJoxrUVCho1jQx8V3KzIm5jmuup-I84fmDaTM60mw-JdUi0l5AU_e43lkDSmQ.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
    "event": "Legends Premier League Season 5",
    "bestOf": 3
   },
