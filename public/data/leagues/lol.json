@@ -1,84 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-11-30T22:55:01.167Z",
- "upcomingFetched": "2026-11-30T09:34:31.982Z",
- "recentFetched": "2026-11-30T22:55:01.167Z",
+ "updated": "2026-12-01T11:35:56.778Z",
+ "upcomingFetched": "2026-12-01T11:35:56.778Z",
+ "recentFetched": "2026-12-01T11:35:56.778Z",
  "matches": [
-  {
-   "id": "lol-match-117393592614464336",
-   "at": "2026-11-10T05:00:00.000Z",
-   "a": {
-    "name": "FENNEL",
-    "short": "FL",
-    "logo": "https://api.citoapi.com/img/m/AYCpIORuEAXQniErmJW74121PMZ7WCt_iJLsFQhuLsaJuL2MWsL8Z7nZ26GRR7aRivkZVfxXkbfvPBXomrhIifzgzdf5BC5HYDfGlotQbhQwDmJztw.png"
-   },
-   "b": {
-    "name": "Nothin'Here",
-    "short": "NTH",
-    "logo": "https://api.citoapi.com/img/m/AfNCfoDjuROwoYY87XJ6AKoGqys4SD0pfmB7eHb5_S_bgChmp4U2oRRWIUxuUDYAKdZUvgtg3uGdkujms-UmrfiWxc10cokFD-_96mJ5Ftr2Y_bLerkWZHJS9rm_THF83f4fqeHCz3sZXEKmkN8.png"
-   },
-   "sa": 0,
-   "sb": 3,
-   "status": "completed",
-   "event": "Lcp Promotion 2026",
-   "bestOf": 5
-  },
-  {
-   "id": "lol-off-lpl-youth-academy-2026-day-3-1-569f21b8b3bb",
-   "at": "2026-11-10T06:00:00.000Z",
-   "a": {
-    "name": "WeiboGaming",
-    "short": "WBG",
-    "logo": "https://api.citoapi.com/img/m/AVOkGHLC2sv8DxU-L22odf8Na1eBzjmo60CWEpNkr1sPwqNX9oiOdbSvr8Q4SeWmRY58w1Nzw-ybnrqFIc446weCS9j6MnWOMmzPOlbY7rIA6rdP.png"
-   },
-   "b": {
-    "name": "Ultra Prime",
-    "short": "UP",
-    "logo": "https://api.citoapi.com/img/m/AbLFbLrMeUQasfU2TX76HG-VwlviOmfPVauDdD01XmmfxjM9m4DSL1ZJXUIhy-gCIf_I09LKz87qwXI8uQGgtHuayPs3LfJy5qfkdLLoQw.png"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "LPL Youth Academy 2026",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-match-117393592614464342",
-   "at": "2026-11-10T08:00:00.000Z",
-   "a": {
-    "name": "Saigon Warrior",
-    "short": "SGW",
-    "logo": "https://api.citoapi.com/img/m/AdskOOFgldCbY5oa3Y_9NSJEjA2iWNFWnwbIkARqmY46bfskC_Tg_L9FSF8XtRahg2rhbUEgyuC4My75BLfR7N6fvEOVv22M8KeMmi-aWMpMfO8qIfxfVFZLAQXa8RFuH7kztt0T6kak46U.png"
-   },
-   "b": {
-    "name": "Team Gromp",
-    "short": "TGM",
-    "logo": "https://api.citoapi.com/img/m/AXZMDQYu4vAc-gX_cFeRfJk31Y1NxW4JbWTHBmNFWxQcXs4aT1P2LGjcZbSkeMHt8izp1TqyTuR1Y5vQWkPKzUDuW7vRmfNnKu7IjvDqwLu4ONN59_p7k0vgix4.png"
-   },
-   "sa": 3,
-   "sb": 0,
-   "status": "completed",
-   "event": "Lcp Promotion 2026",
-   "bestOf": 5
-  },
-  {
-   "id": "lol-off-lpl-youth-academy-2026-day-3-2-b9afccdb8ec5",
-   "at": "2026-11-10T09:00:00.000Z",
-   "a": {
-    "name": "LYA-B",
-    "short": "lya-b"
-   },
-   "b": {
-    "name": "Suzhou LNG Esports",
-    "short": "LNG",
-    "logo": "https://api.citoapi.com/img/m/AbZTAoPl_82yhIlrR1qVUSDlOqFho33aX0NJVCufC7xJ-eotfevUy6TGyXU1xmRy3bbopCcIzSYPgjqSjaKvpXQNL1TNmOcRARYy3q3Ibd8iJ_UnaIksmDer.png"
-   },
-   "sa": 1,
-   "sb": 2,
-   "status": "completed",
-   "event": "LPL Youth Academy 2026",
-   "bestOf": 3
-  },
   {
    "id": "lol-off-lpl-youth-academy-2026-day-3-3-5dfdc971a12e",
    "at": "2026-11-10T12:00:00.000Z",
@@ -1998,9 +1923,9 @@
     "name": "Los Xokeros",
     "short": "los-xokeros"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "ElmiilloR Invitational Cup 2026",
    "bestOf": 2
   },
@@ -2015,9 +1940,9 @@
     "name": "Quesazos",
     "short": "quesazos"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "ElmiilloR Invitational Cup 2026",
    "bestOf": 2
   },
@@ -2032,9 +1957,9 @@
     "name": "Coi",
     "short": "coi"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "ElmiilloR Invitational Cup 2026",
    "bestOf": 2
   },
@@ -2068,9 +1993,9 @@
     "name": "Los Chavalines",
     "short": "los-chavalines"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 1,
+   "status": "completed",
    "event": "ElmiilloR Invitational Cup 2026",
    "bestOf": 2
   },
@@ -2180,7 +2105,7 @@
   },
   {
    "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-2-4-f5e547147ee8",
-   "at": "2026-12-01T21:00:00.000Z",
+   "at": "2026-12-02T15:00:00.000Z",
    "a": {
     "name": "Coi",
     "short": "coi"
@@ -2315,6 +2240,40 @@
    "bestOf": 2
   },
   {
+   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-5-2-d21584086b2c",
+   "at": "2026-12-04T19:00:00.000Z",
+   "a": {
+    "name": "Los Chavalines",
+    "short": "los-chavalines"
+   },
+   "b": {
+    "name": "El Reinado Del Terror",
+    "short": "el-reinado-del-terror"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "ElmiilloR Invitational Cup 2026",
+   "bestOf": 2
+  },
+  {
+   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-5-3-5c9a8110c96e",
+   "at": "2026-12-04T21:00:00.000Z",
+   "a": {
+    "name": "Quesazos",
+    "short": "quesazos"
+   },
+   "b": {
+    "name": "Los Xokeros",
+    "short": "los-xokeros"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "ElmiilloR Invitational Cup 2026",
+   "bestOf": 2
+  },
+  {
    "id": "lol-off-2026-red-bull-league-of-its-own-showmatches-1-ebbf05eb189b",
    "at": "2026-12-05T13:00:00.000Z",
    "a": {
@@ -2370,6 +2329,25 @@
    "status": "upcoming",
    "event": "Red Bull League of Its Own 2026",
    "bestOf": 1
+  },
+  {
+   "id": "lol-off-hellenic-legends-league-2026-season-super-cup-stage-2-round-2-1-6cd7755ce5ef",
+   "at": "2026-12-05T16:00:00.000Z",
+   "a": {
+    "name": "WLGaming",
+    "short": "WLG",
+    "logo": "https://api.citoapi.com/img/m/AWevJ4R0zw3buILKYk4HebuSUyTc4TJBffGhY2zLF8voYARbPo0vvsXjvJq-mNYE0iywgUfk2e4XLZANvlg7unlENGjwNlkNM6ZTwQ.png"
+   },
+   "b": {
+    "name": "Valerion",
+    "short": "VLR",
+    "logo": "https://api.citoapi.com/img/m/AeK-4P9Ovm3k8Zv7-G2QFlnmLUAIkS4OoMQaFG6DoFtCjLNe5Kk0K4L1GLy8zYklZabaO-BwXJxY4TKiDQnIvSEe8Edg_Dun35tK4R0AuAkFQ0__gafejMlDZ7tE2r0.png"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "HLL 2026 Super Cup",
+   "bestOf": 5
   },
   {
    "id": "lol-off-2026-red-bull-league-of-its-own-showmatches-5-730470290257",
