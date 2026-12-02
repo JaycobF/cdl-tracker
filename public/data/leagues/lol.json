@@ -1,190 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-01T11:35:56.778Z",
+ "updated": "2026-12-02T09:28:05.348Z",
  "upcomingFetched": "2026-12-01T11:35:56.778Z",
- "recentFetched": "2026-12-01T11:35:56.778Z",
+ "recentFetched": "2026-12-02T09:28:05.348Z",
  "matches": [
-  {
-   "id": "lol-off-lpl-youth-academy-2026-day-3-3-5dfdc971a12e",
-   "at": "2026-11-10T12:00:00.000Z",
-   "a": {
-    "name": "LYA-A",
-    "short": "lya-a"
-   },
-   "b": {
-    "name": "Oh My God",
-    "short": "OMG",
-    "logo": "https://api.citoapi.com/img/m/AWwvVa0TFbhK8LIIH7kWwKVZor7Rq6y85msSiagqjMrxFz8i81FLwAcJyyjZ45TnE5jR45eQ2roY6v6mq4Vyzn-4SApbJ3yEEmKEjKhPbQ-jFVoJbTS4d5_mCZi4SrlmeLC2.png"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "LPL Youth Academy 2026",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-gg-arena-by-teknosa-season-2-day-2-3-591a58e7d9e0",
-   "at": "2026-11-10T14:00:00.000Z",
-   "a": {
-    "name": "Balta Esports",
-    "short": "balta-esports"
-   },
-   "b": {
-    "name": "BADILER",
-    "short": "badiler"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "GG Arena by Teknosa Season 2",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-gg-arena-by-teknosa-season-2-day-2-2-6813cbc656f7",
-   "at": "2026-11-10T14:00:00.000Z",
-   "a": {
-    "name": "Blades of Valor",
-    "short": "blades-of-valor"
-   },
-   "b": {
-    "name": "Bushido Wildcats",
-    "short": "BW",
-    "logo": "https://api.citoapi.com/img/m/ASY5PKIGimbsWPVUuqJnn4wDot8hOFIGbSejXqLEt9DpXxeV1tTSVj2OrF49pKhapxSWea2YiYpq_J4OB_BotQjSAcIKVyBFf0ZBbarNLjKoJw_o2KqLlghnOX0aP06ueA.png"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "GG Arena by Teknosa Season 2",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-gg-arena-by-teknosa-season-2-day-2-1-8b793fc85cbc",
-   "at": "2026-11-10T14:00:00.000Z",
-   "a": {
-    "name": "Avella SU Esports",
-    "short": "SU",
-    "logo": "https://api.citoapi.com/img/m/AfL7bG-p9DFucacepVK5hR6QGFKCYRJLNy3ZxuJVcBQfXga2Q7oTJMTk66uz8u8D736dIMjzgiUVZPL1levcH1yNNYtg_-PUSbaR7TA5PcHKl6WLgZEW98Ey8JlGNao37A.png"
-   },
-   "b": {
-    "name": "Çakıl",
-    "short": "cak-l"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "GG Arena by Teknosa Season 2",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-gg-arena-by-teknosa-season-2-day-2-4-8ca1931aa444",
-   "at": "2026-11-10T16:00:00.000Z",
-   "a": {
-    "name": "No macro Only Vibes",
-    "short": "no-macro-only-vibes"
-   },
-   "b": {
-    "name": "PCIFIC Esports",
-    "short": "PCF",
-    "logo": "https://api.citoapi.com/img/m/AZOOVr0YnFRwbco6TW-dE2U40eYKeBdMg9JdwSEr_7DstbYtntLQ5uI8bNO4MKHcMQNt3WFsq0Tfc9vC1YCsQZnAa5PW-Xprd0_bjCL-fI3qA8SUUJPfSIkkGL_oPA.png"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "GG Arena by Teknosa Season 2",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-breeze-of-glory-2026-round-2-3-373c6897a304",
-   "at": "2026-11-10T17:00:00.000Z",
-   "a": {
-    "name": "Huskies Esports",
-    "short": "huskies-esports"
-   },
-   "b": {
-    "name": "Macko Esports",
-    "short": "MCK",
-    "logo": "https://api.citoapi.com/img/m/AVw1aDxA_I7xUPz-A8eB4x9UFfAeblJovbz9EZ6X6VCbhz7o68ks0b3I9E71KPVZwtsfWeNj6qiUs9HeOEwJ0h3YvTAS_PqqibtI1NPFsc88B8PCaw.png"
-   },
-   "sa": 1,
-   "sb": 3,
-   "status": "completed",
-   "event": "Breeze of Glory 2026",
-   "bestOf": 5
-  },
-  {
-   "id": "lol-off-rivals-league-2026-season-season-2-playoffs-round-1-4-b0e72ec8b2d9",
-   "at": "2026-11-10T18:00:00.000Z",
-   "a": {
-    "name": "2 Massive",
-    "short": "2M",
-    "logo": "https://api.citoapi.com/img/m/AVJ2fzTJflE55haagTMOiCGuCz6VxuR0IORl2KQE1qQ6nMnz32OUpzzC3837IJATvcgOEZd5eJsYlNwJetHS-R-NJKgq07fGbwZXfFLbdZpEvFZ5i4Id.png"
-   },
-   "b": {
-    "name": "Northern Wolves Esports",
-    "short": "NORTHERN-WOLVES-ESPO"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "RIVALS LEAGUE Season 2 Playoffs",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-lpl-youth-academy-2026-day-4-1-c4339139598e",
-   "at": "2026-11-11T06:00:00.000Z",
-   "a": {
-    "name": "LYA-B",
-    "short": "lya-b"
-   },
-   "b": {
-    "name": "WeiboGaming",
-    "short": "WBG",
-    "logo": "https://api.citoapi.com/img/m/AVOkGHLC2sv8DxU-L22odf8Na1eBzjmo60CWEpNkr1sPwqNX9oiOdbSvr8Q4SeWmRY58w1Nzw-ybnrqFIc446weCS9j6MnWOMmzPOlbY7rIA6rdP.png"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "LPL Youth Academy 2026",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-match-117393592614464348",
-   "at": "2026-11-11T09:00:00.000Z",
-   "a": {
-    "name": "Ground Zero Gaming",
-    "short": "GZ",
-    "logo": "https://api.citoapi.com/img/m/AXG08wqVj-aG0UkgAb_GH306HknJqBdTmqJbE9HT409dlM0Q3V2fBkcqled4kQgsf1VXCmVyvmv77n1MLT1Q-OLvw-Sebs0NnFaPvzJbFsad9kU0sW2ip3JFFonj96qc5AD6nhHkz28V.png"
-   },
-   "b": {
-    "name": "Frank Esports",
-    "short": "FAK",
-    "logo": "https://api.citoapi.com/img/m/ATA6i7kRrXsE3oLM8Gmc3fkgCd1Lo4dOL6k9tziIp1gfDXO55QSwsqfyzZDfcYUW4KyNVI-ZFoBWoqGMgo1vdZe0rdPsupAqUg6IrbnKUCRzVuUgCk6qY91zuCBz1fbRNPfIc5D2duFMg8Cs.png"
-   },
-   "sa": 3,
-   "sb": 2,
-   "status": "completed",
-   "event": "Lcp Promotion 2026",
-   "bestOf": 5
-  },
-  {
-   "id": "lol-off-lpl-youth-academy-2026-day-4-2-9ae0e6f704ce",
-   "at": "2026-11-11T09:00:00.000Z",
-   "a": {
-    "name": "Ultra Prime",
-    "short": "UP",
-    "logo": "https://api.citoapi.com/img/m/AbLFbLrMeUQasfU2TX76HG-VwlviOmfPVauDdD01XmmfxjM9m4DSL1ZJXUIhy-gCIf_I09LKz87qwXI8uQGgtHuayPs3LfJy5qfkdLLoQw.png"
-   },
-   "b": {
-    "name": "Oh My God",
-    "short": "OMG",
-    "logo": "https://api.citoapi.com/img/m/AWwvVa0TFbhK8LIIH7kWwKVZor7Rq6y85msSiagqjMrxFz8i81FLwAcJyyjZ45TnE5jR45eQ2roY6v6mq4Vyzn-4SApbJ3yEEmKEjKhPbQ-jFVoJbTS4d5_mCZi4SrlmeLC2.png"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "LPL Youth Academy 2026",
-   "bestOf": 3
-  },
   {
    "id": "lol-off-lpl-youth-academy-2026-day-4-3-38fd6153605f",
    "at": "2026-11-11T12:00:00.000Z",
@@ -2027,9 +1846,9 @@
     "name": "Pilates &amp; Matcha",
     "short": "pilates-amp-matcha"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "ElmiilloR Invitational Cup 2026",
    "bestOf": 2
   },
@@ -2044,9 +1863,9 @@
     "name": "Lund Esports Organization OGs",
     "short": "LUND-ESPORTS-ORGANIZ"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 3,
+   "sb": 2,
+   "status": "completed",
    "event": "RIVALS LEAGUE Season 2 Playoffs",
    "bestOf": 5
   },
@@ -2061,9 +1880,9 @@
     "name": "El Reinado Del Terror",
     "short": "el-reinado-del-terror"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 1,
+   "status": "completed",
    "event": "ElmiilloR Invitational Cup 2026",
    "bestOf": 2
   },
@@ -2080,9 +1899,9 @@
     "short": "FSK",
     "logo": "https://api.citoapi.com/img/m/AbEBLyD0FGFm7xo3dX19neuEsmf4_p2WhnOs5J6D22CcVqJLhnkYyo_lr5pb-z4fPukPhi2PB_N6nGE8czbUMbcEsv1PKufvwd_G1I630Z5plzSJScBjpNuihvwJEx_v.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "Legends Premier League Season 5",
    "bestOf": 3
   },
@@ -2097,9 +1916,9 @@
     "name": "Quesazos",
     "short": "quesazos"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 1,
+   "status": "completed",
    "event": "ElmiilloR Invitational Cup 2026",
    "bestOf": 2
   },
