@@ -1,45 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-04T07:46:11.180Z",
- "upcomingFetched": "2026-12-03T11:58:47.761Z",
- "recentFetched": "2026-12-04T07:46:11.180Z",
+ "updated": "2026-12-04T16:42:30.560Z",
+ "upcomingFetched": "2026-12-04T16:42:30.560Z",
+ "recentFetched": "2026-12-04T16:42:30.560Z",
  "matches": [
-  {
-   "id": "lol-off-hellenic-legends-league-2026-season-super-cup-stage-1-round-1-4-dfd1dfd263e6",
-   "at": "2026-11-13T16:00:00.000Z",
-   "a": {
-    "name": "Hell ZeroLag",
-    "short": "HELL",
-    "logo": "https://api.citoapi.com/img/m/AdVop29_4RqiJ9QtXaex6knYCef4VDnNDrhiX0lZsiJ8qdHNsmKnXpSF0JMYHxSvQY3g0vQwIOHyJaNh-7FRSyuSdfyzLZ3XTYDlUAEu8opgQpIWPifKcA.png"
-   },
-   "b": {
-    "name": "New Generation Gaming",
-    "short": "new-generation-gaming"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "HLL 2026 Super Cup",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-hellenic-legends-league-2026-season-super-cup-stage-1-round-1-3-111de8fb080c",
-   "at": "2026-11-13T16:00:00.000Z",
-   "a": {
-    "name": "ALMO Players",
-    "short": "ALMO",
-    "logo": "https://api.citoapi.com/img/m/AZR15PTANiA28lCNyJRyqgxqNHCF3qmszeEOiD71ePQRduapTv13CmUpnxJ75C4xa7dblzwfZMqUvyHJd7g4ZpmJd6u6E4AAwDzDMjPGlAMJJI6Z_qzUW5iDmg.webp"
-   },
-   "b": {
-    "name": "Alpha Impact",
-    "short": "alpha-impact"
-   },
-   "sa": 1,
-   "sb": 2,
-   "status": "completed",
-   "event": "HLL 2026 Super Cup",
-   "bestOf": 3
-  },
   {
    "id": "lol-off-acl26fall-san-jose-state-university-vs-gamers-collecting-club-esports-2026-11-13-5bd3d1d7950a",
    "at": "2026-11-13T19:22:00.000Z",
@@ -2143,6 +2107,74 @@
    "b": {
     "name": "Los Chavalines",
     "short": "los-chavalines"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "ElmiilloR Invitational Cup 2026",
+   "bestOf": 2
+  },
+  {
+   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-6-3-8d783a00d74f",
+   "at": "2026-12-06T21:00:00.000Z",
+   "a": {
+    "name": "Pilates &amp; Matcha",
+    "short": "pilates-amp-matcha"
+   },
+   "b": {
+    "name": "Los Xokeros",
+    "short": "los-xokeros"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "ElmiilloR Invitational Cup 2026",
+   "bestOf": 2
+  },
+  {
+   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-7-1-1f754d58a5f3",
+   "at": "2026-12-07T15:00:00.000Z",
+   "a": {
+    "name": "Pilates &amp; Matcha",
+    "short": "pilates-amp-matcha"
+   },
+   "b": {
+    "name": "El Reinado Del Terror",
+    "short": "el-reinado-del-terror"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "ElmiilloR Invitational Cup 2026",
+   "bestOf": 2
+  },
+  {
+   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-7-2-95ba70c4c617",
+   "at": "2026-12-07T17:00:00.000Z",
+   "a": {
+    "name": "Coi",
+    "short": "coi"
+   },
+   "b": {
+    "name": "Pilates &amp; Matcha",
+    "short": "pilates-amp-matcha"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "ElmiilloR Invitational Cup 2026",
+   "bestOf": 2
+  },
+  {
+   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-7-3-1610932b5b33",
+   "at": "2026-12-07T19:00:00.000Z",
+   "a": {
+    "name": "Desqualificats",
+    "short": "desqualificats"
+   },
+   "b": {
+    "name": "Quesazos",
+    "short": "quesazos"
    },
    "sa": null,
    "sb": null,
