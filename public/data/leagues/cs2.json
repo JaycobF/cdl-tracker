@@ -1,309 +1,9 @@
 {
  "id": "cs2",
- "updated": "2026-12-03T11:58:47.761Z",
+ "updated": "2026-12-04T07:46:11.180Z",
  "upcomingFetched": "2026-12-03T11:58:47.761Z",
- "recentFetched": "2026-12-03T11:58:47.761Z",
+ "recentFetched": "2026-12-04T07:46:11.180Z",
  "matches": [
-  {
-   "id": "cs2-match-2400521",
-   "at": "2026-11-17T21:47:06.000Z",
-   "a": {
-    "name": "Envy",
-    "short": "ENVY",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/7247afa0b91e9aea7d492deb8f06fa90.svg"
-   },
-   "b": {
-    "name": "Metizport",
-    "short": "METIZPOR",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/454642d5b2a1bdea9abae04327bd2c5e.webp"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "Tipsport RUSH Brno 2026",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400357",
-   "at": "2026-11-18T10:37:36.000Z",
-   "a": {
-    "name": "NT",
-    "short": "NT",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/c9ed4ead309c4ae64bff189a4387df23.webp"
-   },
-   "b": {
-    "name": "ex-RUSTEC",
-    "short": "EXRUSTEC"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "NODWIN Clutch Series 14",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400522",
-   "at": "2026-11-18T11:51:40.000Z",
-   "a": {
-    "name": "Nexus",
-    "short": "NEXUS",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/11466876c9cc1b308d5f8309f078393a.webp"
-   },
-   "b": {
-    "name": "Iberian Soul",
-    "short": "IS",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/3e4a7c929a4caa5f376eccf0ac007e8a.webp"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "Tipsport RUSH Brno 2026",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400403",
-   "at": "2026-11-18T11:56:17.000Z",
-   "a": {
-    "name": "Balkan Outlaws",
-    "short": "BO"
-   },
-   "b": {
-    "name": "PCIFIC",
-    "short": "PCIFIC",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/31173c1ac3ac276ed19e41d804ef8fdc.webp"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "European Pro League Series 10",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400263",
-   "at": "2026-11-18T12:00:00.000Z",
-   "a": {
-    "name": "ex-RUSTEC",
-    "short": "EXRUSTEC"
-   },
-   "b": {
-    "name": "MOUZ NXT",
-    "short": "MOUZNXT",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/00ca50c3587519e67d5d1b31d74ec610.webp"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "CCT 2026 Europe Series 14",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400358",
-   "at": "2026-11-18T12:00:00.000Z",
-   "a": {
-    "name": "33",
-    "short": "33",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/4cb113879694b523b9c748c4006faec1.webp"
-   },
-   "b": {
-    "name": "Spirit Academy",
-    "short": "SA",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/45677b64e90b8b619c3fb082c18afc59.webp"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "NODWIN Clutch Series 14",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400440",
-   "at": "2026-11-18T13:41:26.000Z",
-   "a": {
-    "name": "Betclic",
-    "short": "BETCLIC",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/dbfd86fda3ecda278f74c1683b5fb21d.webp"
-   },
-   "b": {
-    "name": "BIG",
-    "short": "BIG",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/b6b03159d5cd2854818eef78d4060e1b.svg"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "Stake Ranked Episode 6",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400264",
-   "at": "2026-11-18T15:00:00.000Z",
-   "a": {
-    "name": "BAKS",
-    "short": "BAKS",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/c925a6d446e66fd050c441c49c45bfc7.webp"
-   },
-   "b": {
-    "name": "The Last Resort",
-    "short": "TLR",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/a1a916c08248df3ff8079d95348080a6.svg"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "CCT 2026 Europe Series 14",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400404",
-   "at": "2026-11-18T15:22:58.000Z",
-   "a": {
-    "name": "FORZE Reload",
-    "short": "FR",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/bb5dcd5558832da8e349f7a0eeb1bc5a.webp"
-   },
-   "b": {
-    "name": "G2 Ares",
-    "short": "G2ARES",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/9158a57c6e0e020169cc9b45501d3073.webp"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "European Pro League Series 10",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400523",
-   "at": "2026-11-18T15:40:38.000Z",
-   "a": {
-    "name": "Phantom",
-    "short": "PHANTOM",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/efa259edfdf9754d171e7d54624b9bb3.webp"
-   },
-   "b": {
-    "name": "Metizport",
-    "short": "METIZPOR",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/454642d5b2a1bdea9abae04327bd2c5e.webp"
-   },
-   "sa": 1,
-   "sb": 2,
-   "status": "completed",
-   "event": "Tipsport RUSH Brno 2026",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400441",
-   "at": "2026-11-18T16:24:17.000Z",
-   "a": {
-    "name": "UNiTY",
-    "short": "UNITY",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/963106ee965e1a1995de49bdbb86b762.webp"
-   },
-   "b": {
-    "name": "GamerLegion",
-    "short": "GAMERLEG",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/88e8d037e7167caefd0c92d45f4ada76.webp"
-   },
-   "sa": 1,
-   "sb": 2,
-   "status": "completed",
-   "event": "Stake Ranked Episode 6",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400442",
-   "at": "2026-11-18T16:40:00.000Z",
-   "a": {
-    "name": "Inner Circle",
-    "short": "IC",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/9e5e492be07c91a959dee1d876392043.webp"
-   },
-   "b": {
-    "name": "Sangal",
-    "short": "SANGAL",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0291a230080a547b01b2406fde4b2a0c.webp"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "Stake Ranked Episode 6",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400443",
-   "at": "2026-11-18T18:50:00.000Z",
-   "a": {
-    "name": "Ninjas in Pyjamas",
-    "short": "NIP",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/3d69c0ad0de004529d4b993c4fd9d856.webp"
-   },
-   "b": {
-    "name": "Luminosity",
-    "short": "LUMINOSI",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/dea2d12a0038a4ef7f83b9b776d67112.webp"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "Stake Ranked Episode 6",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400524",
-   "at": "2026-11-18T19:07:56.000Z",
-   "a": {
-    "name": "SINNERS",
-    "short": "SINNERS",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/fe04292a12771bc522b3f1012d8a0820.svg"
-   },
-   "b": {
-    "name": "Alliance",
-    "short": "ALLIANCE",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/8a96671354f8c43a864dc75a281c3183.webp"
-   },
-   "sa": 1,
-   "sb": 2,
-   "status": "completed",
-   "event": "Tipsport RUSH Brno 2026",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400359",
-   "at": "2026-11-18T19:08:37.000Z",
-   "a": {
-    "name": "FORZE Reload",
-    "short": "FR",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/bb5dcd5558832da8e349f7a0eeb1bc5a.webp"
-   },
-   "b": {
-    "name": "ex-INOX",
-    "short": "EXINOX"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "NODWIN Clutch Series 14",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400265",
-   "at": "2026-11-18T20:34:21.000Z",
-   "a": {
-    "name": "Leo",
-    "short": "LEO",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/5edf6ccae4779dc22bb759938f629fa4.webp"
-   },
-   "b": {
-    "name": "Walczaki",
-    "short": "WALCZAKI",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/60d1ef683fdb3e0b77e2d0ecd9da6207.webp"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "CCT 2026 Europe Series 14",
-   "bestOf": 3
-  },
   {
    "id": "cs2-match-2400525",
    "at": "2026-11-18T23:08:42.000Z",
@@ -6666,15 +6366,15 @@
     "short": "BB",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/9437604732f8a7f6b9217dc56ffe3ce3.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "CCT 2026 Europe Series 16",
    "bestOf": 3
   },
   {
    "id": "cs2-match-2400771",
-   "at": "2026-12-03T12:30:00.000Z",
+   "at": "2026-12-03T13:35:00.000Z",
    "a": {
     "name": "Aurora",
     "short": "AURORA",
@@ -6685,10 +6385,120 @@
     "short": "NIP",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/3d69c0ad0de004529d4b993c4fd9d856.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
    "event": "PGL Major Singapore 2026",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401038",
+   "at": "2026-12-03T13:54:50.029Z",
+   "a": {
+    "name": "Lavked",
+    "short": "LAVKED"
+   },
+   "b": {
+    "name": "Inner Circle Academy",
+    "short": "ICA",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/06cec3809a4bdf377d9293115aaf957b.png"
+   },
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
+   "event": "ESL Challenger League Season 52 Europe Cup 13",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2400934",
+   "at": "2026-12-03T13:57:15.195Z",
+   "a": {
+    "name": "ex-Alter Ego",
+    "short": "EAE"
+   },
+   "b": {
+    "name": "WXM",
+    "short": "WXM",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/a980fb218caf7a3dbeca21e48e053a8f.avif"
+   },
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
+   "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401039",
+   "at": "2026-12-03T13:57:27.066Z",
+   "a": {
+    "name": "G2 Ares",
+    "short": "G2ARES",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/9158a57c6e0e020169cc9b45501d3073.webp"
+   },
+   "b": {
+    "name": "33",
+    "short": "33",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/4cb113879694b523b9c748c4006faec1.webp"
+   },
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
+   "event": "ESL Challenger League Season 52 Europe Cup 13",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2400935",
+   "at": "2026-12-03T13:57:47.033Z",
+   "a": {
+    "name": "Legion",
+    "short": "LEGION",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/76838e2b389b30a59ee054392f836cbd.webp"
+   },
+   "b": {
+    "name": "Avengers",
+    "short": "AVENGERS"
+   },
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
+   "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2400936",
+   "at": "2026-12-03T13:57:49.175Z",
+   "a": {
+    "name": "Morningstar",
+    "short": "MORNINGS",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/c25eb3b864b3a71da8c842f225be45f2.webp"
+   },
+   "b": {
+    "name": "Revenge",
+    "short": "REVENGE",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/bed726b29e1c82064caa44ada1b4aff4.webp"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401041",
+   "at": "2026-12-03T13:59:04.804Z",
+   "a": {
+    "name": "Acend",
+    "short": "ACEND",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/6a97e49372552a9b0b28b46b0c6c702f.webp"
+   },
+   "b": {
+    "name": "Balkan Outlaws",
+    "short": "BO"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "ESL Challenger League Season 52 Europe Cup 13",
    "bestOf": 3
   },
   {
@@ -6703,9 +6513,9 @@
     "name": "THE GRIT",
     "short": "THEGRIT"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
    "bestOf": 3
   },
@@ -6721,9 +6531,9 @@
     "name": "TaiChangGu1",
     "short": "TAICHANG"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
    "bestOf": 3
   },
@@ -6739,64 +6549,9 @@
     "short": "THEHUNS",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/1401d01a8a8e66775093948c81336f4a.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400934",
-   "at": "2026-12-03T14:00:00.000Z",
-   "a": {
-    "name": "ex-Alter Ego",
-    "short": "EAE"
-   },
-   "b": {
-    "name": "WXM",
-    "short": "WXM",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/a980fb218caf7a3dbeca21e48e053a8f.avif"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400935",
-   "at": "2026-12-03T14:00:00.000Z",
-   "a": {
-    "name": "Legion",
-    "short": "LEGION",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/76838e2b389b30a59ee054392f836cbd.webp"
-   },
-   "b": {
-    "name": "Avengers",
-    "short": "AVENGERS"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400936",
-   "at": "2026-12-03T14:00:00.000Z",
-   "a": {
-    "name": "Morningstar",
-    "short": "MORNINGS",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/c25eb3b864b3a71da8c842f225be45f2.webp"
-   },
-   "b": {
-    "name": "Revenge",
-    "short": "REVENGE",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/bed726b29e1c82064caa44ada1b4aff4.webp"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 1,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
    "bestOf": 3
   },
@@ -6812,9 +6567,9 @@
     "short": "NEXVOID",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/3d2c04162ca17e9452df83d202bc56ed.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
    "bestOf": 3
   },
@@ -6831,9 +6586,9 @@
     "short": "SY",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0df6df79ee647cde41abdcf995a3068e.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 Europe Cup 13",
    "bestOf": 3
   },
@@ -6850,9 +6605,9 @@
     "short": "JS",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/8a19aeb7d6d4dffb81b302211c1f1d26.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 Europe Cup 13",
    "bestOf": 3
   },
@@ -6869,46 +6624,9 @@
     "short": "MOUZNXT",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/00ca50c3587519e67d5d1b31d74ec610.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "ESL Challenger League Season 52 Europe Cup 13",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2401038",
-   "at": "2026-12-03T14:00:00.000Z",
-   "a": {
-    "name": "Lavked",
-    "short": "LAVKED"
-   },
-   "b": {
-    "name": "Inner Circle Academy",
-    "short": "ICA",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/06cec3809a4bdf377d9293115aaf957b.png"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "ESL Challenger League Season 52 Europe Cup 13",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2401039",
-   "at": "2026-12-03T14:00:00.000Z",
-   "a": {
-    "name": "G2 Ares",
-    "short": "G2ARES",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/9158a57c6e0e020169cc9b45501d3073.webp"
-   },
-   "b": {
-    "name": "33",
-    "short": "33",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/4cb113879694b523b9c748c4006faec1.webp"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 Europe Cup 13",
    "bestOf": 3
   },
@@ -6924,28 +6642,67 @@
     "name": "VELQOR",
     "short": "VELQOR"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 Europe Cup 13",
    "bestOf": 3
   },
   {
-   "id": "cs2-match-2401041",
+   "id": "cs2-match-2400718",
    "at": "2026-12-03T14:00:00.000Z",
    "a": {
-    "name": "Acend",
-    "short": "ACEND",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/6a97e49372552a9b0b28b46b0c6c702f.webp"
+    "name": "GamerLegion",
+    "short": "GAMERLEG",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/88e8d037e7167caefd0c92d45f4ada76.webp"
    },
    "b": {
-    "name": "Balkan Outlaws",
-    "short": "BO"
+    "name": "BIG",
+    "short": "BIG",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/b6b03159d5cd2854818eef78d4060e1b.svg"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
+   "event": "ROG JOURNEY Winter 2026",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401042",
+   "at": "2026-12-03T14:00:00.000Z",
+   "a": {
+    "name": "mellren",
+    "short": "MELLREN",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/bbce0de9cef7c7f69b8e413b78f24f64.webp"
+   },
+   "b": {
+    "name": "NT",
+    "short": "NT",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/c9ed4ead309c4ae64bff189a4387df23.webp"
+   },
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 Europe Cup 13",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2400719",
+   "at": "2026-12-03T14:00:00.000Z",
+   "a": {
+    "name": "SAW",
+    "short": "SAW",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/d112db37f8a7015beceabb8c26efcc07.webp"
+   },
+   "b": {
+    "name": "EYEBALLERS",
+    "short": "EYEBALLE",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/51285b6ca855bd7a75f72ab6ccd3ce16.webp"
+   },
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
+   "event": "ROG JOURNEY Winter 2026",
    "bestOf": 3
   },
   {
@@ -6960,10 +6717,65 @@
     "short": "LEO",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/5edf6ccae4779dc22bb759938f629fa4.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "CCT 2026 Europe Series 16",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2400684",
+   "at": "2026-12-03T15:00:00.000Z",
+   "a": {
+    "name": "Spectre",
+    "short": "SPECTRE"
+   },
+   "b": {
+    "name": "MAYBE",
+    "short": "MAYBE",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/49b90c488c0eeb24498a5a7339174858.webp"
+   },
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
+   "event": "CCT 2026 Europe Series 15",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2400720",
+   "at": "2026-12-03T17:20:00.000Z",
+   "a": {
+    "name": "GamerLegion",
+    "short": "GAMERLEG",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/88e8d037e7167caefd0c92d45f4ada76.webp"
+   },
+   "b": {
+    "name": "SAW",
+    "short": "SAW",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/d112db37f8a7015beceabb8c26efcc07.webp"
+   },
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
+   "event": "ROG JOURNEY Winter 2026",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401046",
+   "at": "2026-12-03T17:59:44.373Z",
+   "a": {
+    "name": "MOUZ NXT",
+    "short": "MOUZNXT",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/00ca50c3587519e67d5d1b31d74ec610.webp"
+   },
+   "b": {
+    "name": "Lavked",
+    "short": "LAVKED"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "ESL Challenger League Season 52 Europe Cup 13",
    "bestOf": 3
   },
   {
@@ -6977,15 +6789,221 @@
     "name": "Spectre",
     "short": "SPECTRE"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "CCT 2026 Europe Series 16",
    "bestOf": 3
   },
   {
+   "id": "cs2-match-2401043",
+   "at": "2026-12-03T18:00:00.000Z",
+   "a": {
+    "name": "Johnny Speeds",
+    "short": "JS",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/8a19aeb7d6d4dffb81b302211c1f1d26.webp"
+   },
+   "b": {
+    "name": "magic",
+    "short": "MAGIC",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/b7af379661a8e04f6ebc442f39434735.webp"
+   },
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
+   "event": "ESL Challenger League Season 52 Europe Cup 13",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401047",
+   "at": "2026-12-03T18:00:00.000Z",
+   "a": {
+    "name": "INFINITE",
+    "short": "INFINITE",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/5ee730483d936e6e2873dbf45f963495.webp"
+   },
+   "b": {
+    "name": "33",
+    "short": "33",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/4cb113879694b523b9c748c4006faec1.webp"
+   },
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
+   "event": "ESL Challenger League Season 52 Europe Cup 13",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401044",
+   "at": "2026-12-03T18:00:00.000Z",
+   "a": {
+    "name": "SAW Youngsters",
+    "short": "SY",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0df6df79ee647cde41abdcf995a3068e.webp"
+   },
+   "b": {
+    "name": "PCIFIC",
+    "short": "PCIFIC",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/31173c1ac3ac276ed19e41d804ef8fdc.webp"
+   },
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
+   "event": "ESL Challenger League Season 52 Europe Cup 13",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401048",
+   "at": "2026-12-03T18:00:00.000Z",
+   "a": {
+    "name": "VELQOR",
+    "short": "VELQOR"
+   },
+   "b": {
+    "name": "G2 Ares",
+    "short": "G2ARES",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/9158a57c6e0e020169cc9b45501d3073.webp"
+   },
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
+   "event": "ESL Challenger League Season 52 Europe Cup 13",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2400685",
+   "at": "2026-12-03T18:00:00.000Z",
+   "a": {
+    "name": "Butterfly",
+    "short": "BUTTERFL",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/fdd1f8a41c1042ac4139dd5a00d58c61.webp"
+   },
+   "b": {
+    "name": "Noir Verse",
+    "short": "NV",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/3c4720cf4f05b7548a12dd8f73bae6a6.webp"
+   },
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
+   "event": "CCT 2026 Europe Series 15",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401049",
+   "at": "2026-12-03T18:00:00.000Z",
+   "a": {
+    "name": "Acend",
+    "short": "ACEND",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/6a97e49372552a9b0b28b46b0c6c702f.webp"
+   },
+   "b": {
+    "name": "mellren",
+    "short": "MELLREN",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/bbce0de9cef7c7f69b8e413b78f24f64.webp"
+   },
+   "sa": 1,
+   "sb": 0,
+   "status": "completed",
+   "event": "ESL Challenger League Season 52 Europe Cup 13",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401045",
+   "at": "2026-12-03T18:00:00.000Z",
+   "a": {
+    "name": "PRIVATE",
+    "short": "PRIVATE",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/4b2bc5e519d9c922200f0fb09f00d3a4.avif"
+   },
+   "b": {
+    "name": "Inner Circle Academy",
+    "short": "ICA",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/06cec3809a4bdf377d9293115aaf957b.png"
+   },
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
+   "event": "ESL Challenger League Season 52 Europe Cup 13",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401050",
+   "at": "2026-12-03T18:00:00.000Z",
+   "a": {
+    "name": "Balkan Outlaws",
+    "short": "BO"
+   },
+   "b": {
+    "name": "NT",
+    "short": "NT",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/c9ed4ead309c4ae64bff189a4387df23.webp"
+   },
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
+   "event": "ESL Challenger League Season 52 Europe Cup 13",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2400961",
+   "at": "2026-12-03T18:26:26.000Z",
+   "a": {
+    "name": "MEIA NOITE",
+    "short": "MN"
+   },
+   "b": {
+    "name": "BESTIA",
+    "short": "BESTIA",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/8f39c7d36daa0eab00a753a0540bf017.webp"
+   },
+   "sa": 0,
+   "sb": 1,
+   "status": "completed",
+   "event": "ESL Challenger League Season 52 South America Cup 4",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2400958",
+   "at": "2026-12-03T21:55:59.487Z",
+   "a": {
+    "name": "paiN",
+    "short": "PAIN",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/536b1fd4a83fbd5eb935e2d08bc51ab6.svg"
+   },
+   "b": {
+    "name": "RED Canids Academy",
+    "short": "RCA",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/126fc400b765aa8fa73ca14da1eb42f5.webp"
+   },
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
+   "event": "ESL Challenger League Season 52 South America Cup 4",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2400959",
+   "at": "2026-12-03T21:56:26.514Z",
+   "a": {
+    "name": "Isurus",
+    "short": "ISURUS",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/cff5b9b7ba1cff8074e93a9737eebf70.webp"
+   },
+   "b": {
+    "name": "Galorys",
+    "short": "GALORYS",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/493e8d665d287e90a2a4dc5acfbb10ef.webp"
+   },
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
+   "event": "ESL Challenger League Season 52 South America Cup 4",
+   "bestOf": 3
+  },
+  {
    "id": "cs2-match-2400954",
-   "at": "2026-12-03T22:00:00.000Z",
+   "at": "2026-12-03T21:56:31.564Z",
    "a": {
     "name": "DENDELE",
     "short": "DENDELE",
@@ -6996,15 +7014,15 @@
     "short": "BTH",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/10c5d4b95abfaee99b7207b446614350.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 South America Cup 4",
    "bestOf": 3
   },
   {
    "id": "cs2-match-2400955",
-   "at": "2026-12-03T22:00:00.000Z",
+   "at": "2026-12-03T21:56:32.501Z",
    "a": {
     "name": "AXORFY",
     "short": "AXORFY",
@@ -7015,9 +7033,28 @@
     "short": "PROCYON",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/71bf028e0e35d324e72eeb1f8dc3e96e.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
+   "event": "ESL Challenger League Season 52 South America Cup 4",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2400957",
+   "at": "2026-12-03T21:56:49.756Z",
+   "a": {
+    "name": "ALKA",
+    "short": "ALKA",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/f988514bd669e5568531ed83f320a56a.webp"
+   },
+   "b": {
+    "name": "BARCA",
+    "short": "BARCA",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/29e4e9876e96b35be1db798123693557.webp"
+   },
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 South America Cup 4",
    "bestOf": 3
   },
@@ -7033,66 +7070,9 @@
     "name": "BORRACHEIROS",
     "short": "BORRACHE"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "ESL Challenger League Season 52 South America Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400957",
-   "at": "2026-12-03T22:00:00.000Z",
-   "a": {
-    "name": "ALKA",
-    "short": "ALKA",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/f988514bd669e5568531ed83f320a56a.webp"
-   },
-   "b": {
-    "name": "BARCA",
-    "short": "BARCA",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/29e4e9876e96b35be1db798123693557.webp"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "ESL Challenger League Season 52 South America Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400958",
-   "at": "2026-12-03T22:00:00.000Z",
-   "a": {
-    "name": "paiN",
-    "short": "PAIN",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/536b1fd4a83fbd5eb935e2d08bc51ab6.svg"
-   },
-   "b": {
-    "name": "RED Canids Academy",
-    "short": "RCA",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/126fc400b765aa8fa73ca14da1eb42f5.webp"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "ESL Challenger League Season 52 South America Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400959",
-   "at": "2026-12-03T22:00:00.000Z",
-   "a": {
-    "name": "Isurus",
-    "short": "ISURUS",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/cff5b9b7ba1cff8074e93a9737eebf70.webp"
-   },
-   "b": {
-    "name": "Galorys",
-    "short": "GALORYS",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/493e8d665d287e90a2a4dc5acfbb10ef.webp"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 South America Cup 4",
    "bestOf": 3
   },
@@ -7109,28 +7089,66 @@
     "short": "LC",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/2d37607d6c216b1dd088d831173cb4bb.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 South America Cup 4",
    "bestOf": 3
   },
   {
-   "id": "cs2-match-2400961",
-   "at": "2026-12-03T22:00:00.000Z",
+   "id": "cs2-match-2400988",
+   "at": "2026-12-04T01:57:08.934Z",
    "a": {
-    "name": "MEIA NOITE",
-    "short": "MN"
+    "name": "LAG",
+    "short": "LAG",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/1767d57fdef82006ac8f736a0f56ffee.webp"
    },
    "b": {
-    "name": "BESTIA",
-    "short": "BESTIA",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/8f39c7d36daa0eab00a753a0540bf017.webp"
+    "name": "NuTorious",
+    "short": "NUTORIOU",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/48dd2f8ef732dde7b96b54573b8153c5.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "ESL Challenger League Season 52 South America Cup 4",
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
+   "event": "ESL Challenger League Season 52 North America Cup 4",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2400990",
+   "at": "2026-12-04T01:57:10.621Z",
+   "a": {
+    "name": "Desi Boyz",
+    "short": "DESIBOYZ"
+   },
+   "b": {
+    "name": "EMPIRE",
+    "short": "EMPIRE",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/fb351b672065bb7aa043a5e5c22df6b8.webp"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "ESL Challenger League Season 52 North America Cup 4",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2400989",
+   "at": "2026-12-04T01:57:19.388Z",
+   "a": {
+    "name": "KODEX",
+    "short": "KODEX",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/961aec48f70893f95b41243f4ecfcb05.webp"
+   },
+   "b": {
+    "name": "regain",
+    "short": "REGAIN",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/83d25b70ba5e78a4d39f801c78199265.webp"
+   },
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
+   "event": "ESL Challenger League Season 52 North America Cup 4",
    "bestOf": 3
   },
   {
@@ -7146,9 +7164,9 @@
     "short": "WG",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/ce0b7edf0fc9eafad20bad1599e6dd1e.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 North America Cup 4",
    "bestOf": 3
   },
@@ -7165,9 +7183,9 @@
     "short": "IS",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/114a7640c9c289efffafa80a28065b19.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 North America Cup 4",
    "bestOf": 3
   },
@@ -7184,9 +7202,9 @@
     "short": "VILLAINO",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/b8b54d2efa48267fb7c2d39abccaf156.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 North America Cup 4",
    "bestOf": 3
   },
@@ -7202,65 +7220,9 @@
     "short": "MARSBORN",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/3da4ca9ea4931c597cd1bbca72aced80.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "ESL Challenger League Season 52 North America Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400988",
-   "at": "2026-12-04T02:00:00.000Z",
-   "a": {
-    "name": "LAG",
-    "short": "LAG",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/1767d57fdef82006ac8f736a0f56ffee.webp"
-   },
-   "b": {
-    "name": "NuTorious",
-    "short": "NUTORIOU",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/48dd2f8ef732dde7b96b54573b8153c5.webp"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "ESL Challenger League Season 52 North America Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400989",
-   "at": "2026-12-04T02:00:00.000Z",
-   "a": {
-    "name": "KODEX",
-    "short": "KODEX",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/961aec48f70893f95b41243f4ecfcb05.webp"
-   },
-   "b": {
-    "name": "regain",
-    "short": "REGAIN",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/83d25b70ba5e78a4d39f801c78199265.webp"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "ESL Challenger League Season 52 North America Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400990",
-   "at": "2026-12-04T02:00:00.000Z",
-   "a": {
-    "name": "Desi Boyz",
-    "short": "DESIBOYZ"
-   },
-   "b": {
-    "name": "EMPIRE",
-    "short": "EMPIRE",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/fb351b672065bb7aa043a5e5c22df6b8.webp"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 North America Cup 4",
    "bestOf": 3
   },
@@ -7277,10 +7239,48 @@
     "short": "WAR",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/aa31b91c6baddec8f1cd70ccf90a7169.svg"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 North America Cup 4",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2400772",
+   "at": "2026-12-04T03:55:37.383Z",
+   "a": {
+    "name": "MOUZ",
+    "short": "MOUZ",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0ad08abfc7542d74ca19505208967289.svg"
+   },
+   "b": {
+    "name": "Nemiga",
+    "short": "NEMIGA",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/e7cf8239c8a0af13105344085234ef8e.webp"
+   },
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
+   "event": "PGL Major Singapore 2026",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2400773",
+   "at": "2026-12-04T03:55:37.586Z",
+   "a": {
+    "name": "G2",
+    "short": "G2",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/a602501b47997540e5b51a5b49895204.webp"
+   },
+   "b": {
+    "name": "Legacy",
+    "short": "LEGACY",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/6e72fb54a4e09a5c6e4564710cea5913.webp"
+   },
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
+   "event": "PGL Major Singapore 2026",
    "bestOf": 3
   },
   {

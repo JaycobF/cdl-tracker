@@ -1,100 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-03T11:58:47.761Z",
+ "updated": "2026-12-04T07:46:11.180Z",
  "upcomingFetched": "2026-12-03T11:58:47.761Z",
- "recentFetched": "2026-12-03T11:58:47.761Z",
+ "recentFetched": "2026-12-04T07:46:11.180Z",
  "matches": [
-  {
-   "id": "lol-off-lpl-youth-academy-2026-day-5-3-c7bc8ba3eca6",
-   "at": "2026-11-12T12:00:00.000Z",
-   "a": {
-    "name": "LYA-A",
-    "short": "lya-a"
-   },
-   "b": {
-    "name": "LYA-B",
-    "short": "lya-b"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "LPL Youth Academy 2026",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-hellenic-legends-league-2026-season-super-cup-stage-1-round-2-1-8826f70ae5fd",
-   "at": "2026-11-12T16:00:00.000Z",
-   "a": {
-    "name": "Gamespace M.C.",
-    "short": "GSMC",
-    "logo": "https://api.citoapi.com/img/m/AZ_Y-MTRp5yFo9hMJR3LjRiNyy6ZzNn4-ITXVYBtyU8VPAGVkZROYorAvyeLEQlOjRDsIDlbKHLVHxTkvb4J_nrqm1-W4BuJQatF_CGaZYWUzRlrBYXHR-zk-WpWFowplc3DyLlw6i4t.png"
-   },
-   "b": {
-    "name": "Spartans EU",
-    "short": "SPAR",
-    "logo": "https://api.citoapi.com/img/m/AdtXGH5DcakfaUcKd6n9fMOEtuLy76XxFiKJBlxHlBVItV8u5tfmbYmcGHrV471Qn6bA7XzO8-d8i59IyQ5haznCCU6ObaitOwzzqCusCmviL1xHhjspyefGUfGXX4kCErc.png"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "HLL 2026 Super Cup",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-acl26fall-kits-esports-vs-next-level-esports-2026-11-13-a1e1d48e6db9",
-   "at": "2026-11-13T01:50:00.000Z",
-   "a": {
-    "name": "Kits Esports",
-    "short": "KITS",
-    "logo": "https://api.citoapi.com/img/m/AZ8qEGNbK3dNBtn07GelaFBiXNyu-07I4cmaveNENKr51WKtgBfcotAeUeYFqii4daCs9FO6kJyewww-NOyo3KyAFzipYU4r-iqLFauNPCGDL3rnYu3Tx3KYHKxagW3X.png"
-   },
-   "b": {
-    "name": "Next Level Esports",
-    "short": "NEXT-LEVEL-ESPORTS"
-   },
-   "sa": 1,
-   "sb": 2,
-   "status": "completed",
-   "event": "ACL 2026 Fall",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-acl26fall-university-of-pikeville-vs-contingent-esports-2026-11-13-12498e02ecfa",
-   "at": "2026-11-13T01:53:00.000Z",
-   "a": {
-    "name": "University of Pikeville",
-    "short": "university-of-pikeville"
-   },
-   "b": {
-    "name": "Contingent Esports",
-    "short": "CONT",
-    "logo": "https://api.citoapi.com/img/m/ATHywN3uNG0dC_PNhbdXUoHtNXrnFqnrYaBONdIkeJiBgLq3uOnwZlr67j7qQanreWzKDhMj_lD9vF6tsoqf1SleK9P3rBT0h7i8LxtJ1jN3iCgOnl1ppOsW.png"
-   },
-   "sa": 1,
-   "sb": 2,
-   "status": "completed",
-   "event": "ACL 2026 Fall",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-match-117393592614464360",
-   "at": "2026-11-13T06:00:00.000Z",
-   "a": {
-    "name": "Saigon Warrior",
-    "short": "SGW",
-    "logo": "https://api.citoapi.com/img/m/AdskOOFgldCbY5oa3Y_9NSJEjA2iWNFWnwbIkARqmY46bfskC_Tg_L9FSF8XtRahg2rhbUEgyuC4My75BLfR7N6fvEOVv22M8KeMmi-aWMpMfO8qIfxfVFZLAQXa8RFuH7kztt0T6kak46U.png"
-   },
-   "b": {
-    "name": "DetonatioN FocusMe",
-    "short": "DFM",
-    "logo": "https://api.citoapi.com/img/m/AVC2KR-6OwV0pfgzEQERPj01t7FTc01ThLVHbGk3qZ7Fwy_qcGAKH9T5D5g3Yal7IpUnvURaKBL-CqoqHALoHSNPcea4yR8go3ak3O5o5o4pMzhGNss.png"
-   },
-   "sa": 3,
-   "sb": 1,
-   "status": "completed",
-   "event": "Lcp Promotion 2026",
-   "bestOf": 5
-  },
   {
    "id": "lol-off-hellenic-legends-league-2026-season-super-cup-stage-1-round-1-4-dfd1dfd263e6",
    "at": "2026-11-13T16:00:00.000Z",
@@ -1692,23 +1601,6 @@
    "bestOf": 2
   },
   {
-   "id": "lol-off-acl26fall-next-level-esports-vs-classic-esports-gold-2026-12-01-82a5faa6a486",
-   "at": "2026-12-01T01:00:00.000Z",
-   "a": {
-    "name": "Next Level Esports",
-    "short": "NEXT-LEVEL-ESPORTS"
-   },
-   "b": {
-    "name": "Classic eSports Gold",
-    "short": "classic-esports-gold"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "ACL 2026 Fall",
-   "bestOf": 3
-  },
-  {
    "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-2-1-39181be97f1a",
    "at": "2026-12-01T15:00:00.000Z",
    "a": {
@@ -1882,23 +1774,6 @@
    "bestOf": 2
   },
   {
-   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-4-1-f27e94964854",
-   "at": "2026-12-03T15:00:00.000Z",
-   "a": {
-    "name": "Coi",
-    "short": "coi"
-   },
-   "b": {
-    "name": "Quesazos",
-    "short": "quesazos"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "ElmiilloR Invitational Cup 2026",
-   "bestOf": 2
-  },
-  {
    "id": "lol-off-lpls5-wlgaming-esports-vs-fsk-2026-12-0-48dcb26fb297",
    "at": "2026-12-03T16:45:00.000Z",
    "a": {
@@ -1911,11 +1786,11 @@
     "short": "FSK",
     "logo": "https://api.citoapi.com/img/m/AbEBLyD0FGFm7xo3dX19neuEsmf4_p2WhnOs5J6D22CcVqJLhnkYyo_lr5pb-z4fPukPhi2PB_N6nGE8czbUMbcEsv1PKufvwd_G1I630Z5plzSJScBjpNuihvwJEx_v.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 3,
+   "sb": 1,
+   "status": "completed",
    "event": "Legends Premier League Season 5",
-   "bestOf": 3
+   "bestOf": 5
   },
   {
    "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-4-2-f0bd68224835",
@@ -1928,9 +1803,26 @@
     "name": "El Reinado Del Terror",
     "short": "el-reinado-del-terror"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
+   "event": "ElmiilloR Invitational Cup 2026",
+   "bestOf": 2
+  },
+  {
+   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-4-1-f27e94964854",
+   "at": "2026-12-03T19:00:00.000Z",
+   "a": {
+    "name": "Coi",
+    "short": "coi"
+   },
+   "b": {
+    "name": "Quesazos",
+    "short": "quesazos"
+   },
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "ElmiilloR Invitational Cup 2026",
    "bestOf": 2
   },
@@ -1962,9 +1854,9 @@
     "name": "Los Xokeros",
     "short": "los-xokeros"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "ElmiilloR Invitational Cup 2026",
    "bestOf": 2
   },
