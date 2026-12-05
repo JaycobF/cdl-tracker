@@ -1,28 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-05T13:51:41.361Z",
- "upcomingFetched": "2026-12-04T16:42:30.560Z",
+ "updated": "2026-12-05T21:47:33.586Z",
+ "upcomingFetched": "2026-12-05T21:47:33.586Z",
  "recentFetched": "2026-12-05T13:51:41.361Z",
  "matches": [
-  {
-   "id": "lol-match-115660540726095133",
-   "at": "2026-11-14T20:00:00.000Z",
-   "a": {
-    "name": "Gen.G Esports",
-    "short": "GEN",
-    "logo": "https://api.citoapi.com/img/m/AQwSpx6OtprKg6YK2qL1tIXauo6g3bOoiYHFDEzmdZIx8lrS41I_SbIa0sVMr-N-QG-Yqx21ywQtgsafzt0rLkVs0tZrBxACP3cqxRN5vnh9x7962volHQc896rhzXC-.png"
-   },
-   "b": {
-    "name": "BILIBILI GAMING",
-    "short": "BLG",
-    "logo": "https://api.citoapi.com/img/m/ATwYW4-u2h4kO8bivoeiB5tKIbd4DKJpg1Sxu5cZqKEVCHcIhg7E07ziTVHyun6f_NXf8-ad0iREfky-D7iqKngNaGDegXo2o5Wnp-1uEqMEFTs-Em-PNkvuTDpGnl78zHuHQl2JRB1F3k9LAw.png"
-   },
-   "sa": 1,
-   "sb": 3,
-   "status": "completed",
-   "event": "Worlds 2026",
-   "bestOf": 5
-  },
   {
    "id": "lol-off-hellenic-legends-league-2026-season-super-cup-stage-1-round-2-2-587c26b81526",
    "at": "2026-11-15T16:00:00.000Z",
@@ -2218,6 +2199,25 @@
    "bestOf": 2
   },
   {
+   "id": "lol-off-lpls5-arctic-pandas-oy-vs-wlgaming-espo-df231b34f4eb",
+   "at": "2026-12-07T16:00:00.000Z",
+   "a": {
+    "name": "Arctic Pandas",
+    "short": "AP",
+    "logo": "https://api.citoapi.com/img/m/AR7ktrbiqWlehKS-I3-s2lVNTcZD4lYwN1c63rUIGX1nNq89jybTq3SMGtJC9yblZozh_Rq2aqSEzr2Egoc9TkgRLmO27oIh6FlMwSV7k_za3700Dg.png"
+   },
+   "b": {
+    "name": "WLGaming",
+    "short": "WLG",
+    "logo": "https://api.citoapi.com/img/m/AWevJ4R0zw3buILKYk4HebuSUyTc4TJBffGhY2zLF8voYARbPo0vvsXjvJq-mNYE0iywgUfk2e4XLZANvlg7unlENGjwNlkNM6ZTwQ.png"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Legends Premier League Season 5",
+   "bestOf": 5
+  },
+  {
    "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-7-2-95ba70c4c617",
    "at": "2026-12-07T17:00:00.000Z",
    "a": {
@@ -2250,6 +2250,108 @@
    "status": "upcoming",
    "event": "ElmiilloR Invitational Cup 2026",
    "bestOf": 2
+  },
+  {
+   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-7-4-6f9623cc74cc",
+   "at": "2026-12-07T21:00:00.000Z",
+   "a": {
+    "name": "Sakura",
+    "short": "sakura"
+   },
+   "b": {
+    "name": "Los Xokeros",
+    "short": "los-xokeros"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "ElmiilloR Invitational Cup 2026",
+   "bestOf": 2
+  },
+  {
+   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-8-1-83601c742aa9",
+   "at": "2026-12-08T15:00:00.000Z",
+   "a": {
+    "name": "Coi",
+    "short": "coi"
+   },
+   "b": {
+    "name": "El Reinado Del Terror",
+    "short": "el-reinado-del-terror"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "ElmiilloR Invitational Cup 2026",
+   "bestOf": 2
+  },
+  {
+   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-8-2-fc87ad48fc9b",
+   "at": "2026-12-08T17:00:00.000Z",
+   "a": {
+    "name": "Pilates &amp; Matcha",
+    "short": "pilates-amp-matcha"
+   },
+   "b": {
+    "name": "Quesazos",
+    "short": "quesazos"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "ElmiilloR Invitational Cup 2026",
+   "bestOf": 2
+  },
+  {
+   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-8-3-7bb1ae6f4135",
+   "at": "2026-12-08T19:00:00.000Z",
+   "a": {
+    "name": "Sakura",
+    "short": "sakura"
+   },
+   "b": {
+    "name": "Los Chavalines",
+    "short": "los-chavalines"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "ElmiilloR Invitational Cup 2026",
+   "bestOf": 2
+  },
+  {
+   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-8-4-354bf3371b89",
+   "at": "2026-12-08T21:00:00.000Z",
+   "a": {
+    "name": "Desqualificats",
+    "short": "desqualificats"
+   },
+   "b": {
+    "name": "Los Xokeros",
+    "short": "los-xokeros"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "ElmiilloR Invitational Cup 2026",
+   "bestOf": 2
+  },
+  {
+   "id": "lol-off-rivals-league-2026-season-season-2-play-dc0fe655a643",
+   "at": "2026-12-12T15:00:00.000Z",
+   "a": {
+    "name": "Tung Sahur Mid",
+    "short": "tung-sahur-mid"
+   },
+   "b": {
+    "name": "Turbo Gaming",
+    "short": "turbo-gaming"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "RIVALS LEAGUE Season 2 Playoffs",
+   "bestOf": 5
   }
  ]
 }
