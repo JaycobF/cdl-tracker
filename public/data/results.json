@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:33:41.400Z",
+ "updated": "2026-12-05T04:45:02.209Z",
  "source": "Cito API",
  "matches": {},
  "extra": [
@@ -9,6 +9,24 @@
    "a": "BOS",
    "b": "C9NY",
    "sa": 1,
+   "sb": 3,
+   "event": "CDL Kickoff Pro-AM Tournament"
+  },
+  {
+   "id": "11d63799-360a-4f36-99ac-0e168a65c433",
+   "at": "2026-12-04T22:00:00.000Z",
+   "a": "VAN",
+   "b": "RYD",
+   "sa": 0,
+   "sb": 3,
+   "event": "CDL Kickoff Pro-AM Tournament"
+  },
+  {
+   "id": "7e8d529e-8fb9-4359-b3a4-50b49be8b9e2",
+   "at": "2026-12-04T23:30:00.000Z",
+   "a": "CAR",
+   "b": "LAT",
+   "sa": 0,
    "sb": 3,
    "event": "CDL Kickoff Pro-AM Tournament"
   }
