@@ -1,8 +1,8 @@
 {
  "id": "lol",
- "updated": "2026-12-05T04:45:02.209Z",
+ "updated": "2026-12-05T13:51:41.361Z",
  "upcomingFetched": "2026-12-04T16:42:30.560Z",
- "recentFetched": "2026-12-05T04:45:02.209Z",
+ "recentFetched": "2026-12-05T13:51:41.361Z",
  "matches": [
   {
    "id": "lol-match-115660540726095133",
@@ -1699,9 +1699,9 @@
     "name": "Sakura",
     "short": "sakura"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 1,
+   "status": "completed",
    "event": "ElmiilloR Invitational Cup 2026",
    "bestOf": 2
   },
@@ -1716,9 +1716,9 @@
     "name": "El Reinado Del Terror",
     "short": "el-reinado-del-terror"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "ElmiilloR Invitational Cup 2026",
    "bestOf": 2
   },
@@ -1733,9 +1733,9 @@
     "name": "Los Xokeros",
     "short": "los-xokeros"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "ElmiilloR Invitational Cup 2026",
    "bestOf": 2
   },
