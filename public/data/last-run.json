@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T11:57:21.457Z",
+ "at": "2026-12-06T20:19:44.411Z",
  "leagues": {
   "cdl": {
    "ok": true,
@@ -8,8 +8,8 @@
      "path": "/cod/matches/recent?limit=50",
      "ok": true,
      "shape": {
-      "top": "success,count,total,pagination,data",
-      "count": 50,
+      "top": "success,count,total,pagination,data,meta",
+      "count": 43,
       "firstKeys": [
        "id",
        "matchId",
@@ -190,6 +190,8 @@
         "countryName",
         "countryCode",
         "worldRanking",
+        "alternateLogoUrl",
+        "darkUiLogoUrl",
         "worldRankingStatus",
         "vrsRanking",
         "vrsRankingStatus",
@@ -205,6 +207,8 @@
         "countryName",
         "countryCode",
         "worldRanking",
+        "alternateLogoUrl",
+        "darkUiLogoUrl",
         "worldRankingStatus",
         "vrsRanking",
         "vrsRankingStatus",

@@ -1,81 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-06T03:03:40.048Z",
+ "updated": "2026-12-06T20:19:44.411Z",
  "upcomingFetched": "2026-12-05T21:47:33.586Z",
- "recentFetched": "2026-12-06T11:57:21.457Z",
+ "recentFetched": "2026-12-06T20:19:44.411Z",
  "matches": [
-  {
-   "id": "lol-off-hellenic-legends-league-2026-season-super-cup-stage-1-round-2-2-587c26b81526",
-   "at": "2026-11-15T16:00:00.000Z",
-   "a": {
-    "name": "WLGaming",
-    "short": "WLG",
-    "logo": "https://api.citoapi.com/img/m/AWevJ4R0zw3buILKYk4HebuSUyTc4TJBffGhY2zLF8voYARbPo0vvsXjvJq-mNYE0iywgUfk2e4XLZANvlg7unlENGjwNlkNM6ZTwQ.png"
-   },
-   "b": {
-    "name": "Noxium",
-    "short": "noxium"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "HLL 2026 Super Cup",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-breeze-of-glory-2026-round-4-1-87207fad761c",
-   "at": "2026-11-15T17:00:00.000Z",
-   "a": {
-    "name": "Zena Esports",
-    "short": "ZENA",
-    "logo": "https://api.citoapi.com/img/m/AQsrKKUt1ehNVTgrUJAASRzG5Az5pvVrMtoIeVQD8zllcYHoRvHVtPELLrJEkUdocaBlr1YTMBaIxmleOaU5uQFGTSaQMNvFwNtSZ0LzcxV1Vp_cM_i1drV1IDfJs3j2lnzE5aIdHWsilARMfo7BHF0YbWDZaKg.png"
-   },
-   "b": {
-    "name": "HMBLE",
-    "short": "HMB",
-    "logo": "https://api.citoapi.com/img/m/AQ7RcpNWVMtUDNOLTaIYuVb09CTvDPT6Y14yIqmMx7N2NacyH_PCdRVEWoelY2SqQX3eI_DpXnhFSL7BIRFbWD-O8hpRLqOjbrhOW5qaz05mCVHn2_IWo19cgPSld5r1ieLeLzxB.png"
-   },
-   "sa": 1,
-   "sb": 3,
-   "status": "completed",
-   "event": "Breeze of Glory 2026",
-   "bestOf": 5
-  },
-  {
-   "id": "lol-off-rivals-league-2026-season-season-2-playoffs-round-1-5-f5d6ede34efb",
-   "at": "2026-11-15T17:30:00.000Z",
-   "a": {
-    "name": "Flame hard",
-    "short": "FLH",
-    "logo": "https://api.citoapi.com/img/m/Aeaew1jlBuE1xlj8COgXpyISkWScQy16jMdPvM377my_rYRE5-StNFeCJWjyVWjGf_FrM8z1sBB5KlAoOd7M9nidfMieQTJa7g26DjjJdrC373DOF7LIIpgnsV5G.png"
-   },
-   "b": {
-    "name": "Lund Esports Organization OGs",
-    "short": "LUND-ESPORTS-ORGANIZ"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "RIVALS LEAGUE Season 2 Playoffs",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-rivals-league-2026-season-season-2-playoffs-round-1-6-207cd3397b2e",
-   "at": "2026-11-15T19:00:00.000Z",
-   "a": {
-    "name": "Northern Wolves Esports",
-    "short": "NORTHERN-WOLVES-ESPO"
-   },
-   "b": {
-    "name": "Turbo Gaming",
-    "short": "turbo-gaming"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "RIVALS LEAGUE Season 2 Playoffs",
-   "bestOf": 3
-  },
   {
    "id": "lol-off-acl26fall-dorado-gaming-black-vs-jigglypuff-guild-2026-11-16-473af7827c81",
    "at": "2026-11-16T01:14:00.000Z",
@@ -1618,23 +1546,6 @@
    "bestOf": 2
   },
   {
-   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-4-3-cc0e4ef9cd91",
-   "at": "2026-12-03T19:00:00.000Z",
-   "a": {
-    "name": "Sakura",
-    "short": "sakura"
-   },
-   "b": {
-    "name": "Pilates &amp; Matcha",
-    "short": "pilates-amp-matcha"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "ElmiilloR Invitational Cup 2026",
-   "bestOf": 2
-  },
-  {
    "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-4-4-7b6ac659040c",
    "at": "2026-12-03T21:00:00.000Z",
    "a": {
@@ -2105,9 +2016,9 @@
     "name": "SK Gaming Avarosa",
     "short": "sk-gaming-avarosa"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 3,
+   "sb": 0,
+   "status": "completed",
    "event": "Nova Series 2026 Playoffs",
    "bestOf": 5
   },

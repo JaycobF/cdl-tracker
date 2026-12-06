@@ -1,8 +1,8 @@
 {
  "id": "cs2",
- "updated": "2026-12-06T11:57:21.457Z",
+ "updated": "2026-12-06T20:19:44.411Z",
  "upcomingFetched": "2026-12-05T21:47:33.586Z",
- "recentFetched": "2026-12-06T11:57:21.457Z",
+ "recentFetched": "2026-12-06T20:19:44.411Z",
  "matches": [
   {
    "id": "cs2-match-2400562",
@@ -6738,25 +6738,6 @@
    "bestOf": 3
   },
   {
-   "id": "cs2-match-2400787",
-   "at": "2026-12-06T08:30:00.000Z",
-   "a": {
-    "name": "Natus Vincere",
-    "short": "NV",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/33aea6490b84e8284318ac8d52d9b8f3.svg"
-   },
-   "b": {
-    "name": "Aurora",
-    "short": "AURORA",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/3a93403cb145304a3bef0105c002d8b8.webp"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "PGL Major Singapore 2026",
-   "bestOf": 3
-  },
-  {
    "id": "cs2-match-2401081",
    "at": "2026-12-06T08:59:46.610Z",
    "a": {
@@ -6787,9 +6768,9 @@
     "short": "GENONE",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/8d3280d5ea49595ba7b47d70ac00686c.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
    "event": "CCT 2026 Europe Series 15",
    "bestOf": 3
   },
@@ -6813,6 +6794,44 @@
    "bestOf": 3
   },
   {
+   "id": "cs2-match-2400946",
+   "at": "2026-12-06T09:59:48.815Z",
+   "a": {
+    "name": "Staqued",
+    "short": "STAQUED",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/2c4c26b799f99bd8f3fccbca0fc5d022.webp"
+   },
+   "b": {
+    "name": "KZG",
+    "short": "KZG",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/affab61789c6a09c5e7099ebf428e8f2.webp"
+   },
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
+   "event": "ESL Challenger League Season 52 Oceania Cup 4",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2400787",
+   "at": "2026-12-06T10:00:00.000Z",
+   "a": {
+    "name": "Natus Vincere",
+    "short": "NV",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/33aea6490b84e8284318ac8d52d9b8f3.svg"
+   },
+   "b": {
+    "name": "Aurora",
+    "short": "AURORA",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/3a93403cb145304a3bef0105c002d8b8.webp"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "PGL Major Singapore 2026",
+   "bestOf": 3
+  },
+  {
    "id": "cs2-match-2400944",
    "at": "2026-12-06T10:00:00.000Z",
    "a": {
@@ -6824,9 +6843,9 @@
     "name": "MARKandLARRY",
     "short": "MARKANDL"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 Oceania Cup 4",
    "bestOf": 3
   },
@@ -6843,28 +6862,9 @@
     "short": "GZ",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/cbf3bfe721f76b4c99836c35f3fe1210.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "ESL Challenger League Season 52 Oceania Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400946",
-   "at": "2026-12-06T10:00:00.000Z",
-   "a": {
-    "name": "Staqued",
-    "short": "STAQUED",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/2c4c26b799f99bd8f3fccbca0fc5d022.webp"
-   },
-   "b": {
-    "name": "KZG",
-    "short": "KZG",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/affab61789c6a09c5e7099ebf428e8f2.webp"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 Oceania Cup 4",
    "bestOf": 3
   },
@@ -6880,48 +6880,29 @@
     "name": "Zylic",
     "short": "ZYLIC"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 Oceania Cup 4",
    "bestOf": 3
   },
   {
-   "id": "cs2-match-2400788",
-   "at": "2026-12-06T11:00:00.000Z",
+   "id": "cs2-match-2401082",
+   "at": "2026-12-06T11:30:00.000Z",
    "a": {
-    "name": "MOUZ",
-    "short": "MOUZ",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0ad08abfc7542d74ca19505208967289.svg"
+    "name": "Vexar",
+    "short": "VEXAR",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/ccb434cc5f5c62633dabcd38bd104ab2.webp"
    },
    "b": {
-    "name": "Spirit",
-    "short": "SPIRIT",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/608894028d96779c209b2fb4c03da37c.webp"
+    "name": "DONSTU",
+    "short": "DONSTU",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/e002e8bc84e75281763e57434e538681.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "PGL Major Singapore 2026",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400695",
-   "at": "2026-12-06T12:00:00.000Z",
-   "a": {
-    "name": "WBT",
-    "short": "WBT",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/c8c732a2a2926b38a5c48070128b6ab8.webp"
-   },
-   "b": {
-    "name": "LUNTIKI",
-    "short": "LUNTIKI",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0174f39ec144cec4b79ee0e97931bf32.webp"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "CCT 2026 Europe Series 15",
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
+   "event": "European Pro League Series 11",
    "bestOf": 3
   },
   {
@@ -6937,10 +6918,48 @@
     "short": "LEO",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/5edf6ccae4779dc22bb759938f629fa4.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "CCT 2026 Europe Series 16",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2400788",
+   "at": "2026-12-06T12:17:22.694Z",
+   "a": {
+    "name": "MOUZ",
+    "short": "MOUZ",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0ad08abfc7542d74ca19505208967289.svg"
+   },
+   "b": {
+    "name": "Spirit",
+    "short": "SPIRIT",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/608894028d96779c209b2fb4c03da37c.webp"
+   },
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
+   "event": "PGL Major Singapore 2026",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2400695",
+   "at": "2026-12-06T12:21:45.900Z",
+   "a": {
+    "name": "WBT",
+    "short": "WBT",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/c8c732a2a2926b38a5c48070128b6ab8.webp"
+   },
+   "b": {
+    "name": "LUNTIKI",
+    "short": "LUNTIKI",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0174f39ec144cec4b79ee0e97931bf32.webp"
+   },
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
+   "event": "CCT 2026 Europe Series 15",
    "bestOf": 3
   },
   {
@@ -6956,9 +6975,9 @@
     "short": "KALEIDO",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/cd731f9358cafa3914caa68ae62b1f40.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
    "bestOf": 3
   },
@@ -6974,9 +6993,9 @@
     "short": "MORNINGS",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/c25eb3b864b3a71da8c842f225be45f2.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
    "bestOf": 3
   },
@@ -6992,9 +7011,9 @@
     "name": "ex-Alter Ego",
     "short": "EAE"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
    "bestOf": 3
   },
@@ -7010,29 +7029,10 @@
     "name": "bLight blue",
     "short": "BB"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400696",
-   "at": "2026-12-06T15:00:00.000Z",
-   "a": {
-    "name": "Nuclear TigeRES",
-    "short": "NT",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/2c776ce246629823be711ca0572b57d1.webp"
-   },
-   "b": {
-    "name": "33",
-    "short": "33",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/4cb113879694b523b9c748c4006faec1.webp"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "CCT 2026 Europe Series 15",
    "bestOf": 3
   },
   {
@@ -7048,9 +7048,9 @@
     "short": "HYPETECH",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/7d2f0d3baa778050042bcc08c585e334.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "CCT 2026 Europe Series 16",
    "bestOf": 3
   },
@@ -7066,10 +7066,29 @@
     "name": "Spirit Academy Green",
     "short": "SAG"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "ESEA Advanced Season 59 Europe",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2400696",
+   "at": "2026-12-06T16:33:59.126Z",
+   "a": {
+    "name": "Nuclear TigeRES",
+    "short": "NT",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/2c776ce246629823be711ca0572b57d1.webp"
+   },
+   "b": {
+    "name": "33",
+    "short": "33",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/4cb113879694b523b9c748c4006faec1.webp"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "CCT 2026 Europe Series 15",
    "bestOf": 3
   },
   {
