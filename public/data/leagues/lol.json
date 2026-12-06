@@ -1,8 +1,8 @@
 {
  "id": "lol",
- "updated": "2026-12-05T21:47:33.586Z",
+ "updated": "2026-12-06T03:03:40.048Z",
  "upcomingFetched": "2026-12-05T21:47:33.586Z",
- "recentFetched": "2026-12-05T13:51:41.361Z",
+ "recentFetched": "2026-12-06T03:03:40.048Z",
  "matches": [
   {
    "id": "lol-off-hellenic-legends-league-2026-season-super-cup-stage-1-round-2-2-587c26b81526",
@@ -1956,9 +1956,9 @@
     "short": "KC",
     "logo": "https://api.citoapi.com/img/m/ARS_0DijO2BtIYpgP4y0ieFIk0lu-TVUYO5DHZ4niRFdAt1yhLy2g--pSj-v4pvLi4ZgQ1AyujXU7GtzvKA45ZqiVnevdwoArDMatJb5VGp4D9t5Ew.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 1,
+   "status": "completed",
    "event": "Red Bull League of Its Own 2026",
    "bestOf": 1
   },
@@ -1975,11 +1975,11 @@
     "short": "CG",
     "logo": "https://api.citoapi.com/img/m/AcS52wBPwYobACG9aOZUfPqoL39d6AQmdhnmyTdaugyDkGTCO_E52XWbOO1AROICKVv40B7emaoNTdEDaESWzPrQ0xCjXPx9sAPfX3XVPJ_RLW3SjIHzDtxIeJgHQFDdWQgrPChHOugvOuAXLx5t.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 3,
+   "status": "completed",
    "event": "Legends Premier League Season 5",
-   "bestOf": 3
+   "bestOf": 5
   },
   {
    "id": "lol-off-2026-red-bull-league-of-its-own-showmatches-2-d5dfd2c41c82",
@@ -1994,9 +1994,9 @@
     "short": "MKOI",
     "logo": "https://api.citoapi.com/img/m/AbFbjtqRhoIlJcnRxd4jSiPpCuCbvBGHMA1yHYhlhxPLL2FmEbwSHNu4kOmdFbMmmv4Ocx4a0lS6FBXRVheSFsCqScoe197WF_U8ao4wYqq_gT5jDC70qTYWqTfR-umJ4ZtAOBeY.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 1,
+   "status": "completed",
    "event": "Red Bull League of Its Own 2026",
    "bestOf": 1
   },
@@ -2011,9 +2011,9 @@
     "name": "France",
     "short": "france"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 1,
+   "status": "completed",
    "event": "Red Bull League of Its Own 2026",
    "bestOf": 1
   },
@@ -2030,9 +2030,9 @@
     "short": "VLR",
     "logo": "https://api.citoapi.com/img/m/AeK-4P9Ovm3k8Zv7-G2QFlnmLUAIkS4OoMQaFG6DoFtCjLNe5Kk0K4L1GLy8zYklZabaO-BwXJxY4TKiDQnIvSEe8Edg_Dun35tK4R0AuAkFQ0__gafejMlDZ7tE2r0.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 3,
+   "status": "completed",
    "event": "HLL 2026 Super Cup",
    "bestOf": 5
   },
@@ -2049,9 +2049,9 @@
     "short": "KC",
     "logo": "https://api.citoapi.com/img/m/ARS_0DijO2BtIYpgP4y0ieFIk0lu-TVUYO5DHZ4niRFdAt1yhLy2g--pSj-v4pvLi4ZgQ1AyujXU7GtzvKA45ZqiVnevdwoArDMatJb5VGp4D9t5Ew.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 1,
+   "status": "completed",
    "event": "Red Bull League of Its Own 2026",
    "bestOf": 1
   },
@@ -2068,9 +2068,9 @@
     "short": "G2",
     "logo": "https://api.citoapi.com/img/m/AYuHXI98R10k82HQOJg9GRc59AmqxUnYooHBtWVxIf4HfzAcLbZ2XqrWvtechvedCT74HAMHV9aS1yFX_FpixLhNceUX94mmLMIwSvdBuxbfcQ.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 0,
+   "status": "completed",
    "event": "Red Bull League of Its Own 2026",
    "bestOf": 1
   },
@@ -2087,9 +2087,9 @@
     "short": "MKOI",
     "logo": "https://api.citoapi.com/img/m/AbFbjtqRhoIlJcnRxd4jSiPpCuCbvBGHMA1yHYhlhxPLL2FmEbwSHNu4kOmdFbMmmv4Ocx4a0lS6FBXRVheSFsCqScoe197WF_U8ao4wYqq_gT5jDC70qTYWqTfR-umJ4ZtAOBeY.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 0,
+   "status": "completed",
    "event": "Red Bull League of Its Own 2026",
    "bestOf": 1
   },

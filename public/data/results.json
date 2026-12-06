@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T04:45:02.209Z",
+ "updated": "2026-12-06T03:03:40.048Z",
  "source": "Cito API",
  "matches": {},
  "extra": [
@@ -28,6 +28,33 @@
    "b": "LAT",
    "sa": 0,
    "sb": 3,
+   "event": "CDL Kickoff Pro-AM Tournament"
+  },
+  {
+   "id": "9bf717cd-1957-4db1-bde4-069258eced48",
+   "at": "2026-12-05T20:30:00.000Z",
+   "a": "TOR",
+   "b": "C9NY",
+   "sa": 3,
+   "sb": 1,
+   "event": "CDL Kickoff Pro-AM Tournament"
+  },
+  {
+   "id": "a0fbd2b5-d592-40a7-8a2c-3ca6fd622d2d",
+   "at": "2026-12-05T22:00:00.000Z",
+   "a": "TX",
+   "b": "RYD",
+   "sa": 3,
+   "sb": 1,
+   "event": "CDL Kickoff Pro-AM Tournament"
+  },
+  {
+   "id": "435cdd7f-db35-486c-80a1-562ca3c052b9",
+   "at": "2026-12-05T23:30:00.000Z",
+   "a": "VGS",
+   "b": "LAT",
+   "sa": 3,
+   "sb": 2,
    "event": "CDL Kickoff Pro-AM Tournament"
   }
  ],
