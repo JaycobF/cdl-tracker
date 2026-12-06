@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T03:03:40.048Z",
+ "at": "2026-12-06T11:57:21.457Z",
  "leagues": {
   "cdl": {
    "ok": true,
@@ -329,7 +329,19 @@
         "lastSyncedAt"
        ],
        "games": [
-        "[array]"
+        "[array]",
+        "id",
+        "matchId",
+        "gameNumber",
+        "result",
+        "duration",
+        "radiantTeamId",
+        "direTeamId",
+        "winnerTeamId",
+        "lastSyncedAt",
+        "map_started_at",
+        "draft_completed_at",
+        "dotaMatchId"
        ]
       }
      }
