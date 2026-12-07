@@ -1,8 +1,8 @@
 {
  "id": "lol",
- "updated": "2026-12-07T01:59:28.001Z",
+ "updated": "2026-12-07T11:21:40.122Z",
  "upcomingFetched": "2026-12-07T01:59:28.001Z",
- "recentFetched": "2026-12-06T20:19:44.411Z",
+ "recentFetched": "2026-12-07T11:21:40.122Z",
  "matches": [
   {
    "id": "lol-off-gg-arena-by-teknosa-season-2-round-1-1-58a16c9bcf43",
@@ -2018,9 +2018,9 @@
     "short": "TP",
     "logo": "https://api.citoapi.com/img/m/Af5X9oQYc7XNMEzH0jdMP1ozPuu51ozmxxf42zrzECkk0byTVFVnqTjehDdJ6ToVW4zHHxqNl-1kEONfSudOh5p2y4rmOlk6ZEBQU4EzhUE8-w.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 3,
+   "status": "completed",
    "event": "HLL 2026 Super Cup",
    "bestOf": 5
   },
@@ -2035,11 +2035,80 @@
     "name": "El Reinado Del Terror",
     "short": "el-reinado-del-terror"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "ElmiilloR Invitational Cup 2026",
    "bestOf": 2
+  },
+  {
+   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-8-4-354bf3371b89",
+   "at": "2026-12-06T19:00:00.000Z",
+   "a": {
+    "name": "Desqualificats",
+    "short": "desqualificats"
+   },
+   "b": {
+    "name": "Los Xokeros",
+    "short": "los-xokeros"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "ElmiilloR Invitational Cup 2026",
+   "bestOf": 2
+  },
+  {
+   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-6-3-8d783a00d74f",
+   "at": "2026-12-06T21:00:00.000Z",
+   "a": {
+    "name": "Pilates &amp; Matcha",
+    "short": "pilates-amp-matcha"
+   },
+   "b": {
+    "name": "Los Xokeros",
+    "short": "los-xokeros"
+   },
+   "sa": 1,
+   "sb": 1,
+   "status": "completed",
+   "event": "ElmiilloR Invitational Cup 2026",
+   "bestOf": 2
+  },
+  {
+   "id": "lol-off-acl26fall-dorado-gaming-white-vs-dorado-526f04ce0c13",
+   "at": "2026-12-07T01:43:00.000Z",
+   "a": {
+    "name": "Dorado Gaming White",
+    "short": "dorado-gaming-white"
+   },
+   "b": {
+    "name": "Dorado Gaming Black",
+    "short": "dorado-gaming-black"
+   },
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
+   "event": "ACL 2026 Fall",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-acl26fall-contingent-esports-vs-classic-8fa5cf6c8f60",
+   "at": "2026-12-07T01:53:00.000Z",
+   "a": {
+    "name": "Contingent Esports",
+    "short": "CONT",
+    "logo": "https://api.citoapi.com/img/m/ATHywN3uNG0dC_PNhbdXUoHtNXrnFqnrYaBONdIkeJiBgLq3uOnwZlr67j7qQanreWzKDhMj_lD9vF6tsoqf1SleK9P3rBT0h7i8LxtJ1jN3iCgOnl1ppOsW.png"
+   },
+   "b": {
+    "name": "Classic eSports Red",
+    "short": "classic-esports-red"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "ACL 2026 Fall",
+   "bestOf": 3
   },
   {
    "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-7-1-1f754d58a5f3",
@@ -2051,23 +2120,6 @@
    "b": {
     "name": "El Reinado Del Terror",
     "short": "el-reinado-del-terror"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "ElmiilloR Invitational Cup 2026",
-   "bestOf": 2
-  },
-  {
-   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-6-3-8d783a00d74f",
-   "at": "2026-12-07T17:00:00.000Z",
-   "a": {
-    "name": "Pilates &amp; Matcha",
-    "short": "pilates-amp-matcha"
-   },
-   "b": {
-    "name": "Los Xokeros",
-    "short": "los-xokeros"
    },
    "sa": null,
    "sb": null,
@@ -2225,23 +2277,6 @@
    "b": {
     "name": "Los Chavalines",
     "short": "los-chavalines"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "ElmiilloR Invitational Cup 2026",
-   "bestOf": 2
-  },
-  {
-   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-8-4-354bf3371b89",
-   "at": "2026-12-08T21:00:00.000Z",
-   "a": {
-    "name": "Desqualificats",
-    "short": "desqualificats"
-   },
-   "b": {
-    "name": "Los Xokeros",
-    "short": "los-xokeros"
    },
    "sa": null,
    "sb": null,
