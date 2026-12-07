@@ -1,219 +1,9 @@
 {
  "id": "dota2",
- "updated": "2026-12-06T20:19:44.411Z",
- "upcomingFetched": "2026-12-05T21:47:33.586Z",
+ "updated": "2026-12-07T01:59:28.001Z",
+ "upcomingFetched": "2026-12-07T01:59:28.001Z",
  "recentFetched": "2026-12-06T20:19:44.411Z",
  "matches": [
-  {
-   "id": "dota-b317b8e678",
-   "at": "2026-12-01T09:00:00.000Z",
-   "a": {
-    "name": "Red John",
-    "short": "Red John",
-    "logo": "https://api.citoapi.com/img/m/AQRLnx41aLo5znWwx8Em_Owl5yr9zrrB3q_o01INwK32-BbREwMG3MO2yaeoVavz15VqgzxJTDhaen81fY86kVV9oFQ_pEBSiqcscW9-UQ.webp"
-   },
-   "b": {
-    "name": "Troll Division",
-    "short": "troll-division"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "Esports Pro Circuit Season 4",
-   "bestOf": 3
-  },
-  {
-   "id": "dota-ae1779c5cf",
-   "at": "2026-12-01T09:10:00.000Z",
-   "a": {
-    "name": "Riftwalkers",
-    "short": "riftwalkers"
-   },
-   "b": {
-    "name": "Nova Pulse",
-    "short": "nova-pulse"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "Destiny League 2026 Season 57",
-   "bestOf": 3
-  },
-  {
-   "id": "dota-67861697fa",
-   "at": "2026-12-01T09:17:00.000Z",
-   "a": {
-    "name": "Stormriders",
-    "short": "stormriders"
-   },
-   "b": {
-    "name": "Hellspawn",
-    "short": "hellspawn"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "Mad Dogs League 2026 Season 51",
-   "bestOf": 3
-  },
-  {
-   "id": "dota-216c043fcc",
-   "at": "2026-12-01T09:37:51.861Z",
-   "a": {
-    "name": "Elite Eclipse",
-    "short": "elite-eclipse"
-   },
-   "b": {
-    "name": "TEIKO",
-    "short": "teiko"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "Ultras Dota Pro League 2026-2027 Season 60",
-   "bestOf": 3
-  },
-  {
-   "id": "dota-0787291f0c",
-   "at": "2026-12-01T10:43:00.000Z",
-   "a": {
-    "name": "LSG",
-    "short": "lsg"
-   },
-   "b": {
-    "name": "Lunar Vibes",
-    "short": "lunar-vibes"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "Destiny League 2026 Season 57",
-   "bestOf": 3
-  },
-  {
-   "id": "dota-ab9c9fcb40",
-   "at": "2026-12-01T23:24:10.965Z",
-   "a": {
-    "name": "Team Malice",
-    "short": "team-malice"
-   },
-   "b": {
-    "name": "Team PRAV TOT KTO DOBR",
-    "short": "team-prav-tot-kto-dobr"
-   },
-   "sa": 1,
-   "sb": 0,
-   "status": "completed",
-   "event": "PARI Mixer Cup",
-   "bestOf": 1
-  },
-  {
-   "id": "dota-394826bb4b",
-   "at": "2026-12-01T23:29:20.000Z",
-   "a": {
-    "name": "Team Allied",
-    "short": "Allied",
-    "logo": "https://api.citoapi.com/img/m/AQRLnx41aLo5znWwx8Em_Owl5yr9zrrB3q_o01INwK32-BbREwMG3MO2yaeoVavz15VqgzxJTDhaen81fY86kVV9oFQ_pEBSiqcscW9-UQ.webp"
-   },
-   "b": {
-    "name": "4ikibamboni",
-    "short": "4iki",
-    "logo": "https://api.citoapi.com/img/m/AREuA4QsEc8TQu4gatsZ0eUminWc-dgNl8E2E44fNH8tVYpXKstE3B-qZ_5Ea_b8lfZuMutU_HcKCfXSrMU4PlRT6jTyTWIb6L_WNoUB4xAamAGrvTH0vt58eNZxIh6ABvppP7eqz2SXBiFqi84g7r4CSSHEwII7fw0nAfHYXq0SoM8.webp"
-   },
-   "sa": 0,
-   "sb": 0,
-   "status": "completed",
-   "event": "Esports Pro Circuit  Group A",
-   "bestOf": 3
-  },
-  {
-   "id": "dota-8a9278a976",
-   "at": "2026-12-01T23:29:24.000Z",
-   "a": {
-    "name": "old blood",
-    "short": "old blood",
-    "logo": "https://api.citoapi.com/img/m/AQRLnx41aLo5znWwx8Em_Owl5yr9zrrB3q_o01INwK32-BbREwMG3MO2yaeoVavz15VqgzxJTDhaen81fY86kVV9oFQ_pEBSiqcscW9-UQ.webp"
-   },
-   "b": {
-    "name": "Legends Gaming",
-    "short": "legends-gaming"
-   },
-   "sa": 0,
-   "sb": 0,
-   "status": "completed",
-   "event": "Esports Pro Circuit  Group B",
-   "bestOf": 3
-  },
-  {
-   "id": "dota-4cbc72e24a",
-   "at": "2026-12-01T23:34:41.972Z",
-   "a": {
-    "name": "lee lr",
-    "short": "lee-lr"
-   },
-   "b": {
-    "name": "Rangoon",
-    "short": "rangoon"
-   },
-   "sa": 1,
-   "sb": 0,
-   "status": "completed",
-   "event": "Immigrant Night Club #1",
-   "bestOf": 1
-  },
-  {
-   "id": "dota-edcab3bb1d",
-   "at": "2026-12-01T23:54:09.632Z",
-   "a": {
-    "name": "solid",
-    "short": "solid"
-   },
-   "b": {
-    "name": "Modo Serio",
-    "short": "Modo",
-    "logo": "https://api.citoapi.com/img/m/AQRLnx41aLo5znWwx8Em_Owl5yr9zrrB3q_o01INwK32-BbREwMG3MO2yaeoVavz15VqgzxJTDhaen81fY86kVV9oFQ_pEBSiqcscW9-UQ.webp"
-   },
-   "sa": 0,
-   "sb": 1,
-   "status": "completed",
-   "event": "Copa de Gentalhas",
-   "bestOf": 1
-  },
-  {
-   "id": "dota-0dc13c16e3",
-   "at": "2026-12-02T00:05:58.010Z",
-   "a": {
-    "name": "Real Eclipse",
-    "short": ""
-   },
-   "b": {
-    "name": "Wild Dragon",
-    "short": ""
-   },
-   "sa": 0,
-   "sb": 3,
-   "status": "completed",
-   "event": "Dota 2 Space League 2026 Season 77",
-   "bestOf": 5
-  },
-  {
-   "id": "dota-1f29fc9f48",
-   "at": "2026-12-02T00:36:33.229Z",
-   "a": {
-    "name": "Power Rangers",
-    "short": "PWR",
-    "logo": "https://api.citoapi.com/img/m/AdrA11wGedXsvHPHUAOEaYOAdZqyGrLkVgD2ZgdnpXv97-B_S20x-uOXLF7l9d73b-KymNcdhIbAfASLkDVCpqlog8t6VvofWs5B8ia-Oo1iiSNwHA7G_S1LR-_bAsKgChMtrqQzOx9SACwZJj3KK8iDZnmxsLfXJc5qzX6jZhsUjqk.webp"
-   },
-   "b": {
-    "name": "Поколение чудес",
-    "short": "cito-5be496fd27"
-   },
-   "sa": 0,
-   "sb": 0,
-   "status": "completed",
-   "event": "All Stars League",
-   "bestOf": 1
-  },
   {
    "id": "dota-876c57e89d",
    "at": "2026-12-02T00:40:26.674Z",
@@ -6831,6 +6621,82 @@
    "bestOf": 2
   },
   {
+   "id": "664285",
+   "at": "2026-12-07T11:00:00.000Z",
+   "a": {
+    "name": "Natus Vincere",
+    "short": "Na`Vi",
+    "logo": "https://api.citoapi.com/img/m/AfGXqq40F7qH5iMsSqY_lehN1tb-7CZ2X6SFzi7Q65DMNZsamELqW5nQMabrkbismVezyVa0_l-s4n_U-aZ5bH_X5ZBtNGPEm0La0H1EoGfhQWsNHzGUhZpWIpIZtymcLb-bK9xqjOQ8kgVh_rqdxJnrUbyI0bPyhjFZP9cSswiDZg.png"
+   },
+   "b": {
+    "name": "Team Liquid",
+    "short": "Liquid",
+    "logo": "https://api.citoapi.com/img/m/AR9e-UG2dydcVCWdbh1IwmtbQ0YLlmryetRkRS0F0I92eNOvhE20f7MZglPehq4-P1jwOCAqrF9ZO8F9fL19y_Gels7YvISComS9A2T84GuanGJSkKbaF6W0j2GduajKcxCDEwArCw_5OsPYOguWOTmz8Z4OSji97cw2m4EOjyyHOlk.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "DreamLeague Season 30",
+   "bestOf": 3
+  },
+  {
+   "id": "664286",
+   "at": "2026-12-07T11:00:00.000Z",
+   "a": {
+    "name": "Team Yandex",
+    "short": "TY",
+    "logo": "https://api.citoapi.com/img/m/Af_YyGYEKk66gnNi2TmEVaSYv0ySOvVo6KPDI43UD8r7JZQCfhWNZWIkZ0OijYI3ScFJ0Pvd3XbpLNAovux3bbqQi_T9FYbASRRmLH9cV_2MuSOClCKrSn5W3hY-3QDGCqJ7V4RBSEQIGsdzJSSxLu3rzD9wKniXH69NLw_Xih3ALgo.webp"
+   },
+   "b": {
+    "name": "1W Team",
+    "short": "1Win",
+    "logo": "https://api.citoapi.com/img/m/AS0_9vc6F3vx6Gp1y0tRnS1Ew7AC5BjyTB4KW9JZlFbwpfX-MzATsm1E00fXCeJ0fWFHhE7baIMAkq2iu_BM_CGx63V2JoHQdVjexH0HHxb6psSeppG1OjtGSyCT0kBGqACZij1WILUyxhX06X3SqzL1r3mFvzhgRb8NMZwDhew3m_E.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "DreamLeague Season 30",
+   "bestOf": 3
+  },
+  {
+   "id": "664288",
+   "at": "2026-12-07T11:00:00.000Z",
+   "a": {
+    "name": "RISE",
+    "short": "RISE",
+    "logo": "https://api.citoapi.com/img/m/Ac_0KLx_8AbhiA9GqXr9N5sCvDfmJU1XogNb075Z4BehfgAPDBGzqHhbhXFQcxpe3wskdYS5baTwwYx9_Np5AlrUxk73SFZntQUBhzrkDA6H4oDwjeMbMsygp0lS1y5FldL4u3JB7B9UshFSE9ALjsevDgzH7U_ctJ6dnDxsAOxfMoQ.webp"
+   },
+   "b": {
+    "name": "Team Lynx",
+    "short": "Lynx",
+    "logo": "https://api.citoapi.com/img/m/AShBQq-4V2I8llsgMv2kOu-6_jU-SWpBY4tHPLHfzvNV8WI1G7f7tznqB4Hk8otvat-So71-i0kB1g5idtAp64pgMeQIp9BdV40jz1ApprakqFPt6iagA01tSU6EYLOH_ylVrJOvivCnDQBrLH_dpuuFtQ3Ob_E_qaUhlSKJOBr5898.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "DreamLeague Season 30",
+   "bestOf": 3
+  },
+  {
+   "id": "664287",
+   "at": "2026-12-07T11:00:00.000Z",
+   "a": {
+    "name": "PlayTime",
+    "short": "PTime",
+    "logo": "https://api.citoapi.com/img/m/AavEwrHCQ0dBJss0GeT5lvLOedQZXyS_7EAgNb3KXkKlLx-PKFG7E7B8lzp5SYwW_z42uFE72JTMYNurIGaMLTkVUE7ukEA-v229PsEQ0lxLDi23SBPxGHSuQ82v0KyVEcB2RoaNr7THf_0RMd6Pu_LCi1iXl-C600jDLwydv8mEmyI.webp"
+   },
+   "b": {
+    "name": "DO KONCA",
+    "short": "DO KONCA",
+    "logo": "https://api.citoapi.com/img/m/AayjOuUwt_gd3-XlsrW3Np85oFL_AZxQoHX79x8uV37PFlel0FHay1deyBe1bpp2eltkWJoVe_DYBC-rxl3oatEqVgw3BXVRHyPDW-JAq-rJRrjNaDn-zIfiFrfSaYOolvd5YJDlidezE44oMe_sZj85Ufw5QFgILQuF0oBGmRWn-zg.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "DreamLeague Season 30",
+   "bestOf": 3
+  },
+  {
    "id": "dota-25ffbfe645",
    "at": "2026-12-07T12:00:00.000Z",
    "a": {
@@ -6847,6 +6713,82 @@
    "sb": null,
    "status": "upcoming",
    "event": "Esports Pro Circuit  Decider",
+   "bestOf": 3
+  },
+  {
+   "id": "664289",
+   "at": "2026-12-07T14:30:00.000Z",
+   "a": {
+    "name": "OG",
+    "short": "OG",
+    "logo": "https://api.citoapi.com/img/m/AVyjjttvqvTYtMgL1PAMiyODakTVQEGsFf8QnklQCvCiIzXhop8Wci21wGGhdGEXikMg3Xnfv-I8ZpeBLs45BBqpaq1x6mck0f0BOCDkD1pce7guyG4XlZbLxp1O2zKx-cCPJGDTfXcDp9xaziJ5lKQcOxmz8bo69AASW7nYXY9Husw.webp"
+   },
+   "b": {
+    "name": "Team Spirit",
+    "short": "TSpirit",
+    "logo": "https://api.citoapi.com/img/m/ATIPGfc6Hza8LXSJKnFHMaxcI3vys34QnAh8fQfKHB-mVa7f4oMWNMRaIE6jsR33zyV7pkulRqReURi3EIAiS1x5bCAUyOLp5SjNcGOe_EXC10bMHNMuj_jx8xSP5gwpbYlFrkYXDNVIQor7EE6XlkP6svw3745Sjm0wypSXzZ6iCD4.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "DreamLeague Season 30",
+   "bestOf": 3
+  },
+  {
+   "id": "664291",
+   "at": "2026-12-07T14:30:00.000Z",
+   "a": {
+    "name": "Aurora Gaming",
+    "short": "AUR",
+    "logo": "https://api.citoapi.com/img/m/AeDP1zSodg_70QRZBSswZn-bzGuCVLd8TyKOwnNZFP6KaPZ-gRvOZPHjgxq2sCSDY1Em7xyKCcAe1-Ny0AFxo__IjO2xThBS1NwdMXo7J1K1P46zhUQfjyQsLnVTNcloBiOD2zmyKZStqn3iuSTVP3lxLrT0r66GI3Cm8ONwPH05e_I.webp"
+   },
+   "b": {
+    "name": "Yellow Submarine",
+    "short": "YeS",
+    "logo": "https://api.citoapi.com/img/m/Ad3Em55c11qMMst1JTV_Gpky9glmOMbxVuYfFfRPYzIWQi4lEgrJbnLK0UapZrvUyzqSWmEL3TLi6j5TMUXl74xbE4XGeV5oaGHasFwfaTyVM8gepRjge04hRshlZMluk-WSy3lY_c4XxustwbYq9F6BOeTjr7HWGzqa1PycRjdqAoM.jpg"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "DreamLeague Season 30",
+   "bestOf": 3
+  },
+  {
+   "id": "664290",
+   "at": "2026-12-07T14:30:00.000Z",
+   "a": {
+    "name": "GamerLegion",
+    "short": "GL",
+    "logo": "https://api.citoapi.com/img/m/AWo7CaJOS9dz8Ab_k_gqdN4TMruSlsS_YPnzDKcM7pKDnlJij3UQD2IUgrCy8nDnsDawcXttFI1I6DiLtYoTE6K65czAM_x1N2T0KYST688SFzOROeCDEzcJDqU_PKfSuHKnjZ2HeGZ5o90OF5r8mmyrUuzGuhWRABvTE6jzMz06j9E.webp"
+   },
+   "b": {
+    "name": "Team Nemesis",
+    "short": "Nemesis",
+    "logo": "https://api.citoapi.com/img/m/Ad37kIpNFACeqlPiPktM7EbZBclvuxW-t3W6BWHbRyH4F-5Pskg5Uc4qyMM0t33ogjRcC-VOvXCBPCevVhtvpnuI7Kp5KmwsNSApnyHBdmyKaormnDb79BlTdT389HgxE-tJkSauYDx0yTTImbkoEUE6hiKxhrakCN3kzehGUhUY3Xk.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "DreamLeague Season 30",
+   "bestOf": 3
+  },
+  {
+   "id": "664292",
+   "at": "2026-12-07T14:30:00.000Z",
+   "a": {
+    "name": "Team Tidebound",
+    "short": "Tidebd",
+    "logo": "https://api.citoapi.com/img/m/AVd9S-5gO8Ys2VPKMCuAWEQA_DO159obWg3i4bthr5-yR9_ZqpnUxh4YN-DNB3bSAnjymWfvq39M8LNhSdueoCm_UKLM8jLJ0EWHTC_zV5S8y-Trp-3Ck5hhj3DAB3Zb2IkGcWvoFlxcx0_9av4UOtmcUySmzcfev69N-taAhX0jKuI.webp"
+   },
+   "b": {
+    "name": "Team Resilience",
+    "short": "TR",
+    "logo": "https://api.citoapi.com/img/m/AUt4dE9blKdZ6NaAhkpvBS2KoOdVEumMM63uln40-Wg8jRGFq95Fyn-yk8-tPMWMczWn62YkdOYKc76A4lXYRd5I1UYUksqDXFf3x0HMRv5h9zNt9P5u__eYQaPXHavdRxF9u4qE1eb7_KAgLY2htlOD9Mhiptn2wMlNV5ZhGkx8ozo.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "DreamLeague Season 30",
    "bestOf": 3
   },
   {
@@ -6885,6 +6827,81 @@
    "sb": null,
    "status": "upcoming",
    "event": "Esports Pro Circuit  Decider",
+   "bestOf": 3
+  },
+  {
+   "id": "dota-a8d8441375",
+   "at": "2026-12-07T18:00:00.000Z",
+   "a": {
+    "name": "Huligani",
+    "short": "Huligani",
+    "logo": "https://api.citoapi.com/img/m/AR19UU6vmJXp5-pOU-HvcUdI7E862nmb7KRDNQl8b6reJHd2CZIyOr1lrfiUx5tHKsddam1xOekZ-NMtZQllQG09QFs-Jyb-KzveEX7Bhs7miWgrSaNzUGX_7Z84ne5BfXoYhHbxWJGzVPicYrFhHam4clc7lH5p4a-KBcJ6-XglahA.webp"
+   },
+   "b": {
+    "name": "LEGION",
+    "short": "LEGION",
+    "logo": "https://api.citoapi.com/img/m/AfEnGzQRXx6Q7ZcpOfNvwlJ_yrEu74srEK7f7cwy2-G3voJsMdIaL0sZXHaR-pB-CzkhhZ2OBHmJPEy6gRCfiRTZNpi3e_Ax53gZY0lGJSICNL3KIlJ9cEJbjIDHzNS9KYOkPNw-PExbq712X4IzEgn1k98XyAi4YmzsPJcTsyuJzUY.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "DreamLeague",
+   "bestOf": 3
+  },
+  {
+   "id": "dota-2c342eea01",
+   "at": "2026-12-07T18:00:00.000Z",
+   "a": {
+    "name": "IC x Insanity",
+    "short": "ic-x-insanity"
+   },
+   "b": {
+    "name": "Froglings",
+    "short": "Frog",
+    "logo": "https://api.citoapi.com/img/m/AQRLnx41aLo5znWwx8Em_Owl5yr9zrrB3q_o01INwK32-BbREwMG3MO2yaeoVavz15VqgzxJTDhaen81fY86kVV9oFQ_pEBSiqcscW9-UQ.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "DreamLeague",
+   "bestOf": 3
+  },
+  {
+   "id": "664293",
+   "at": "2026-12-07T18:00:00.000Z",
+   "a": {
+    "name": "PARIVISION",
+    "short": "PARI",
+    "logo": "https://api.citoapi.com/img/m/AVZ3G1j2Aev2XywuZMSJUKDmLznTov0Zu0A_tdE7WMVDeJQPOqawlddYv5YmL23SbF0tfqPi_JCZXwZDSCarcJ4-FeD-9XgVqTnfHFhzMZ88CY3Aru0WgrCoVeS7rMh-mv5iXVzjUojnyrgR8VRm_cnz5O0fvkHMvV2f5DNpz1GLPEI.webp"
+   },
+   "b": {
+    "name": "LGD Gaming",
+    "short": "LGD",
+    "logo": "https://api.citoapi.com/img/m/Aap2dPA_mLOKcrxIIEo6Adhs2oTnqXJTy1ix_A7aYgtRqyGeRaf4gchR_CfNZTjtVJT_EZhBezk9navVfIRsA7TIRYYw0XBlP31YwWG-fnz56wiNt4_4H0TK3g7zC7ylAWajHc8dnP6m_8B0rXBectRDDR8IxCLRyY1lwmuG7SJs1U4.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "DreamLeague Season 30",
+   "bestOf": 3
+  },
+  {
+   "id": "664294",
+   "at": "2026-12-07T18:00:00.000Z",
+   "a": {
+    "name": "Xtreme Gaming",
+    "short": "XG",
+    "logo": "https://api.citoapi.com/img/m/ASdaB-jTyI9eHWc7rlASpsweGEJEsCf85fGXWqRnOdtcr5iKO2inwDep2qRtczih5iWv1jKMW0rUBthqigwnA7paWrDtLax8ehhz8tsU-KaS-j_S4Brg04n9jJNSDAIomGthmhk9vog0qrJR3U9EgdTeUI4sa0kIL0lgDpwDcj-drKE.webp"
+   },
+   "b": {
+    "name": "CyberHero",
+    "short": "CyberHero",
+    "logo": "https://api.citoapi.com/img/m/AcHkljtkeUhGL-VGfBnUnq1_AOSgyznaK4g7CXUKAgWPGzQmRvc7ZHfIDswUGRk0uEQ5RDBkHNPdsTMvvE8f7pR_X6XADeH_quPOl6mPFdErK7UdZY9KALoDLjrAWge18W-aF_1KoHk-TnrcrIyF5A3NpskiULhM_9FbMyjP6N3Kkg0.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "DreamLeague Season 30",
    "bestOf": 3
   }
  ]
