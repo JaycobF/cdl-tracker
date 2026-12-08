@@ -1,8 +1,8 @@
 {
  "id": "lol",
- "updated": "2026-12-08T00:41:44.759Z",
- "upcomingFetched": "2026-12-07T01:59:28.001Z",
- "recentFetched": "2026-12-08T00:41:44.759Z",
+ "updated": "2026-12-08T11:19:31.908Z",
+ "upcomingFetched": "2026-12-08T11:19:31.908Z",
+ "recentFetched": "2026-12-08T11:19:31.908Z",
  "matches": [
   {
    "id": "lol-off-gg-arena-by-teknosa-season-2-round-2-1-568bc1fc504d",
@@ -2085,9 +2085,9 @@
     "name": "El Reinado Del Terror",
     "short": "el-reinado-del-terror"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "ElmiilloR Invitational Cup 2026",
    "bestOf": 2
   },
@@ -2104,9 +2104,9 @@
     "short": "WLG",
     "logo": "https://api.citoapi.com/img/m/AWevJ4R0zw3buILKYk4HebuSUyTc4TJBffGhY2zLF8voYARbPo0vvsXjvJq-mNYE0iywgUfk2e4XLZANvlg7unlENGjwNlkNM6ZTwQ.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 3,
+   "sb": 1,
+   "status": "completed",
    "event": "Legends Premier League Season 5",
    "bestOf": 5
   },
@@ -2155,9 +2155,9 @@
     "name": "Los Chavalines",
     "short": "los-chavalines"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "ElmiilloR Invitational Cup 2026",
    "bestOf": 2
   },
@@ -2198,23 +2198,6 @@
    "bestOf": 5
   },
   {
-   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-8-2-fc87ad48fc9b",
-   "at": "2026-12-08T17:00:00.000Z",
-   "a": {
-    "name": "Pilates &amp; Matcha",
-    "short": "pilates-amp-matcha"
-   },
-   "b": {
-    "name": "Quesazos",
-    "short": "quesazos"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "ElmiilloR Invitational Cup 2026",
-   "bestOf": 2
-  },
-  {
    "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-7-4-6f9623cc74cc",
    "at": "2026-12-08T19:00:00.000Z",
    "a": {
@@ -2241,6 +2224,23 @@
    "b": {
     "name": "Los Chavalines",
     "short": "los-chavalines"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "ElmiilloR Invitational Cup 2026",
+   "bestOf": 2
+  },
+  {
+   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-8-2-fc87ad48fc9b",
+   "at": "2026-12-09T15:00:00.000Z",
+   "a": {
+    "name": "Pilates &amp; Matcha",
+    "short": "pilates-amp-matcha"
+   },
+   "b": {
+    "name": "Quesazos",
+    "short": "quesazos"
    },
    "sa": null,
    "sb": null,
