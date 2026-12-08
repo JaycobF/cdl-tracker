@@ -1,45 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-07T11:21:40.122Z",
+ "updated": "2026-12-08T00:41:44.759Z",
  "upcomingFetched": "2026-12-07T01:59:28.001Z",
- "recentFetched": "2026-12-07T11:21:40.122Z",
+ "recentFetched": "2026-12-08T00:41:44.759Z",
  "matches": [
-  {
-   "id": "lol-off-gg-arena-by-teknosa-season-2-round-1-1-58a16c9bcf43",
-   "at": "2026-11-16T14:00:00.000Z",
-   "a": {
-    "name": "PCIFIC Esports",
-    "short": "PCF",
-    "logo": "https://api.citoapi.com/img/m/AZOOVr0YnFRwbco6TW-dE2U40eYKeBdMg9JdwSEr_7DstbYtntLQ5uI8bNO4MKHcMQNt3WFsq0Tfc9vC1YCsQZnAa5PW-Xprd0_bjCL-fI3qA8SUUJPfSIkkGL_oPA.png"
-   },
-   "b": {
-    "name": "Avella SU Esports",
-    "short": "SU",
-    "logo": "https://api.citoapi.com/img/m/AfL7bG-p9DFucacepVK5hR6QGFKCYRJLNy3ZxuJVcBQfXga2Q7oTJMTk66uz8u8D736dIMjzgiUVZPL1levcH1yNNYtg_-PUSbaR7TA5PcHKl6WLgZEW98Ey8JlGNao37A.png"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "GG Arena by Teknosa Season 2",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-gg-arena-by-teknosa-season-2-round-1-2-a7d2f3705234",
-   "at": "2026-11-16T17:30:00.000Z",
-   "a": {
-    "name": "Çakıl",
-    "short": "cak-l"
-   },
-   "b": {
-    "name": "Balta Esports",
-    "short": "balta-esports"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "GG Arena by Teknosa Season 2",
-   "bestOf": 3
-  },
   {
    "id": "lol-off-gg-arena-by-teknosa-season-2-round-2-1-568bc1fc504d",
    "at": "2026-11-17T14:30:00.000Z",
@@ -2157,9 +2121,9 @@
     "name": "Pilates &amp; Matcha",
     "short": "pilates-amp-matcha"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 1,
+   "status": "completed",
    "event": "ElmiilloR Invitational Cup 2026",
    "bestOf": 2
   },
@@ -2174,9 +2138,9 @@
     "name": "Quesazos",
     "short": "quesazos"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 1,
+   "status": "completed",
    "event": "ElmiilloR Invitational Cup 2026",
    "bestOf": 2
   },

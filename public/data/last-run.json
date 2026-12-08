@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T11:21:40.122Z",
+ "at": "2026-12-08T00:41:44.759Z",
  "leagues": {
   "cdl": {
    "ok": true,
@@ -9,7 +9,7 @@
      "ok": true,
      "shape": {
       "top": "success,count,total,pagination,data,meta",
-      "count": 34,
+      "count": 25,
       "firstKeys": [
        "id",
        "matchId",
@@ -154,7 +154,15 @@
       ],
       "nested": {
        "vetoOrder": [
-        "[array]"
+        "[array]",
+        "map",
+        "order",
+        "action",
+        "teamId",
+        "teamName",
+        "mapName",
+        "mapNumber",
+        "played"
        ],
        "event": [
         "id",
@@ -182,8 +190,6 @@
         "countryName",
         "countryCode",
         "worldRanking",
-        "alternateLogoUrl",
-        "darkUiLogoUrl",
         "worldRankingStatus",
         "vrsRanking",
         "vrsRankingStatus",
