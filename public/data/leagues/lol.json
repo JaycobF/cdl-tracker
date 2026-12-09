@@ -1,8 +1,8 @@
 {
  "id": "lol",
- "updated": "2026-12-09T07:11:15.491Z",
- "upcomingFetched": "2026-12-08T11:19:31.908Z",
- "recentFetched": "2026-12-09T07:11:15.491Z",
+ "updated": "2026-12-09T22:29:43.844Z",
+ "upcomingFetched": "2026-12-09T22:29:43.844Z",
+ "recentFetched": "2026-12-09T22:29:43.844Z",
  "matches": [
   {
    "id": "lol-off-acl26fall-blue-vs-team-samsara-2026-11-19-4a2e8a7911ab",
@@ -2177,6 +2177,44 @@
    "status": "upcoming",
    "event": "ElmiilloR Invitational Cup 2026",
    "bestOf": 2
+  },
+  {
+   "id": "lol-off-lpls5-wlgaming-esports-vs-colossal-gami-2d7eff3a45c7",
+   "at": "2026-12-10T14:00:00.000Z",
+   "a": {
+    "name": "WLGaming",
+    "short": "WLG",
+    "logo": "https://api.citoapi.com/img/m/AWevJ4R0zw3buILKYk4HebuSUyTc4TJBffGhY2zLF8voYARbPo0vvsXjvJq-mNYE0iywgUfk2e4XLZANvlg7unlENGjwNlkNM6ZTwQ.png"
+   },
+   "b": {
+    "name": "Colossal Gaming",
+    "short": "CG",
+    "logo": "https://api.citoapi.com/img/m/AcS52wBPwYobACG9aOZUfPqoL39d6AQmdhnmyTdaugyDkGTCO_E52XWbOO1AROICKVv40B7emaoNTdEDaESWzPrQ0xCjXPx9sAPfX3XVPJ_RLW3SjIHzDtxIeJgHQFDdWQgrPChHOugvOuAXLx5t.png"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Legends Premier League Season 5",
+   "bestOf": 5
+  },
+  {
+   "id": "lol-off-lpls5-arctic-pandas-oy-vs-vlr-2026-12-1-f16c7776c3c1",
+   "at": "2026-12-11T13:00:00.000Z",
+   "a": {
+    "name": "Arctic Pandas",
+    "short": "AP",
+    "logo": "https://api.citoapi.com/img/m/AR7ktrbiqWlehKS-I3-s2lVNTcZD4lYwN1c63rUIGX1nNq89jybTq3SMGtJC9yblZozh_Rq2aqSEzr2Egoc9TkgRLmO27oIh6FlMwSV7k_za3700Dg.png"
+   },
+   "b": {
+    "name": "Valerion",
+    "short": "VLR",
+    "logo": "https://api.citoapi.com/img/m/AeK-4P9Ovm3k8Zv7-G2QFlnmLUAIkS4OoMQaFG6DoFtCjLNe5Kk0K4L1GLy8zYklZabaO-BwXJxY4TKiDQnIvSEe8Edg_Dun35tK4R0AuAkFQ0__gafejMlDZ7tE2r0.png"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Legends Premier League Season 5",
+   "bestOf": 5
   },
   {
    "id": "lol-off-rivals-league-2026-season-season-2-play-dc0fe655a643",
