@@ -1,8 +1,8 @@
 {
  "id": "cs2",
- "updated": "2026-12-08T22:34:11.722Z",
+ "updated": "2026-12-09T07:11:15.491Z",
  "upcomingFetched": "2026-12-08T11:19:31.908Z",
- "recentFetched": "2026-12-08T22:34:11.722Z",
+ "recentFetched": "2026-12-09T07:11:15.491Z",
  "matches": [
   {
    "id": "cs2-match-2400588",
@@ -7159,9 +7159,9 @@
     "short": "PAIN",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/536b1fd4a83fbd5eb935e2d08bc51ab6.svg"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 South America Cup 4",
    "bestOf": 3
   },
@@ -7178,9 +7178,9 @@
     "short": "DENDELE",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/bdd130b51327ab22bcd342bca67e4608.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 South America Cup 4",
    "bestOf": 3
   },
@@ -7197,9 +7197,9 @@
     "short": "LAG",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/1767d57fdef82006ac8f736a0f56ffee.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 North America Cup 4",
    "bestOf": 3
   },
@@ -7216,9 +7216,9 @@
     "short": "MARSBORN",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/3da4ca9ea4931c597cd1bbca72aced80.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 North America Cup 4",
    "bestOf": 3
   },

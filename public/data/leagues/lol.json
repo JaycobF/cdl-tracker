@@ -1,26 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-08T22:34:11.722Z",
+ "updated": "2026-12-09T07:11:15.491Z",
  "upcomingFetched": "2026-12-08T11:19:31.908Z",
- "recentFetched": "2026-12-08T22:34:11.722Z",
+ "recentFetched": "2026-12-09T07:11:15.491Z",
  "matches": [
-  {
-   "id": "lol-off-acl26fall-dragon-ascendant-esports-vs-dorado-gaming-white-2026-11-18-7ed3aad812a8",
-   "at": "2026-11-18T01:34:00.000Z",
-   "a": {
-    "name": "Dragon Ascendant Esports",
-    "short": "DRAGON-ASCENDANT-ESP"
-   },
-   "b": {
-    "name": "Dorado Gaming White",
-    "short": "dorado-gaming-white"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "ACL 2026 Fall",
-   "bestOf": 3
-  },
   {
    "id": "lol-off-acl26fall-blue-vs-team-samsara-2026-11-19-4a2e8a7911ab",
    "at": "2026-11-19T01:31:00.000Z",
@@ -2119,9 +2102,9 @@
     "name": "El Reinado Del Terror",
     "short": "el-reinado-del-terror"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "ElmiilloR Invitational Cup 2026",
    "bestOf": 2
   },
@@ -2155,9 +2138,9 @@
     "name": "Los Xokeros",
     "short": "los-xokeros"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 1,
+   "status": "completed",
    "event": "ElmiilloR Invitational Cup 2026",
    "bestOf": 2
   },
@@ -2172,9 +2155,9 @@
     "name": "Los Chavalines",
     "short": "los-chavalines"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "ElmiilloR Invitational Cup 2026",
    "bestOf": 2
   },
