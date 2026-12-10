@@ -1,27 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-09T22:29:43.844Z",
+ "updated": "2026-12-10T10:44:53.745Z",
  "upcomingFetched": "2026-12-09T22:29:43.844Z",
- "recentFetched": "2026-12-09T22:29:43.844Z",
+ "recentFetched": "2026-12-10T10:44:53.745Z",
  "matches": [
-  {
-   "id": "lol-off-acl26fall-blue-vs-team-samsara-2026-11-19-4a2e8a7911ab",
-   "at": "2026-11-19T01:31:00.000Z",
-   "a": {
-    "name": "Blue Otter",
-    "short": "BLUE",
-    "logo": "https://api.citoapi.com/img/m/ARUVtggqQxIkM2TKj6R4fxkVqzY4rjKJmeLVLWThi5INojdVvkAcjQcb7nLR3l-3IvSYDkTGIM14qAHufDfxDtOJyUiaDzGw_w4ZVH3HegUEQiF7wnvmlKkEeBU.png"
-   },
-   "b": {
-    "name": "Team Samsara",
-    "short": "TEAM-SAMSARA"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "ACL 2026 Fall",
-   "bestOf": 3
-  },
   {
    "id": "lol-off-gg-arena-by-teknosa-season-2-round-2-2-50d6543d6f10",
    "at": "2026-11-19T15:00:00.000Z",
@@ -2172,9 +2154,9 @@
     "name": "Quesazos",
     "short": "quesazos"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "ElmiilloR Invitational Cup 2026",
    "bestOf": 2
   },

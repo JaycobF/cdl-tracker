@@ -1,28 +1,9 @@
 {
  "id": "cs2",
- "updated": "2026-12-09T22:29:43.844Z",
+ "updated": "2026-12-10T10:44:53.745Z",
  "upcomingFetched": "2026-12-09T22:29:43.844Z",
- "recentFetched": "2026-12-09T22:29:43.844Z",
+ "recentFetched": "2026-12-10T10:44:53.745Z",
  "matches": [
-  {
-   "id": "cs2-match-2400813",
-   "at": "2026-11-28T21:00:00.000Z",
-   "a": {
-    "name": "MAYBE",
-    "short": "MAYBE",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/49b90c488c0eeb24498a5a7339174858.webp"
-   },
-   "b": {
-    "name": "Lunacy",
-    "short": "LUNACY",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/bfbc6dd5ae5abc9b6db84eff3cd5b45a.webp"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "CCT 2026 Europe Series 16 Closed Qualifier",
-   "bestOf": 3
-  },
   {
    "id": "cs2-match-2400668",
    "at": "2026-11-28T21:27:32.000Z",
@@ -6994,8 +6975,27 @@
    "bestOf": 3
   },
   {
+   "id": "cs2-match-2400982",
+   "at": "2026-12-09T21:58:09.326Z",
+   "a": {
+    "name": "DENDELE",
+    "short": "DENDELE",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/bdd130b51327ab22bcd342bca67e4608.webp"
+   },
+   "b": {
+    "name": "paiN",
+    "short": "PAIN",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/536b1fd4a83fbd5eb935e2d08bc51ab6.svg"
+   },
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
+   "event": "ESL Challenger League Season 52 South America Cup 4",
+   "bestOf": 3
+  },
+  {
    "id": "cs2-match-2401012",
-   "at": "2026-12-10T02:00:00.000Z",
+   "at": "2026-12-10T01:54:26.134Z",
    "a": {
     "name": "Voca",
     "short": "VOCA",
@@ -7006,9 +7006,9 @@
     "short": "MARSBORN",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/3da4ca9ea4931c597cd1bbca72aced80.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 North America Cup 4",
    "bestOf": 3
   },
