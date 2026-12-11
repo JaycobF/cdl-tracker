@@ -1,102 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-11T03:56:09.477Z",
+ "updated": "2026-12-11T20:37:45.730Z",
  "upcomingFetched": "2026-12-11T03:56:09.477Z",
- "recentFetched": "2026-12-11T03:56:09.477Z",
+ "recentFetched": "2026-12-11T20:37:45.730Z",
  "matches": [
-  {
-   "id": "lol-off-legends-premier-league-season-5-round-1-1-fa66efdbcd95",
-   "at": "2026-11-20T10:00:00.000Z",
-   "a": {
-    "name": "Forsaken",
-    "short": "FSK",
-    "logo": "https://api.citoapi.com/img/m/AbEBLyD0FGFm7xo3dX19neuEsmf4_p2WhnOs5J6D22CcVqJLhnkYyo_lr5pb-z4fPukPhi2PB_N6nGE8czbUMbcEsv1PKufvwd_G1I630Z5plzSJScBjpNuihvwJEx_v.png"
-   },
-   "b": {
-    "name": "Colossal Gaming",
-    "short": "CG",
-    "logo": "https://api.citoapi.com/img/m/AcS52wBPwYobACG9aOZUfPqoL39d6AQmdhnmyTdaugyDkGTCO_E52XWbOO1AROICKVv40B7emaoNTdEDaESWzPrQ0xCjXPx9sAPfX3XVPJ_RLW3SjIHzDtxIeJgHQFDdWQgrPChHOugvOuAXLx5t.png"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "Legends Premier League Season 5",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-legends-premier-league-season-5-round-1-2-f58f88bfd0ea",
-   "at": "2026-11-20T13:00:00.000Z",
-   "a": {
-    "name": "DOCISK",
-    "short": "DOC",
-    "logo": "https://api.citoapi.com/img/m/AWOQvo8CkWkS2BQVwQGEFTb0bXsmmXwLAiqpKMCqdnk6k5BvSvwOFS-PFdAamPvulEFynjv2YaAiRsQvL8RWwf8rw2ars1nTTm4bIDl75keuNQidv3MZDNHXJ-oBqgNwew.png"
-   },
-   "b": {
-    "name": "Valerion",
-    "short": "VLR",
-    "logo": "https://api.citoapi.com/img/m/AeK-4P9Ovm3k8Zv7-G2QFlnmLUAIkS4OoMQaFG6DoFtCjLNe5Kk0K4L1GLy8zYklZabaO-BwXJxY4TKiDQnIvSEe8Edg_Dun35tK4R0AuAkFQ0__gafejMlDZ7tE2r0.png"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "Legends Premier League Season 5",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-legends-premier-league-season-5-round-1-3-152a2b2d50cb",
-   "at": "2026-11-20T16:00:00.000Z",
-   "a": {
-    "name": "Bubliki",
-    "short": "BBK",
-    "logo": "https://api.citoapi.com/img/m/AfvmCHO-RZ24-ovymvj7bzf6S8H5oAYwlWXgo6MzTW0YsfNr8hVVcKzQOOJoxrUVCho1jQx8V3KzIm5jmuup-I84fmDaTM60mw-JdUi0l5AU_e43lkDSmQ.png"
-   },
-   "b": {
-    "name": "Zena Esports",
-    "short": "ZENA",
-    "logo": "https://api.citoapi.com/img/m/AQsrKKUt1ehNVTgrUJAASRzG5Az5pvVrMtoIeVQD8zllcYHoRvHVtPELLrJEkUdocaBlr1YTMBaIxmleOaU5uQFGTSaQMNvFwNtSZ0LzcxV1Vp_cM_i1drV1IDfJs3j2lnzE5aIdHWsilARMfo7BHF0YbWDZaKg.png"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "Legends Premier League Season 5",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-breeze-of-glory-2026-round-3-1-aa896ee59100",
-   "at": "2026-11-20T17:00:00.000Z",
-   "a": {
-    "name": "Macko Esports",
-    "short": "MCK",
-    "logo": "https://api.citoapi.com/img/m/AVw1aDxA_I7xUPz-A8eB4x9UFfAeblJovbz9EZ6X6VCbhz7o68ks0b3I9E71KPVZwtsfWeNj6qiUs9HeOEwJ0h3YvTAS_PqqibtI1NPFsc88B8PCaw.png"
-   },
-   "b": {
-    "name": "GONGJI",
-    "short": "gongji"
-   },
-   "sa": 2,
-   "sb": 3,
-   "status": "completed",
-   "event": "Breeze of Glory 2026",
-   "bestOf": 5
-  },
-  {
-   "id": "lol-off-legends-premier-league-season-5-round-1-4-65dccef9a85c",
-   "at": "2026-11-20T19:30:00.000Z",
-   "a": {
-    "name": "regnum4games",
-    "short": "regnum4games"
-   },
-   "b": {
-    "name": "Francesinhas",
-    "short": "FCN",
-    "logo": "https://api.citoapi.com/img/m/AU0O822hmAz2WWWM6rfGVCrw7hDgT9mxSDZ2tcRLRHFaksL3RhluKcRTa68jA5Fy1SJwS11H_0oiBGqYBAqCuyuCwb17sFrYBpw9wCuBSCxr-FhCxiok4g.png"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "Legends Premier League Season 5",
-   "bestOf": 3
-  },
   {
    "id": "lol-off-acl26fall-have-j-bs-vs-blue-2026-11-21-ac4d5a811743",
    "at": "2026-11-21T01:00:00.000Z",
@@ -2156,9 +2063,9 @@
     "short": "VLR",
     "logo": "https://api.citoapi.com/img/m/AeK-4P9Ovm3k8Zv7-G2QFlnmLUAIkS4OoMQaFG6DoFtCjLNe5Kk0K4L1GLy8zYklZabaO-BwXJxY4TKiDQnIvSEe8Edg_Dun35tK4R0AuAkFQ0__gafejMlDZ7tE2r0.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 3,
+   "status": "completed",
    "event": "Legends Premier League Season 5",
    "bestOf": 5
   },

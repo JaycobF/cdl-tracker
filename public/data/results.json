@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:59:28.001Z",
+ "updated": "2026-12-11T20:37:45.730Z",
  "source": "Cito API",
  "matches": {},
  "extra": [
@@ -73,6 +73,15 @@
    "b": "VAN",
    "sa": 2,
    "sb": 3,
+   "event": "CDL Kickoff Pro-AM Tournament"
+  },
+  {
+   "id": "f925f1c0-582a-459f-8996-f07a930693e6",
+   "at": "2026-12-11T19:00:00.000Z",
+   "a": "TOR",
+   "b": "PAR",
+   "sa": 3,
+   "sb": 0,
    "event": "CDL Kickoff Pro-AM Tournament"
   }
  ],
