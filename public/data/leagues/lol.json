@@ -1,45 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-10T10:44:53.745Z",
- "upcomingFetched": "2026-12-09T22:29:43.844Z",
- "recentFetched": "2026-12-10T10:44:53.745Z",
+ "updated": "2026-12-11T03:56:09.477Z",
+ "upcomingFetched": "2026-12-11T03:56:09.477Z",
+ "recentFetched": "2026-12-11T03:56:09.477Z",
  "matches": [
-  {
-   "id": "lol-off-gg-arena-by-teknosa-season-2-round-2-2-50d6543d6f10",
-   "at": "2026-11-19T15:00:00.000Z",
-   "a": {
-    "name": "Çakıl",
-    "short": "cak-l"
-   },
-   "b": {
-    "name": "Avella SU Esports",
-    "short": "SU",
-    "logo": "https://api.citoapi.com/img/m/AfL7bG-p9DFucacepVK5hR6QGFKCYRJLNy3ZxuJVcBQfXga2Q7oTJMTk66uz8u8D736dIMjzgiUVZPL1levcH1yNNYtg_-PUSbaR7TA5PcHKl6WLgZEW98Ey8JlGNao37A.png"
-   },
-   "sa": 3,
-   "sb": 1,
-   "status": "completed",
-   "event": "GG Arena by Teknosa Season 2",
-   "bestOf": 5
-  },
-  {
-   "id": "lol-off-rivals-league-2026-season-season-2-playoffs-round-2-2-e9baeb42e7a1",
-   "at": "2026-11-19T18:00:00.000Z",
-   "a": {
-    "name": "2 Massive",
-    "short": "2M",
-    "logo": "https://api.citoapi.com/img/m/AVJ2fzTJflE55haagTMOiCGuCz6VxuR0IORl2KQE1qQ6nMnz32OUpzzC3837IJATvcgOEZd5eJsYlNwJetHS-R-NJKgq07fGbwZXfFLbdZpEvFZ5i4Id.png"
-   },
-   "b": {
-    "name": "B2U",
-    "short": "b2u"
-   },
-   "sa": 1,
-   "sb": 2,
-   "status": "completed",
-   "event": "RIVALS LEAGUE Season 2 Playoffs",
-   "bestOf": 3
-  },
   {
    "id": "lol-off-legends-premier-league-season-5-round-1-1-fa66efdbcd95",
    "at": "2026-11-20T10:00:00.000Z",
@@ -1346,7 +1310,7 @@
     "short": "sakura"
    },
    "sa": 1,
-   "sb": 0,
+   "sb": 1,
    "status": "completed",
    "event": "ElmiilloR Invitational Cup 2026",
    "bestOf": 2
@@ -2173,9 +2137,9 @@
     "short": "CG",
     "logo": "https://api.citoapi.com/img/m/AcS52wBPwYobACG9aOZUfPqoL39d6AQmdhnmyTdaugyDkGTCO_E52XWbOO1AROICKVv40B7emaoNTdEDaESWzPrQ0xCjXPx9sAPfX3XVPJ_RLW3SjIHzDtxIeJgHQFDdWQgrPChHOugvOuAXLx5t.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 3,
+   "sb": 2,
+   "status": "completed",
    "event": "Legends Premier League Season 5",
    "bestOf": 5
   },
@@ -2197,6 +2161,57 @@
    "status": "upcoming",
    "event": "Legends Premier League Season 5",
    "bestOf": 5
+  },
+  {
+   "id": "lol-off-elmiillor-invitational-cup-2026-round-2-55f37493a29b",
+   "at": "2026-12-11T15:00:00.000Z",
+   "a": {
+    "name": "Pilates &amp; Matcha",
+    "short": "pilates-amp-matcha"
+   },
+   "b": {
+    "name": "Sakura",
+    "short": "sakura"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "ElmiilloR Invitational Cup 2026",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-elmiillor-invitational-cup-2026-round-1-abd5a8c881c2",
+   "at": "2026-12-11T18:00:00.000Z",
+   "a": {
+    "name": "Quesazos",
+    "short": "quesazos"
+   },
+   "b": {
+    "name": "Los Chavalines",
+    "short": "los-chavalines"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "ElmiilloR Invitational Cup 2026",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-elmiillor-invitational-cup-2026-round-2-e7d5d9df37a7",
+   "at": "2026-12-11T22:00:00.000Z",
+   "a": {
+    "name": "Desqualificats",
+    "short": "desqualificats"
+   },
+   "b": {
+    "name": "Los Xokeros",
+    "short": "los-xokeros"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "ElmiilloR Invitational Cup 2026",
+   "bestOf": 3
   },
   {
    "id": "lol-off-rivals-league-2026-season-season-2-play-dc0fe655a643",
