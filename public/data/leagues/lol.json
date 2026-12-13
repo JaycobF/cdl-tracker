@@ -1,65 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-13T02:37:27.846Z",
- "upcomingFetched": "2026-12-12T10:45:23.902Z",
- "recentFetched": "2026-12-13T02:37:27.846Z",
+ "updated": "2026-12-13T16:41:41.745Z",
+ "upcomingFetched": "2026-12-13T16:41:41.745Z",
+ "recentFetched": "2026-12-13T16:41:41.745Z",
  "matches": [
-  {
-   "id": "lol-off-lpls5-fsk-vs-power-rangers-2026-11-22-5f65ef47e2b4",
-   "at": "2026-11-22T10:00:00.000Z",
-   "a": {
-    "name": "Forsaken",
-    "short": "FSK",
-    "logo": "https://api.citoapi.com/img/m/AbEBLyD0FGFm7xo3dX19neuEsmf4_p2WhnOs5J6D22CcVqJLhnkYyo_lr5pb-z4fPukPhi2PB_N6nGE8czbUMbcEsv1PKufvwd_G1I630Z5plzSJScBjpNuihvwJEx_v.png"
-   },
-   "b": {
-    "name": "Power Rangers",
-    "short": "power-rangers"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "Legends Premier League Season 5",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-lpls5-zena-vs-wlgaming-esports-2026-11-22-de1481b2fd35",
-   "at": "2026-11-22T13:00:00.000Z",
-   "a": {
-    "name": "Zena Esports",
-    "short": "ZENA",
-    "logo": "https://api.citoapi.com/img/m/AQsrKKUt1ehNVTgrUJAASRzG5Az5pvVrMtoIeVQD8zllcYHoRvHVtPELLrJEkUdocaBlr1YTMBaIxmleOaU5uQFGTSaQMNvFwNtSZ0LzcxV1Vp_cM_i1drV1IDfJs3j2lnzE5aIdHWsilARMfo7BHF0YbWDZaKg.png"
-   },
-   "b": {
-    "name": "WLGaming",
-    "short": "WLG",
-    "logo": "https://api.citoapi.com/img/m/AWevJ4R0zw3buILKYk4HebuSUyTc4TJBffGhY2zLF8voYARbPo0vvsXjvJq-mNYE0iywgUfk2e4XLZANvlg7unlENGjwNlkNM6ZTwQ.png"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "Legends Premier League Season 5",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-lpls5-vlr-vs-arctic-pandas-oy-2026-11-22-3dae937abf02",
-   "at": "2026-11-22T16:00:00.000Z",
-   "a": {
-    "name": "Valerion",
-    "short": "VLR",
-    "logo": "https://api.citoapi.com/img/m/AeK-4P9Ovm3k8Zv7-G2QFlnmLUAIkS4OoMQaFG6DoFtCjLNe5Kk0K4L1GLy8zYklZabaO-BwXJxY4TKiDQnIvSEe8Edg_Dun35tK4R0AuAkFQ0__gafejMlDZ7tE2r0.png"
-   },
-   "b": {
-    "name": "Arctic Pandas",
-    "short": "AP",
-    "logo": "https://api.citoapi.com/img/m/AR7ktrbiqWlehKS-I3-s2lVNTcZD4lYwN1c63rUIGX1nNq89jybTq3SMGtJC9yblZozh_Rq2aqSEzr2Egoc9TkgRLmO27oIh6FlMwSV7k_za3700Dg.png"
-   },
-   "sa": 1,
-   "sb": 2,
-   "status": "completed",
-   "event": "Legends Premier League Season 5",
-   "bestOf": 3
-  },
   {
    "id": "lol-off-rivals-league-2026-season-season-2-playoffs-round-2-4-7e72d90cb926",
    "at": "2026-11-22T17:00:00.000Z",
@@ -2035,9 +1979,9 @@
     "name": "Quesazos",
     "short": "quesazos"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 3,
+   "status": "completed",
    "event": "ElmiilloR Invitational Cup 2026",
    "bestOf": 5
   },
@@ -2052,10 +1996,27 @@
     "name": "El Reinado Del Terror",
     "short": "el-reinado-del-terror"
    },
+   "sa": 0,
+   "sb": 3,
+   "status": "completed",
+   "event": "ElmiilloR Invitational Cup 2026",
+   "bestOf": 5
+  },
+  {
+   "id": "lol-off-rivals-league-2026-season-season-2-play-a09b9af6109b",
+   "at": "2026-12-13T15:00:00.000Z",
+   "a": {
+    "name": "B2U",
+    "short": "b2u"
+   },
+   "b": {
+    "name": "Tung Sahur Mid",
+    "short": "tung-sahur-mid"
+   },
    "sa": null,
    "sb": null,
    "status": "upcoming",
-   "event": "ElmiilloR Invitational Cup 2026",
+   "event": "RIVALS LEAGUE Season 2 Playoffs",
    "bestOf": 5
   },
   {
@@ -2074,6 +2035,23 @@
    "status": "upcoming",
    "event": "ElmiilloR Invitational Cup 2026",
    "bestOf": 3
+  },
+  {
+   "id": "lol-off-elmiillor-invitational-cup-2026-round-3-ab48d0cd7ab0",
+   "at": "2026-12-13T20:00:00.000Z",
+   "a": {
+    "name": "Quesazos",
+    "short": "quesazos"
+   },
+   "b": {
+    "name": "El Reinado Del Terror",
+    "short": "el-reinado-del-terror"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "ElmiilloR Invitational Cup 2026",
+   "bestOf": 5
   },
   {
    "id": "lol-off-hellenic-legends-league-2026-season-sup-fdfa3a41b6cf",
