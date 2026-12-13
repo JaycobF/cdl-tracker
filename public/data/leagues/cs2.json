@@ -1,47 +1,9 @@
 {
  "id": "cs2",
- "updated": "2026-12-12T10:45:23.902Z",
+ "updated": "2026-12-13T02:37:27.846Z",
  "upcomingFetched": "2026-12-12T10:45:23.902Z",
- "recentFetched": "2026-12-12T10:45:23.902Z",
+ "recentFetched": "2026-12-13T02:37:27.846Z",
  "matches": [
-  {
-   "id": "cs2-match-2400894",
-   "at": "2026-11-30T18:10:00.000Z",
-   "a": {
-    "name": "JUMBO",
-    "short": "JUMBO",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/49168f0b4bc8b9430aa8d5c87be1ba30.webp"
-   },
-   "b": {
-    "name": "ZOTIX",
-    "short": "ZOTIX",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0313e3cbc20ceb29bae3b6cad627ef61.webp"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "ESEA Advanced Season 59 Europe",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400676",
-   "at": "2026-11-30T19:00:00.000Z",
-   "a": {
-    "name": "Hype Tech",
-    "short": "HYPETECH",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/7d2f0d3baa778050042bcc08c585e334.png"
-   },
-   "b": {
-    "name": "Lunacy",
-    "short": "LUNACY",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/bfbc6dd5ae5abc9b6db84eff3cd5b45a.webp"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "CCT 2026 Europe Series 15",
-   "bestOf": 3
-  },
   {
    "id": "cs2-match-2400893",
    "at": "2026-11-30T19:10:00.000Z",
@@ -6733,6 +6695,25 @@
    "bestOf": 3
   },
   {
+   "id": "cs2-match-2400863",
+   "at": "2026-12-12T08:59:09.413Z",
+   "a": {
+    "name": "Nuclear TigeRES",
+    "short": "NT",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/2c776ce246629823be711ca0572b57d1.webp"
+   },
+   "b": {
+    "name": "Acend",
+    "short": "ACEND",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/6a97e49372552a9b0b28b46b0c6c702f.webp"
+   },
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
+   "event": "CCT 2026 Europe Series 16",
+   "bestOf": 3
+  },
+  {
    "id": "cs2-match-2401094",
    "at": "2026-12-12T09:00:00.000Z",
    "a": {
@@ -6744,9 +6725,9 @@
     "short": "NJ",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/32a0d6fec7440beb8d7b356bbdc06fbc.svg"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "European Pro League Series 11",
    "bestOf": 3
   },
@@ -6763,15 +6744,15 @@
     "short": "NV",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/33aea6490b84e8284318ac8d52d9b8f3.svg"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "PGL Major Singapore 2026",
    "bestOf": 3
   },
   {
    "id": "cs2-match-2401093",
-   "at": "2026-12-12T11:30:00.000Z",
+   "at": "2026-12-12T11:28:06.445Z",
    "a": {
     "name": "G2 Ares",
     "short": "G2ARES",
@@ -6782,9 +6763,9 @@
     "short": "PRESTIGE",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0c309372a31bdd9c818b580254c4ed15.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "European Pro League Series 11",
    "bestOf": 3
   },
@@ -6801,15 +6782,15 @@
     "short": "FURIA",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/ae2903ad6662885facbfedf1183a1b22.svg"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "PGL Major Singapore 2026",
    "bestOf": 3
   },
   {
    "id": "cs2-match-2400864",
-   "at": "2026-12-12T12:00:00.000Z",
+   "at": "2026-12-12T12:30:00.000Z",
    "a": {
     "name": "Envy",
     "short": "ENVY",
@@ -6820,15 +6801,15 @@
     "short": "UNITY",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/963106ee965e1a1995de49bdbb86b762.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "CCT 2026 Europe Series 16",
    "bestOf": 3
   },
   {
    "id": "cs2-match-2400728",
-   "at": "2026-12-12T14:00:00.000Z",
+   "at": "2026-12-12T13:58:48.523Z",
    "a": {
     "name": "Legendary100",
     "short": "LEGENDAR"
@@ -6838,15 +6819,15 @@
     "short": "RYVEX",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/5477ae30e0c15c0ca5f258e6e5789d60.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 3,
+   "sb": 1,
+   "status": "completed",
    "event": "UKIC Masters Winter 2026 Finals",
    "bestOf": 5
   },
   {
    "id": "cs2-match-2400865",
-   "at": "2026-12-12T15:00:00.000Z",
+   "at": "2026-12-12T14:58:40.952Z",
    "a": {
     "name": "Betclic",
     "short": "BETCLIC",
@@ -6856,15 +6837,34 @@
     "name": "ex-RUSTEC",
     "short": "EXRUSTEC"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "CCT 2026 Europe Series 16",
    "bestOf": 3
   },
   {
+   "id": "cs2-match-2401280",
+   "at": "2026-12-12T17:55:51.920Z",
+   "a": {
+    "name": "BIG Academy",
+    "short": "BA",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/e646940e504c40e391df0e71b59b5896.webp"
+   },
+   "b": {
+    "name": "Entropy",
+    "short": "ENTROPY",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/cb13449556c40a30cc0e880d2d439959.webp"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "DACH Masters Season 6 Finals",
+   "bestOf": 3
+  },
+  {
    "id": "cs2-match-2400866",
-   "at": "2026-12-12T18:00:00.000Z",
+   "at": "2026-12-12T17:59:23.758Z",
    "a": {
     "name": "INFINITE",
     "short": "INFINITE",
@@ -6875,9 +6875,9 @@
     "short": "METIZPOR",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/454642d5b2a1bdea9abae04327bd2c5e.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "CCT 2026 Europe Series 16",
    "bestOf": 3
   },

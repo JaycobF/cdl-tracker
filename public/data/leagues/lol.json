@@ -1,171 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-12T10:45:23.902Z",
+ "updated": "2026-12-13T02:37:27.846Z",
  "upcomingFetched": "2026-12-12T10:45:23.902Z",
- "recentFetched": "2026-12-12T10:45:23.902Z",
+ "recentFetched": "2026-12-13T02:37:27.846Z",
  "matches": [
-  {
-   "id": "lol-off-legends-premier-league-season-5-round-1-6-ddc498d61ec7",
-   "at": "2026-11-21T13:00:00.000Z",
-   "a": {
-    "name": "Power Rangers",
-    "short": "power-rangers"
-   },
-   "b": {
-    "name": "Arctic Pandas",
-    "short": "AP",
-    "logo": "https://api.citoapi.com/img/m/AR7ktrbiqWlehKS-I3-s2lVNTcZD4lYwN1c63rUIGX1nNq89jybTq3SMGtJC9yblZozh_Rq2aqSEzr2Egoc9TkgRLmO27oIh6FlMwSV7k_za3700Dg.png"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "Legends Premier League Season 5",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-legends-premier-league-season-5-round-1-7-32d8de578b8b",
-   "at": "2026-11-21T15:30:00.000Z",
-   "a": {
-    "name": "Cult of Wildenbruch",
-    "short": "cult-of-wildenbruch"
-   },
-   "b": {
-    "name": "Sawadika",
-    "short": "sawadika"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "Legends Premier League Season 5",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-hellenic-legends-league-2026-season-super-cup-stage-1-round-2-3-ba395da30dcb",
-   "at": "2026-11-21T16:00:00.000Z",
-   "a": {
-    "name": "Team Phantasma",
-    "short": "TP",
-    "logo": "https://api.citoapi.com/img/m/Af5X9oQYc7XNMEzH0jdMP1ozPuu51ozmxxf42zrzECkk0byTVFVnqTjehDdJ6ToVW4zHHxqNl-1kEONfSudOh5p2y4rmOlk6ZEBQU4EzhUE8-w.png"
-   },
-   "b": {
-    "name": "Alpha Impact",
-    "short": "alpha-impact"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "HLL 2026 Super Cup",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-hellenic-legends-league-2026-season-super-cup-stage-1-round-2-4-c790291e7b9e",
-   "at": "2026-11-21T16:00:00.000Z",
-   "a": {
-    "name": "Valerion",
-    "short": "VLR",
-    "logo": "https://api.citoapi.com/img/m/AeK-4P9Ovm3k8Zv7-G2QFlnmLUAIkS4OoMQaFG6DoFtCjLNe5Kk0K4L1GLy8zYklZabaO-BwXJxY4TKiDQnIvSEe8Edg_Dun35tK4R0AuAkFQ0__gafejMlDZ7tE2r0.png"
-   },
-   "b": {
-    "name": "Hell ZeroLag",
-    "short": "HELL",
-    "logo": "https://api.citoapi.com/img/m/AdVop29_4RqiJ9QtXaex6knYCef4VDnNDrhiX0lZsiJ8qdHNsmKnXpSF0JMYHxSvQY3g0vQwIOHyJaNh-7FRSyuSdfyzLZ3XTYDlUAEu8opgQpIWPifKcA.png"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "HLL 2026 Super Cup",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-nova2026-bo3-134816",
-   "at": "2026-11-21T16:00:00.000Z",
-   "a": {
-    "name": "Vitality Rising Bees",
-    "short": "VRB",
-    "logo": "https://api.citoapi.com/img/m/Acy66e-qVVmfmX4VDVlImVIl-4eSB8DNjWcz8eqbcC1XYg_SNx_Ms7EEo1ElmMPGX7YpWrT09P2VZK5Bh8AwkWLnEBNutDZhNHssTydssVi7Ti9pI8FZeZ9XA3Uwup6AktyQ0FcUZw.png"
-   },
-   "b": {
-    "name": "Mental Rush",
-    "short": "MR",
-    "logo": "https://api.citoapi.com/img/m/AadAqlrdw0hyLDxW-a3JuqJb6gq77_4nqlNNj5ak44X0RsgPtJRR8xQhe7WPkp-JmU4c7dgbr_EaLE59U8jreYQ8e6D_Co4gzUQx_Udm1AyxUzeNTHKBF5p4SOpcLFIZqA.png"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "Nova Series 2026 Playoffs",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-rivals-league-2026-season-season-2-playoffs-round-2-3-096a29c7e0d0",
-   "at": "2026-11-21T17:00:00.000Z",
-   "a": {
-    "name": "Lundqvist Darkside",
-    "short": "lundqvist-darkside"
-   },
-   "b": {
-    "name": "Turbo Gaming",
-    "short": "turbo-gaming"
-   },
-   "sa": 1,
-   "sb": 3,
-   "status": "completed",
-   "event": "RIVALS LEAGUE Season 2 Playoffs",
-   "bestOf": 5
-  },
-  {
-   "id": "lol-off-breeze-of-glory-2026-round-4-2-f3a91d4d4d48",
-   "at": "2026-11-21T17:00:00.000Z",
-   "a": {
-    "name": "Zena Esports",
-    "short": "ZENA",
-    "logo": "https://api.citoapi.com/img/m/AQsrKKUt1ehNVTgrUJAASRzG5Az5pvVrMtoIeVQD8zllcYHoRvHVtPELLrJEkUdocaBlr1YTMBaIxmleOaU5uQFGTSaQMNvFwNtSZ0LzcxV1Vp_cM_i1drV1IDfJs3j2lnzE5aIdHWsilARMfo7BHF0YbWDZaKg.png"
-   },
-   "b": {
-    "name": "GONGJI",
-    "short": "gongji"
-   },
-   "sa": 0,
-   "sb": 3,
-   "status": "completed",
-   "event": "Breeze of Glory 2026",
-   "bestOf": 5
-  },
-  {
-   "id": "lol-off-nova2026-bo3-134817",
-   "at": "2026-11-21T18:00:00.000Z",
-   "a": {
-    "name": "SK Gaming Avarosa",
-    "short": "sk-gaming-avarosa"
-   },
-   "b": {
-    "name": "The Six Tung Tung Tung Sahurs",
-    "short": "the-six-tung-tung-tung-sahurs"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "Nova Series 2026 Playoffs",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-legends-premier-league-season-5-round-1-8-07b3ac3ca712",
-   "at": "2026-11-21T19:00:00.000Z",
-   "a": {
-    "name": "VfB Stuttgart",
-    "short": "VFB",
-    "logo": "https://api.citoapi.com/img/m/AXlXaXeWl4JKzKw14jVhWg6WRVxK1xL3NJI8d9lIx2jjM0vn8Ap_BTLyj2mOaDr6S8IkkaJ3D-C21Vdqpbk6CFabc3Ob054qieeF8rvE3Yvr-iC9rq8.png"
-   },
-   "b": {
-    "name": "Dominion Goblins",
-    "short": "GOB",
-    "logo": "https://api.citoapi.com/img/m/AZoNSK2iSD0xDqyc2-EZv26S9P_HmP1fGbrkqehsCJ4s-E4XxDgish3yrbIHkZNdypGV85NPSGD_azVFLMmXHasPWh6LpoMNH5eDRaH2lGPMDSmVUGpg_RU.png"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "Legends Premier League Season 5",
-   "bestOf": 3
-  },
   {
    "id": "lol-off-lpls5-fsk-vs-power-rangers-2026-11-22-5f65ef47e2b4",
    "at": "2026-11-22T10:00:00.000Z",
@@ -2180,9 +2018,9 @@
     "name": "Turbo Gaming",
     "short": "turbo-gaming"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 3,
+   "sb": 2,
+   "status": "completed",
    "event": "RIVALS LEAGUE Season 2 Playoffs",
    "bestOf": 5
   },
