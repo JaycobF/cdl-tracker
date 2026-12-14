@@ -1,63 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-13T16:41:41.745Z",
+ "updated": "2026-12-14T06:47:42.943Z",
  "upcomingFetched": "2026-12-13T16:41:41.745Z",
- "recentFetched": "2026-12-13T16:41:41.745Z",
+ "recentFetched": "2026-12-14T06:47:42.943Z",
  "matches": [
-  {
-   "id": "lol-off-rivals-league-2026-season-season-2-playoffs-round-2-4-7e72d90cb926",
-   "at": "2026-11-22T17:00:00.000Z",
-   "a": {
-    "name": "2 Massive",
-    "short": "2M",
-    "logo": "https://api.citoapi.com/img/m/AVJ2fzTJflE55haagTMOiCGuCz6VxuR0IORl2KQE1qQ6nMnz32OUpzzC3837IJATvcgOEZd5eJsYlNwJetHS-R-NJKgq07fGbwZXfFLbdZpEvFZ5i4Id.png"
-   },
-   "b": {
-    "name": "Lund Esports Organization OGs",
-    "short": "LUND-ESPORTS-ORGANIZ"
-   },
-   "sa": 2,
-   "sb": 3,
-   "status": "completed",
-   "event": "RIVALS LEAGUE Season 2 Playoffs",
-   "bestOf": 5
-  },
-  {
-   "id": "lol-off-lpls5-docisk-vs-francesinhas-2026-11-22-b342a058c546",
-   "at": "2026-11-22T19:30:00.000Z",
-   "a": {
-    "name": "DOCISK",
-    "short": "DOC",
-    "logo": "https://api.citoapi.com/img/m/AWOQvo8CkWkS2BQVwQGEFTb0bXsmmXwLAiqpKMCqdnk6k5BvSvwOFS-PFdAamPvulEFynjv2YaAiRsQvL8RWwf8rw2ars1nTTm4bIDl75keuNQidv3MZDNHXJ-oBqgNwew.png"
-   },
-   "b": {
-    "name": "Francesinhas",
-    "short": "FCN",
-    "logo": "https://api.citoapi.com/img/m/AU0O822hmAz2WWWM6rfGVCrw7hDgT9mxSDZ2tcRLRHFaksL3RhluKcRTa68jA5Fy1SJwS11H_0oiBGqYBAqCuyuCwb17sFrYBpw9wCuBSCxr-FhCxiok4g.png"
-   },
-   "sa": 1,
-   "sb": 2,
-   "status": "completed",
-   "event": "Legends Premier League Season 5",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-acl26fall-gamers-collecting-club-esports-vs-jigglypuff-guild-2026-11-23-f44afdc365b1",
-   "at": "2026-11-22T21:22:00.000Z",
-   "a": {
-    "name": "Gamers Collecting Club Esports",
-    "short": "gamers-collecting-club-esports"
-   },
-   "b": {
-    "name": "Jigglypuff Guild",
-    "short": "jigglypuff-guild"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "ACL 2026 Fall",
-   "bestOf": 3
-  },
   {
    "id": "lol-off-lpls5-gob-vs-bomba-team-2026-11-23-e70f304d0635",
    "at": "2026-11-23T10:00:00.000Z",
@@ -2013,15 +1959,15 @@
     "name": "Tung Sahur Mid",
     "short": "tung-sahur-mid"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 3,
+   "sb": 1,
+   "status": "completed",
    "event": "RIVALS LEAGUE Season 2 Playoffs",
    "bestOf": 5
   },
   {
    "id": "lol-off-elmiillor-invitational-cup-2026-round-4-80883d9f836d",
-   "at": "2026-12-13T17:00:00.000Z",
+   "at": "2026-12-13T17:30:00.000Z",
    "a": {
     "name": "Sakura",
     "short": "sakura"
@@ -2030,9 +1976,9 @@
     "name": "Los Xokeros",
     "short": "los-xokeros"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
    "event": "ElmiilloR Invitational Cup 2026",
    "bestOf": 3
   },
@@ -2047,11 +1993,47 @@
     "name": "El Reinado Del Terror",
     "short": "el-reinado-del-terror"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 3,
+   "sb": 1,
+   "status": "completed",
    "event": "ElmiilloR Invitational Cup 2026",
    "bestOf": 5
+  },
+  {
+   "id": "lol-off-acl26fall-contingent-esports-vs-gamers-a145ddf4cc46",
+   "at": "2026-12-13T21:24:00.000Z",
+   "a": {
+    "name": "Contingent Esports",
+    "short": "CONT",
+    "logo": "https://api.citoapi.com/img/m/ATHywN3uNG0dC_PNhbdXUoHtNXrnFqnrYaBONdIkeJiBgLq3uOnwZlr67j7qQanreWzKDhMj_lD9vF6tsoqf1SleK9P3rBT0h7i8LxtJ1jN3iCgOnl1ppOsW.png"
+   },
+   "b": {
+    "name": "Gamers Collecting Club Esports",
+    "short": "gamers-collecting-club-esports"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "ACL 2026 Fall",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-acl26fall-kits-esports-vs-dorado-gaming-47af06e02e07",
+   "at": "2026-12-14T01:29:00.000Z",
+   "a": {
+    "name": "Kits Esports",
+    "short": "KITS",
+    "logo": "https://api.citoapi.com/img/m/AZ8qEGNbK3dNBtn07GelaFBiXNyu-07I4cmaveNENKr51WKtgBfcotAeUeYFqii4daCs9FO6kJyewww-NOyo3KyAFzipYU4r-iqLFauNPCGDL3rnYu3Tx3KYHKxagW3X.png"
+   },
+   "b": {
+    "name": "Dorado Gaming White",
+    "short": "dorado-gaming-white"
+   },
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
+   "event": "ACL 2026 Fall",
+   "bestOf": 3
   },
   {
    "id": "lol-off-hellenic-legends-league-2026-season-sup-fdfa3a41b6cf",
