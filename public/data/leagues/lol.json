@@ -1,82 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-14T06:47:42.943Z",
- "upcomingFetched": "2026-12-13T16:41:41.745Z",
+ "updated": "2026-12-15T03:19:50.404Z",
+ "upcomingFetched": "2026-12-15T03:19:50.404Z",
  "recentFetched": "2026-12-14T06:47:42.943Z",
  "matches": [
-  {
-   "id": "lol-off-lpls5-gob-vs-bomba-team-2026-11-23-e70f304d0635",
-   "at": "2026-11-23T10:00:00.000Z",
-   "a": {
-    "name": "Dominion Goblins",
-    "short": "GOB",
-    "logo": "https://api.citoapi.com/img/m/AZoNSK2iSD0xDqyc2-EZv26S9P_HmP1fGbrkqehsCJ4s-E4XxDgish3yrbIHkZNdypGV85NPSGD_azVFLMmXHasPWh6LpoMNH5eDRaH2lGPMDSmVUGpg_RU.png"
-   },
-   "b": {
-    "name": "BOMBA Team",
-    "short": "BOOM",
-    "logo": "https://api.citoapi.com/img/m/ARH6bWhX_1Cod0fiZ3J6x6eUilyyskQrjyWpwvNRy4QUyb8Mf1YyZ2WpeWp8BksqhM7yqaGvv_o5V3CB9cNZeI66oQWKwMteSHvvODp-PgRooGs6OSykGQXymAjjPTSTSY0.png"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "Legends Premier League Season 5",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-lpls5-colossal-gaming-vs-sawadika-2026-11-23-00e4a676ce9b",
-   "at": "2026-11-23T13:00:00.000Z",
-   "a": {
-    "name": "Colossal Gaming",
-    "short": "CG",
-    "logo": "https://api.citoapi.com/img/m/AcS52wBPwYobACG9aOZUfPqoL39d6AQmdhnmyTdaugyDkGTCO_E52XWbOO1AROICKVv40B7emaoNTdEDaESWzPrQ0xCjXPx9sAPfX3XVPJ_RLW3SjIHzDtxIeJgHQFDdWQgrPChHOugvOuAXLx5t.png"
-   },
-   "b": {
-    "name": "Sawadika",
-    "short": "sawadika"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "Legends Premier League Season 5",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-lpls5-bubliki-vs-cult-of-wildenbruch-2026-11-23-76e0d5a6bfe9",
-   "at": "2026-11-23T16:00:00.000Z",
-   "a": {
-    "name": "Bubliki",
-    "short": "BBK",
-    "logo": "https://api.citoapi.com/img/m/AfvmCHO-RZ24-ovymvj7bzf6S8H5oAYwlWXgo6MzTW0YsfNr8hVVcKzQOOJoxrUVCho1jQx8V3KzIm5jmuup-I84fmDaTM60mw-JdUi0l5AU_e43lkDSmQ.png"
-   },
-   "b": {
-    "name": "Cult of Wildenbruch",
-    "short": "cult-of-wildenbruch"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "Legends Premier League Season 5",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-lpls5-regnum4games-vs-vfb-stuttgart-2026-11-23-8bd90111761c",
-   "at": "2026-11-23T19:00:00.000Z",
-   "a": {
-    "name": "regnum4games",
-    "short": "regnum4games"
-   },
-   "b": {
-    "name": "VfB Stuttgart",
-    "short": "VFB",
-    "logo": "https://api.citoapi.com/img/m/AXlXaXeWl4JKzKw14jVhWg6WRVxK1xL3NJI8d9lIx2jjM0vn8Ap_BTLyj2mOaDr6S8IkkaJ3D-C21Vdqpbk6CFabc3Ob054qieeF8rvE3Yvr-iC9rq8.png"
-   },
-   "sa": 1,
-   "sb": 2,
-   "status": "completed",
-   "event": "Legends Premier League Season 5",
-   "bestOf": 3
-  },
   {
    "id": "lol-off-lpls5-docisk-vs-cult-of-wildenbruch-2026-11-24-bf5428e8769e",
    "at": "2026-11-24T10:00:00.000Z",
@@ -2034,6 +1961,23 @@
    "status": "completed",
    "event": "ACL 2026 Fall",
    "bestOf": 3
+  },
+  {
+   "id": "lol-off-elmiillor-invitational-cup-2026-round-4-9b6a0bc3855d",
+   "at": "2026-12-18T22:59:00.000Z",
+   "a": {
+    "name": "Sakura",
+    "short": "sakura"
+   },
+   "b": {
+    "name": "El Reinado Del Terror",
+    "short": "el-reinado-del-terror"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "ElmiilloR Invitational Cup 2026",
+   "bestOf": 5
   },
   {
    "id": "lol-off-hellenic-legends-league-2026-season-sup-fdfa3a41b6cf",
