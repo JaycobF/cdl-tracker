@@ -1,101 +1,9 @@
 {
  "id": "cs2",
- "updated": "2026-12-16T10:18:57.531Z",
+ "updated": "2026-12-16T20:00:05.826Z",
  "upcomingFetched": "2026-12-16T10:18:57.531Z",
- "recentFetched": "2026-12-16T10:18:57.531Z",
+ "recentFetched": "2026-12-16T20:00:05.826Z",
  "matches": [
-  {
-   "id": "cs2-match-2400932",
-   "at": "2026-12-03T14:00:00.000Z",
-   "a": {
-    "name": "Kaleido",
-    "short": "KALEIDO",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/cd731f9358cafa3914caa68ae62b1f40.webp"
-   },
-   "b": {
-    "name": "TaiChangGu1",
-    "short": "TAICHANG"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400933",
-   "at": "2026-12-03T14:00:00.000Z",
-   "a": {
-    "name": "YOTA",
-    "short": "YOTA"
-   },
-   "b": {
-    "name": "The Huns",
-    "short": "THEHUNS",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/1401d01a8a8e66775093948c81336f4a.webp"
-   },
-   "sa": 0,
-   "sb": 1,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400937",
-   "at": "2026-12-03T14:00:00.000Z",
-   "a": {
-    "name": "bLight blue",
-    "short": "BB"
-   },
-   "b": {
-    "name": "NEXVOID",
-    "short": "NEXVOID",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/3d2c04162ca17e9452df83d202bc56ed.webp"
-   },
-   "sa": 1,
-   "sb": 2,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2401035",
-   "at": "2026-12-03T14:00:00.000Z",
-   "a": {
-    "name": "magic",
-    "short": "MAGIC",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/b7af379661a8e04f6ebc442f39434735.webp"
-   },
-   "b": {
-    "name": "SAW Youngsters",
-    "short": "SY",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0df6df79ee647cde41abdcf995a3068e.webp"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 Europe Cup 13",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2401036",
-   "at": "2026-12-03T14:00:00.000Z",
-   "a": {
-    "name": "PCIFIC",
-    "short": "PCIFIC",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/31173c1ac3ac276ed19e41d804ef8fdc.webp"
-   },
-   "b": {
-    "name": "Johnny Speeds",
-    "short": "JS",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/8a19aeb7d6d4dffb81b302211c1f1d26.webp"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 Europe Cup 13",
-   "bestOf": 3
-  },
   {
    "id": "cs2-match-2401037",
    "at": "2026-12-03T14:00:00.000Z",
@@ -6493,7 +6401,8 @@
    },
    "b": {
     "name": "Spectre",
-    "short": "SPECTRE"
+    "short": "SPECTRE",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/24a6dfef1f581b490b6c5782b9b6c97d.png"
    },
    "sa": 2,
    "sb": 1,
@@ -6593,6 +6502,24 @@
    "bestOf": 1
   },
   {
+   "id": "cs2-match-2401363",
+   "at": "2026-12-16T08:30:00.000Z",
+   "a": {
+    "name": "Oasis",
+    "short": "OASIS",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/c684cf17c58c0f27c9e8ac35ad79b420.webp"
+   },
+   "b": {
+    "name": "Diamond Dogs",
+    "short": "DD"
+   },
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
+   "event": "ZOWIE eXTREMES",
+   "bestOf": 3
+  },
+  {
    "id": "cs2-match-2401102",
    "at": "2026-12-16T08:40:48.000Z",
    "a": {
@@ -6611,41 +6538,41 @@
    "bestOf": 3
   },
   {
-   "id": "cs2-match-2401205",
-   "at": "2026-12-16T09:00:00.000Z",
+   "id": "cs2-match-2401286",
+   "at": "2026-12-16T08:58:24.988Z",
    "a": {
-    "name": "Lazer Cats",
-    "short": "LC",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/932f9438da8e9b66ea098558faa48acf.webp"
+    "name": "LFO 10",
+    "short": "LFO10"
    },
    "b": {
-    "name": "REVENIX",
-    "short": "REVENIX"
+    "name": "Kappa Bar",
+    "short": "KAPPABAR",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/e73641349df243ace44c458ec98643bb.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "Roman Imperium Cup X",
-   "bestOf": 1
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
+   "event": "Svenska Cupen 2026",
+   "bestOf": 3
   },
   {
-   "id": "cs2-match-2401206",
-   "at": "2026-12-16T09:00:00.000Z",
+   "id": "cs2-match-2401285",
+   "at": "2026-12-16T08:59:07.269Z",
    "a": {
-    "name": "ASTRAL",
-    "short": "ASTRAL",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/f0baff75b542954b240ff65968a2f89b.webp"
+    "name": "Alliance",
+    "short": "ALLIANCE",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/8a96671354f8c43a864dc75a281c3183.webp"
    },
    "b": {
-    "name": "ZOTIX",
-    "short": "ZOTIX",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0313e3cbc20ceb29bae3b6cad627ef61.webp"
+    "name": "Coinstep",
+    "short": "COINSTEP",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/47cdda1cfc9398a1f07af538e4d22ba7.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "Roman Imperium Cup X",
-   "bestOf": 1
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "Svenska Cupen 2026",
+   "bestOf": 3
   },
   {
    "id": "cs2-match-2401207",
@@ -6659,9 +6586,9 @@
     "short": "WA",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/dbef6f7def27fe0fbb5837222808c4aa.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 1,
+   "status": "completed",
    "event": "Roman Imperium Cup X",
    "bestOf": 1
   },
@@ -6677,200 +6604,87 @@
     "name": "TulpaR",
     "short": "TULPAR"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "European Pro League Series 11",
    "bestOf": 3
   },
   {
-   "id": "cs2-match-2401285",
-   "at": "2026-12-16T09:00:00.000Z",
-   "a": {
-    "name": "Alliance",
-    "short": "ALLIANCE",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/8a96671354f8c43a864dc75a281c3183.webp"
-   },
-   "b": {
-    "name": "Coinstep",
-    "short": "COINSTEP",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/47cdda1cfc9398a1f07af538e4d22ba7.png"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "Svenska Cupen 2026",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2401286",
-   "at": "2026-12-16T09:00:00.000Z",
-   "a": {
-    "name": "LFO 10",
-    "short": "LFO10"
-   },
-   "b": {
-    "name": "Kappa Bar",
-    "short": "KAPPABAR",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/e73641349df243ace44c458ec98643bb.webp"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "Svenska Cupen 2026",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2401208",
-   "at": "2026-12-16T10:45:00.000Z",
-   "a": {
-    "name": "WBT Academy",
-    "short": "WA",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/dbef6f7def27fe0fbb5837222808c4aa.webp"
-   },
-   "b": {
-    "name": "ZOTIX",
-    "short": "ZOTIX",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0313e3cbc20ceb29bae3b6cad627ef61.webp"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "Roman Imperium Cup X",
-   "bestOf": 1
-  },
-  {
-   "id": "cs2-match-2401209",
-   "at": "2026-12-16T10:45:00.000Z",
+   "id": "cs2-match-2401205",
+   "at": "2026-12-16T09:40:00.000Z",
    "a": {
     "name": "Lazer Cats",
     "short": "LC",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/932f9438da8e9b66ea098558faa48acf.webp"
    },
    "b": {
-    "name": "ASTRAL",
-    "short": "ASTRAL",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/f0baff75b542954b240ff65968a2f89b.webp"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "Roman Imperium Cup X",
-   "bestOf": 1
-  },
-  {
-   "id": "cs2-match-2401210",
-   "at": "2026-12-16T10:45:00.000Z",
-   "a": {
-    "name": "NEXT",
-    "short": "NEXT"
-   },
-   "b": {
     "name": "REVENIX",
     "short": "REVENIX"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 0,
+   "status": "completed",
    "event": "Roman Imperium Cup X",
    "bestOf": 1
   },
   {
-   "id": "cs2-match-2401211",
-   "at": "2026-12-16T11:30:00.000Z",
+   "id": "cs2-match-2401206",
+   "at": "2026-12-16T09:40:00.000Z",
    "a": {
-    "name": "WBT Academy",
-    "short": "WA",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/dbef6f7def27fe0fbb5837222808c4aa.webp"
-   },
-   "b": {
     "name": "ASTRAL",
     "short": "ASTRAL",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/f0baff75b542954b240ff65968a2f89b.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "Roman Imperium Cup X",
-   "bestOf": 1
-  },
-  {
-   "id": "cs2-match-2401212",
-   "at": "2026-12-16T11:30:00.000Z",
-   "a": {
+   "b": {
     "name": "ZOTIX",
     "short": "ZOTIX",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0313e3cbc20ceb29bae3b6cad627ef61.webp"
    },
-   "b": {
-    "name": "REVENIX",
-    "short": "REVENIX"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 1,
+   "status": "completed",
    "event": "Roman Imperium Cup X",
    "bestOf": 1
   },
   {
-   "id": "cs2-match-2401213",
-   "at": "2026-12-16T11:30:00.000Z",
+   "id": "cs2-match-2401332",
+   "at": "2026-12-16T09:54:41.397Z",
    "a": {
-    "name": "Lazer Cats",
-    "short": "LC",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/932f9438da8e9b66ea098558faa48acf.webp"
+    "name": "Lynn Vision",
+    "short": "LV",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/d402a884cf0a785e81aff54f8d15c403.webp"
    },
    "b": {
-    "name": "NEXT",
-    "short": "NEXT"
+    "name": "ex-Alter Ego",
+    "short": "EAE"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "Roman Imperium Cup X",
-   "bestOf": 1
-  },
-  {
-   "id": "cs2-match-2401167",
-   "at": "2026-12-16T12:00:00.000Z",
-   "a": {
-    "name": "Inner Circle",
-    "short": "IC",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/9e5e492be07c91a959dee1d876392043.webp"
-   },
-   "b": {
-    "name": "Illyrians",
-    "short": "ILLYRIAN",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/c1a0427413bc18ba47a56a38cd0c3d52.webp"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "Digital Crusade DraculaN Season 8",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
+   "event": "ESL Challenger League Season 52 Asia-Pacific Finals",
    "bestOf": 3
   },
   {
-   "id": "cs2-match-2401168",
-   "at": "2026-12-16T12:00:00.000Z",
+   "id": "cs2-match-2401365",
+   "at": "2026-12-16T11:30:00.000Z",
    "a": {
-    "name": "HEROIC",
-    "short": "HEROIC",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/e52f99078fa1bcfb51f557a572c8618a.webp"
+    "name": "100RA",
+    "short": "100RA"
    },
    "b": {
-    "name": "PURE",
-    "short": "PURE",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/b032e66cdc2959d37ca27ae33ec5cb65.webp"
+    "name": "Diamond Dogs",
+    "short": "DD"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "Digital Crusade DraculaN Season 8",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "ZOWIE eXTREMES",
    "bestOf": 3
   },
   {
    "id": "cs2-match-2401169",
-   "at": "2026-12-16T12:00:00.000Z",
+   "at": "2026-12-16T11:53:05.375Z",
    "a": {
     "name": "HOTU",
     "short": "HOTU",
@@ -6881,15 +6695,15 @@
     "short": "9INE",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/6e04b28048be2fb82e0df66cd09639b3.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "Digital Crusade DraculaN Season 8",
    "bestOf": 3
   },
   {
    "id": "cs2-match-2401170",
-   "at": "2026-12-16T12:00:00.000Z",
+   "at": "2026-12-16T11:53:07.324Z",
    "a": {
     "name": "WBT",
     "short": "WBT",
@@ -6897,91 +6711,111 @@
    },
    "b": {
     "name": "aimclub Academy",
-    "short": "AA"
+    "short": "AA",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/64cefe6f43fe3d443b8e6b3cbde339c6.avif"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "Digital Crusade DraculaN Season 8",
    "bestOf": 3
   },
   {
-   "id": "cs2-match-2401214",
-   "at": "2026-12-16T12:45:00.000Z",
+   "id": "cs2-match-2401208",
+   "at": "2026-12-16T11:54:11.736Z",
    "a": {
-    "name": "REVENIX",
-    "short": "REVENIX"
-   },
-   "b": {
     "name": "WBT Academy",
     "short": "WA",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/dbef6f7def27fe0fbb5837222808c4aa.webp"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "Roman Imperium Cup X",
-   "bestOf": 1
-  },
-  {
-   "id": "cs2-match-2401215",
-   "at": "2026-12-16T12:45:00.000Z",
-   "a": {
-    "name": "Lazer Cats",
-    "short": "LC",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/932f9438da8e9b66ea098558faa48acf.webp"
    },
    "b": {
     "name": "ZOTIX",
     "short": "ZOTIX",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0313e3cbc20ceb29bae3b6cad627ef61.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 0,
+   "status": "completed",
    "event": "Roman Imperium Cup X",
    "bestOf": 1
   },
   {
-   "id": "cs2-match-2401216",
-   "at": "2026-12-16T12:45:00.000Z",
+   "id": "cs2-match-2401209",
+   "at": "2026-12-16T11:55:00.000Z",
    "a": {
+    "name": "Lazer Cats",
+    "short": "LC",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/932f9438da8e9b66ea098558faa48acf.webp"
+   },
+   "b": {
     "name": "ASTRAL",
     "short": "ASTRAL",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/f0baff75b542954b240ff65968a2f89b.webp"
    },
-   "b": {
-    "name": "NEXT",
-    "short": "NEXT"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 0,
+   "status": "completed",
    "event": "Roman Imperium Cup X",
    "bestOf": 1
   },
   {
-   "id": "cs2-match-2401287",
-   "at": "2026-12-16T13:00:00.000Z",
+   "id": "cs2-match-2401210",
+   "at": "2026-12-16T11:55:00.000Z",
    "a": {
-    "name": "EYEBALLERS",
-    "short": "EYEBALLE",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/51285b6ca855bd7a75f72ab6ccd3ce16.webp"
+    "name": "NEXT",
+    "short": "NEXT"
    },
    "b": {
-    "name": "Brandbergen Shooters",
-    "short": "BS",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/c0928f975434391ac14d6efa30b8007e.png"
+    "name": "REVENIX",
+    "short": "REVENIX"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "Svenska Cupen 2026",
+   "sa": 0,
+   "sb": 1,
+   "status": "completed",
+   "event": "Roman Imperium Cup X",
+   "bestOf": 1
+  },
+  {
+   "id": "cs2-match-2401167",
+   "at": "2026-12-16T11:58:47.242Z",
+   "a": {
+    "name": "Inner Circle",
+    "short": "IC",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/9e5e492be07c91a959dee1d876392043.webp"
+   },
+   "b": {
+    "name": "Illyrians",
+    "short": "ILLYRIAN",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/c1a0427413bc18ba47a56a38cd0c3d52.webp"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "Digital Crusade DraculaN Season 8",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401168",
+   "at": "2026-12-16T12:09:29.745Z",
+   "a": {
+    "name": "HEROIC",
+    "short": "HEROIC",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/e52f99078fa1bcfb51f557a572c8618a.webp"
+   },
+   "b": {
+    "name": "PURE",
+    "short": "PURE",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/b032e66cdc2959d37ca27ae33ec5cb65.webp"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "Digital Crusade DraculaN Season 8",
    "bestOf": 3
   },
   {
    "id": "cs2-match-2401288",
-   "at": "2026-12-16T13:00:00.000Z",
+   "at": "2026-12-16T12:59:01.306Z",
    "a": {
     "name": "Johnny Speeds",
     "short": "JS",
@@ -6992,66 +6826,104 @@
     "short": "LILMIX",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/71de7c5194d1c41bb084ade59f1eccba.svg"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
    "event": "Svenska Cupen 2026",
    "bestOf": 3
   },
   {
-   "id": "cs2-match-2401217",
-   "at": "2026-12-16T14:00:00.000Z",
+   "id": "cs2-match-2401287",
+   "at": "2026-12-16T12:59:22.891Z",
    "a": {
-    "name": "Lazer Cats",
-    "short": "LC",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/932f9438da8e9b66ea098558faa48acf.webp"
+    "name": "EYEBALLERS",
+    "short": "EYEBALLE",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/51285b6ca855bd7a75f72ab6ccd3ce16.webp"
    },
    "b": {
+    "name": "Brandbergen Shooters",
+    "short": "BS",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/c0928f975434391ac14d6efa30b8007e.png"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "Svenska Cupen 2026",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401211",
+   "at": "2026-12-16T13:25:00.000Z",
+   "a": {
     "name": "WBT Academy",
     "short": "WA",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/dbef6f7def27fe0fbb5837222808c4aa.webp"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "Roman Imperium Cup X",
-   "bestOf": 1
-  },
-  {
-   "id": "cs2-match-2401218",
-   "at": "2026-12-16T14:00:00.000Z",
-   "a": {
-    "name": "REVENIX",
-    "short": "REVENIX"
    },
    "b": {
     "name": "ASTRAL",
     "short": "ASTRAL",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/f0baff75b542954b240ff65968a2f89b.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 0,
+   "status": "completed",
    "event": "Roman Imperium Cup X",
    "bestOf": 1
   },
   {
-   "id": "cs2-match-2401219",
-   "at": "2026-12-16T14:00:00.000Z",
+   "id": "cs2-match-2401212",
+   "at": "2026-12-16T13:25:00.000Z",
    "a": {
     "name": "ZOTIX",
     "short": "ZOTIX",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0313e3cbc20ceb29bae3b6cad627ef61.webp"
    },
    "b": {
+    "name": "REVENIX",
+    "short": "REVENIX"
+   },
+   "sa": 1,
+   "sb": 0,
+   "status": "completed",
+   "event": "Roman Imperium Cup X",
+   "bestOf": 1
+  },
+  {
+   "id": "cs2-match-2401213",
+   "at": "2026-12-16T13:25:00.000Z",
+   "a": {
+    "name": "Lazer Cats",
+    "short": "LC",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/932f9438da8e9b66ea098558faa48acf.webp"
+   },
+   "b": {
     "name": "NEXT",
     "short": "NEXT"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 0,
+   "status": "completed",
    "event": "Roman Imperium Cup X",
    "bestOf": 1
+  },
+  {
+   "id": "cs2-match-2401321",
+   "at": "2026-12-16T13:51:18.000Z",
+   "a": {
+    "name": "WBT Academy",
+    "short": "WA",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/dbef6f7def27fe0fbb5837222808c4aa.webp"
+   },
+   "b": {
+    "name": "Inner Circle Academy",
+    "short": "ICA",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/06cec3809a4bdf377d9293115aaf957b.png"
+   },
+   "sa": 0,
+   "sb": 1,
+   "status": "completed",
+   "event": "ESL Challenger League Season 52 Europe Finals",
+   "bestOf": 3
   },
   {
    "id": "cs2-match-2401319",
@@ -7066,9 +6938,9 @@
     "short": "METIZPOR",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/454642d5b2a1bdea9abae04327bd2c5e.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 Europe Finals",
    "bestOf": 3
   },
@@ -7085,28 +6957,9 @@
     "short": "MAGIC",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/b7af379661a8e04f6ebc442f39434735.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "ESL Challenger League Season 52 Europe Finals",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2401321",
-   "at": "2026-12-16T14:00:00.000Z",
-   "a": {
-    "name": "WBT Academy",
-    "short": "WA",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/dbef6f7def27fe0fbb5837222808c4aa.webp"
-   },
-   "b": {
-    "name": "Inner Circle Academy",
-    "short": "ICA",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/06cec3809a4bdf377d9293115aaf957b.png"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 Europe Finals",
    "bestOf": 3
   },
@@ -7122,52 +6975,70 @@
     "short": "PCIFIC",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/31173c1ac3ac276ed19e41d804ef8fdc.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 Europe Finals",
    "bestOf": 3
   },
   {
-   "id": "cs2-match-2401171",
-   "at": "2026-12-16T15:30:00.000Z",
+   "id": "cs2-match-2401214",
+   "at": "2026-12-16T14:45:00.000Z",
    "a": {
-    "name": "Envy",
-    "short": "ENVY",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/7247afa0b91e9aea7d492deb8f06fa90.svg"
+    "name": "REVENIX",
+    "short": "REVENIX"
    },
    "b": {
-    "name": "Balkan Outlaws",
-    "short": "BO"
+    "name": "WBT Academy",
+    "short": "WA",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/dbef6f7def27fe0fbb5837222808c4aa.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "Digital Crusade DraculaN Season 8",
-   "bestOf": 3
+   "sa": 0,
+   "sb": 1,
+   "status": "completed",
+   "event": "Roman Imperium Cup X",
+   "bestOf": 1
   },
   {
-   "id": "cs2-match-2401172",
-   "at": "2026-12-16T15:30:00.000Z",
+   "id": "cs2-match-2401215",
+   "at": "2026-12-16T14:45:00.000Z",
    "a": {
-    "name": "Eternal Fire",
-    "short": "EF",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/800a57a1e59a9ca428faf6b6a890ced0.webp"
+    "name": "Lazer Cats",
+    "short": "LC",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/932f9438da8e9b66ea098558faa48acf.webp"
    },
    "b": {
-    "name": "STATE",
-    "short": "STATE",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/27db4501e1234f7192b9ac64d11eda85.webp"
+    "name": "ZOTIX",
+    "short": "ZOTIX",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0313e3cbc20ceb29bae3b6cad627ef61.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "Digital Crusade DraculaN Season 8",
-   "bestOf": 3
+   "sa": 1,
+   "sb": 0,
+   "status": "completed",
+   "event": "Roman Imperium Cup X",
+   "bestOf": 1
+  },
+  {
+   "id": "cs2-match-2401216",
+   "at": "2026-12-16T14:45:00.000Z",
+   "a": {
+    "name": "ASTRAL",
+    "short": "ASTRAL",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/f0baff75b542954b240ff65968a2f89b.webp"
+   },
+   "b": {
+    "name": "NEXT",
+    "short": "NEXT"
+   },
+   "sa": 1,
+   "sb": 0,
+   "status": "completed",
+   "event": "Roman Imperium Cup X",
+   "bestOf": 1
   },
   {
    "id": "cs2-match-2401173",
-   "at": "2026-12-16T15:30:00.000Z",
+   "at": "2026-12-16T15:26:47.137Z",
    "a": {
     "name": "B8",
     "short": "B8",
@@ -7178,15 +7049,33 @@
     "short": "HYPETECH",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/7d2f0d3baa778050042bcc08c585e334.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
+   "event": "Digital Crusade DraculaN Season 8",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401171",
+   "at": "2026-12-16T15:27:07.490Z",
+   "a": {
+    "name": "Envy",
+    "short": "ENVY",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/7247afa0b91e9aea7d492deb8f06fa90.svg"
+   },
+   "b": {
+    "name": "Balkan Outlaws",
+    "short": "BO"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "Digital Crusade DraculaN Season 8",
    "bestOf": 3
   },
   {
    "id": "cs2-match-2401174",
-   "at": "2026-12-16T15:30:00.000Z",
+   "at": "2026-12-16T15:27:09.134Z",
    "a": {
     "name": "Monte",
     "short": "MONTE",
@@ -7197,53 +7086,34 @@
     "short": "INFINITE",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/5ee730483d936e6e2873dbf45f963495.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
    "event": "Digital Crusade DraculaN Season 8",
    "bestOf": 3
   },
   {
-   "id": "cs2-match-2401220",
-   "at": "2026-12-16T16:00:00.000Z",
+   "id": "cs2-match-2401172",
+   "at": "2026-12-16T15:27:28.987Z",
    "a": {
-    "name": "RBLS",
-    "short": "RBLS",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/cd3dbe979e4d42d2e0c9c6b431dd24ff.webp"
+    "name": "Eternal Fire",
+    "short": "EF",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/800a57a1e59a9ca428faf6b6a890ced0.webp"
    },
    "b": {
-    "name": "BIG Academy",
-    "short": "BA",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/e646940e504c40e391df0e71b59b5896.webp"
+    "name": "STATE",
+    "short": "STATE",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/27db4501e1234f7192b9ac64d11eda85.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "Roman Imperium Cup X",
-   "bestOf": 1
-  },
-  {
-   "id": "cs2-match-2401221",
-   "at": "2026-12-16T16:00:00.000Z",
-   "a": {
-    "name": "Famalicão",
-    "short": "FAMALICO",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/b97c47d1981471e4a8a4dc42b4941da9.webp"
-   },
-   "b": {
-    "name": "SemperFi",
-    "short": "SEMPERFI",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/6aa48f527d582dbe07a8d89105e5300e.webp"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "Roman Imperium Cup X",
-   "bestOf": 1
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
+   "event": "Digital Crusade DraculaN Season 8",
+   "bestOf": 3
   },
   {
    "id": "cs2-match-2401246",
-   "at": "2026-12-16T16:00:00.000Z",
+   "at": "2026-12-16T15:56:41.813Z",
    "a": {
     "name": "KUUSAMO",
     "short": "KUUSAMO",
@@ -7254,15 +7124,15 @@
     "short": "DUSTY",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/a4cbcaa004f9ca6e7a05f030785b0562.svg"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "AR3NA Epicbet Open Season 2",
    "bestOf": 3
   },
   {
    "id": "cs2-match-2401247",
-   "at": "2026-12-16T16:00:00.000Z",
+   "at": "2026-12-16T15:58:09.027Z",
    "a": {
     "name": "MASONIC",
     "short": "MASONIC",
@@ -7273,11 +7143,85 @@
     "short": "VSTERS",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/f1814ec92f9887351638a15bf7203bbb.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "AR3NA Epicbet Open Season 2",
    "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401289",
+   "at": "2026-12-16T15:59:34.256Z",
+   "a": {
+    "name": "Alliance",
+    "short": "ALLIANCE",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/8a96671354f8c43a864dc75a281c3183.webp"
+   },
+   "b": {
+    "name": "Kappa Bar",
+    "short": "KAPPABAR",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/e73641349df243ace44c458ec98643bb.webp"
+   },
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
+   "event": "Svenska Cupen 2026",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401217",
+   "at": "2026-12-16T16:05:00.000Z",
+   "a": {
+    "name": "Lazer Cats",
+    "short": "LC",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/932f9438da8e9b66ea098558faa48acf.webp"
+   },
+   "b": {
+    "name": "WBT Academy",
+    "short": "WA",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/dbef6f7def27fe0fbb5837222808c4aa.webp"
+   },
+   "sa": 0,
+   "sb": 1,
+   "status": "completed",
+   "event": "Roman Imperium Cup X",
+   "bestOf": 1
+  },
+  {
+   "id": "cs2-match-2401218",
+   "at": "2026-12-16T16:05:00.000Z",
+   "a": {
+    "name": "REVENIX",
+    "short": "REVENIX"
+   },
+   "b": {
+    "name": "ASTRAL",
+    "short": "ASTRAL",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/f0baff75b542954b240ff65968a2f89b.webp"
+   },
+   "sa": 0,
+   "sb": 1,
+   "status": "completed",
+   "event": "Roman Imperium Cup X",
+   "bestOf": 1
+  },
+  {
+   "id": "cs2-match-2401219",
+   "at": "2026-12-16T16:05:00.000Z",
+   "a": {
+    "name": "ZOTIX",
+    "short": "ZOTIX",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0313e3cbc20ceb29bae3b6cad627ef61.webp"
+   },
+   "b": {
+    "name": "NEXT",
+    "short": "NEXT"
+   },
+   "sa": 1,
+   "sb": 0,
+   "status": "completed",
+   "event": "Roman Imperium Cup X",
+   "bestOf": 1
   },
   {
    "id": "cs2-match-2401222",
@@ -7314,6 +7258,63 @@
    "sa": null,
    "sb": null,
    "status": "upcoming",
+   "event": "Roman Imperium Cup X",
+   "bestOf": 1
+  },
+  {
+   "id": "cs2-match-2401323",
+   "at": "2026-12-16T17:59:34.431Z",
+   "a": {
+    "name": "Inner Circle Academy",
+    "short": "ICA",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/06cec3809a4bdf377d9293115aaf957b.png"
+   },
+   "b": {
+    "name": "Metizport",
+    "short": "METIZPOR",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/454642d5b2a1bdea9abae04327bd2c5e.webp"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "ESL Challenger League Season 52 Europe Finals",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401220",
+   "at": "2026-12-16T18:08:28.639Z",
+   "a": {
+    "name": "RBLS",
+    "short": "RBLS",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/cd3dbe979e4d42d2e0c9c6b431dd24ff.webp"
+   },
+   "b": {
+    "name": "BIG Academy",
+    "short": "BA",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/e646940e504c40e391df0e71b59b5896.webp"
+   },
+   "sa": 1,
+   "sb": 0,
+   "status": "completed",
+   "event": "Roman Imperium Cup X",
+   "bestOf": 1
+  },
+  {
+   "id": "cs2-match-2401221",
+   "at": "2026-12-16T18:10:00.000Z",
+   "a": {
+    "name": "Famalicão",
+    "short": "FAMALICO",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/b97c47d1981471e4a8a4dc42b4941da9.webp"
+   },
+   "b": {
+    "name": "SemperFi",
+    "short": "SEMPERFI",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/6aa48f527d582dbe07a8d89105e5300e.webp"
+   },
+   "sa": 1,
+   "sb": 0,
+   "status": "completed",
    "event": "Roman Imperium Cup X",
    "bestOf": 1
   },
