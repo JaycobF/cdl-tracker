@@ -1,82 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-16T10:18:57.531Z",
- "upcomingFetched": "2026-12-16T10:18:57.531Z",
+ "updated": "2026-12-17T14:39:17.192Z",
+ "upcomingFetched": "2026-12-17T14:39:17.192Z",
  "recentFetched": "2026-12-14T06:47:42.943Z",
  "matches": [
-  {
-   "id": "lol-off-lpls5-bubliki-vs-sawadika-2026-11-24-fe8859da3c6c",
-   "at": "2026-11-25T13:00:00.000Z",
-   "a": {
-    "name": "Bubliki",
-    "short": "BBK",
-    "logo": "https://api.citoapi.com/img/m/AfvmCHO-RZ24-ovymvj7bzf6S8H5oAYwlWXgo6MzTW0YsfNr8hVVcKzQOOJoxrUVCho1jQx8V3KzIm5jmuup-I84fmDaTM60mw-JdUi0l5AU_e43lkDSmQ.png"
-   },
-   "b": {
-    "name": "Sawadika",
-    "short": "sawadika"
-   },
-   "sa": 1,
-   "sb": 2,
-   "status": "completed",
-   "event": "Legends Premier League Season 5",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-lpls5-wlgaming-esports-vs-colossal-gaming-2026-11-25-f8f295d61cc0",
-   "at": "2026-11-25T16:00:00.000Z",
-   "a": {
-    "name": "WLGaming",
-    "short": "WLG",
-    "logo": "https://api.citoapi.com/img/m/AWevJ4R0zw3buILKYk4HebuSUyTc4TJBffGhY2zLF8voYARbPo0vvsXjvJq-mNYE0iywgUfk2e4XLZANvlg7unlENGjwNlkNM6ZTwQ.png"
-   },
-   "b": {
-    "name": "Colossal Gaming",
-    "short": "CG",
-    "logo": "https://api.citoapi.com/img/m/AcS52wBPwYobACG9aOZUfPqoL39d6AQmdhnmyTdaugyDkGTCO_E52XWbOO1AROICKVv40B7emaoNTdEDaESWzPrQ0xCjXPx9sAPfX3XVPJ_RLW3SjIHzDtxIeJgHQFDdWQgrPChHOugvOuAXLx5t.png"
-   },
-   "sa": 1,
-   "sb": 2,
-   "status": "completed",
-   "event": "Legends Premier League Season 5",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-lpls5-vfb-stuttgart-vs-arctic-pandas-oy-2026-11-25-db046a4287e3",
-   "at": "2026-11-25T19:00:00.000Z",
-   "a": {
-    "name": "VfB Stuttgart",
-    "short": "VFB",
-    "logo": "https://api.citoapi.com/img/m/AXlXaXeWl4JKzKw14jVhWg6WRVxK1xL3NJI8d9lIx2jjM0vn8Ap_BTLyj2mOaDr6S8IkkaJ3D-C21Vdqpbk6CFabc3Ob054qieeF8rvE3Yvr-iC9rq8.png"
-   },
-   "b": {
-    "name": "Arctic Pandas",
-    "short": "AP",
-    "logo": "https://api.citoapi.com/img/m/AR7ktrbiqWlehKS-I3-s2lVNTcZD4lYwN1c63rUIGX1nNq89jybTq3SMGtJC9yblZozh_Rq2aqSEzr2Egoc9TkgRLmO27oIh6FlMwSV7k_za3700Dg.png"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "Legends Premier League Season 5",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-acl26fall-dorado-gaming-black-vs-deathmark-e-sports-2026-11-26-5fc11eae6215",
-   "at": "2026-11-26T01:00:00.000Z",
-   "a": {
-    "name": "Dorado Gaming Black",
-    "short": "dorado-gaming-black"
-   },
-   "b": {
-    "name": "DeathMark E-Sports",
-    "short": "deathmark-e-sports"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "ACL 2026 Fall",
-   "bestOf": 3
-  },
   {
    "id": "lol-off-lpls5-bomba-team-vs-power-rangers-2026-11-26-82544a20cf9d",
    "at": "2026-11-26T16:00:00.000Z",

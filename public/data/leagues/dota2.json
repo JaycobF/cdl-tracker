@@ -1,77 +1,9 @@
 {
  "id": "dota2",
- "updated": "2026-12-17T07:38:53.496Z",
- "upcomingFetched": "2026-12-16T10:18:57.531Z",
+ "updated": "2026-12-17T14:39:17.192Z",
+ "upcomingFetched": "2026-12-17T14:39:17.192Z",
  "recentFetched": "2026-12-17T07:38:53.496Z",
  "matches": [
-  {
-   "id": "dota-9dd664cc6d",
-   "at": "2026-12-11T15:33:38.738Z",
-   "a": {
-    "name": "NLEX Road Warriors",
-    "short": "nlex-road-warriors"
-   },
-   "b": {
-    "name": "SeaDogs",
-    "short": "seadogs"
-   },
-   "sa": 0,
-   "sb": 1,
-   "status": "completed",
-   "event": "Xeno Esports Tournament",
-   "bestOf": 1
-  },
-  {
-   "id": "dota-d66fa9d898",
-   "at": "2026-12-11T15:45:23.246Z",
-   "a": {
-    "name": "ECLIPSE",
-    "short": "eclipse"
-   },
-   "b": {
-    "name": "Tombakematian",
-    "short": "tombakematian"
-   },
-   "sa": 1,
-   "sb": 0,
-   "status": "completed",
-   "event": "Direbattle Dota 2 Circuit",
-   "bestOf": 1
-  },
-  {
-   "id": "dota-5abf80997e",
-   "at": "2026-12-11T15:51:46.964Z",
-   "a": {
-    "name": "TEAM SHTIRIT",
-    "short": "team-shtirit"
-   },
-   "b": {
-    "name": "Team Fruit",
-    "short": "team-fruit"
-   },
-   "sa": 1,
-   "sb": 0,
-   "status": "completed",
-   "event": "qqq",
-   "bestOf": 1
-  },
-  {
-   "id": "dota-03d52faf76",
-   "at": "2026-12-11T15:53:10.051Z",
-   "a": {
-    "name": "Rakuzan",
-    "short": "rakuzan"
-   },
-   "b": {
-    "name": "Red Rabbit",
-    "short": "red-rabbit"
-   },
-   "sa": 1,
-   "sb": 0,
-   "status": "completed",
-   "event": "Direbattle Dota 2 Circuit",
-   "bestOf": 1
-  },
   {
    "id": "dota-a47f9e0903",
    "at": "2026-12-11T16:00:00.000Z",
@@ -2740,115 +2672,6 @@
    "status": "completed",
    "event": "PARI Mixer Cup",
    "bestOf": 1
-  },
-  {
-   "id": "dota-266f8228dc",
-   "at": "2026-12-14T08:00:00.000Z",
-   "a": {
-    "name": "Team Synapse",
-    "short": "Synapse",
-    "logo": "https://api.citoapi.com/img/m/ARDj5MVyykCf3U6wYSiTBae3Ek9lzVLe0bUQqKQ6wf69RcSTLgTKY0oWH-xeyzrIphHk6iAcjrczzrS9O-ADwDOsydAT3YMXfU0EcdACc73H8pqk0l15hu0oQzUBOIWWxYiR0dp4kNUmSa1j6CpMov1qmu5-8rYIguWUzcVugYDatY8.webp"
-   },
-   "b": {
-    "name": "4Pirates",
-    "short": "4pirates"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "CIS Battle 5",
-   "bestOf": 3
-  },
-  {
-   "id": "dota-9e8e347a16",
-   "at": "2026-12-14T08:00:00.000Z",
-   "a": {
-    "name": "Team Synapse",
-    "short": "Synapse",
-    "logo": "https://api.citoapi.com/img/m/ARDj5MVyykCf3U6wYSiTBae3Ek9lzVLe0bUQqKQ6wf69RcSTLgTKY0oWH-xeyzrIphHk6iAcjrczzrS9O-ADwDOsydAT3YMXfU0EcdACc73H8pqk0l15hu0oQzUBOIWWxYiR0dp4kNUmSa1j6CpMov1qmu5-8rYIguWUzcVugYDatY8.webp"
-   },
-   "b": {
-    "name": "Christmas 4Pirates",
-    "short": "christmas-4pirates"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "CIS Battle",
-   "bestOf": 3
-  },
-  {
-   "id": "664432",
-   "at": "2026-12-14T10:00:00.000Z",
-   "a": {
-    "name": "Red John",
-    "short": "Red John",
-    "logo": "https://api.citoapi.com/img/m/AQRLnx41aLo5znWwx8Em_Owl5yr9zrrB3q_o01INwK32-BbREwMG3MO2yaeoVavz15VqgzxJTDhaen81fY86kVV9oFQ_pEBSiqcscW9-UQ.webp"
-   },
-   "b": {
-    "name": "Interactive Philippines",
-    "short": "IAP",
-    "logo": "https://api.citoapi.com/img/m/ASWwi5oGGfUP1FVjlnhuJmn5nhyQioY0iy7V1yyWRxqXYabc_jIOQbSWDsKjghxqSWCyMjgetXhe3RcHliGvJExoPauUg2UXhLakgjrfS_dULA_BHQh69lEUc90hjpkcTXKrTzI2aiiT-VUJgzVdXFlhrePRfPsvMxWD_Z1emFCDR_8.webp"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "EPL Masters IV",
-   "bestOf": 3
-  },
-  {
-   "id": "dota-606880b136",
-   "at": "2026-12-14T11:00:00.000Z",
-   "a": {
-    "name": "Level UP",
-    "short": "LVLUP",
-    "logo": "https://api.citoapi.com/img/m/AX5-ckJo9LrlW3ztD5itSstcThW8U9eq3TdR9OCmPyIsUlaXXVtBZ8JTCSixVwd3Bcpg1Fh_eUR5yF8SUYtoUArVglEsSdVOQYGTjWFzkBjB7BMjmjZ4PvTa8LZpe75lavbY3g1hVtoJ8zy3PSHVXZ5Oyo0HpZY2WTEmyCLkDxi_xg.png"
-   },
-   "b": {
-    "name": "Christmas 4Pirates",
-    "short": "christmas-4pirates"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "CIS Battle",
-   "bestOf": 3
-  },
-  {
-   "id": "664417",
-   "at": "2026-12-14T13:00:00.000Z",
-   "a": {
-    "name": "PuckChamp",
-    "short": "PuckChamp",
-    "logo": "https://api.citoapi.com/img/m/AdH8Fa28RhAyO1KHP1c51kbDUuR2Hj2OWezcLoCe44DSIKtsWkGCnDGxOIRHBG0tYFjPvw7kLIUOR07dw6JC939-IXcHZrG6e--tbGPNHsEpcsftoMcuV3KefQPmxmqxHIhQCLaoN0FGw6OH9Zq44sfis6ZXzptoaHGvkIk62FrISA.png"
-   },
-   "b": {
-    "name": "Legends Gaming",
-    "short": "Legends",
-    "logo": "https://api.citoapi.com/img/m/AQRLnx41aLo5znWwx8Em_Owl5yr9zrrB3q_o01INwK32-BbREwMG3MO2yaeoVavz15VqgzxJTDhaen81fY86kVV9oFQ_pEBSiqcscW9-UQ.webp"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "EPL Masters IV",
-   "bestOf": 3
-  },
-  {
-   "id": "dota-7c0eb2115f",
-   "at": "2026-12-14T14:00:00.000Z",
-   "a": {
-    "name": "Spirit Academy",
-    "short": "spirit-academy"
-   },
-   "b": {
-    "name": "Minus Modus",
-    "short": "minus-modus"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "CIS Battle",
-   "bestOf": 3
   },
   {
    "id": "dota-acea35892d",
@@ -6543,25 +6366,6 @@
    "bestOf": 1
   },
   {
-   "id": "664384",
-   "at": "2026-12-17T04:00:00.000Z",
-   "a": {
-    "name": "Execration",
-    "short": "XctN",
-    "logo": "https://api.citoapi.com/img/m/ASz2nJNMigAaWPq-sLq5i-uqDHOSSaqmkOfBiaotaiDPUQSITpBWi3jFJ8QMRVl3Ux_hZ-V2K8NU1owfMFV_ks0JFuByZfjL0GejeuzrxPXalArBXlXLo-44340z-TVjWaRoyDNgbiEGBYVBiPiuptibri4ORnL_PgF39Y_4zCZa_g.png"
-   },
-   "b": {
-    "name": "Team Nemesis Academy",
-    "short": "NMSS.Ac",
-    "logo": "https://api.citoapi.com/img/m/Af0maqtN3RL7kxsdr-jqgG1FSKEs-DhII6n34OGEY1IMfLrapmJ2pUL511R3hqx8urLqXf22d3_TeO-UD3q3B_qQGzoia-XYWerHVitOVvmkkuImIGtDamjCK4OJZLJmZIc-pRYu1pQP-J3Im2yTuH3QloDAIlQlitsljOKVhrzkswc.webp"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "EPL World Series: Southeast Asia Season 21",
-   "bestOf": 3
-  },
-  {
    "id": "dota-0bc7fe5eb3",
    "at": "2026-12-17T04:00:00.000Z",
    "a": {
@@ -6740,6 +6544,177 @@
    "bestOf": 1
   },
   {
+   "id": "664878",
+   "at": "2026-12-17T16:00:00.000Z",
+   "a": {
+    "name": "Huligani",
+    "short": "Huligani",
+    "logo": "https://api.citoapi.com/img/m/AR19UU6vmJXp5-pOU-HvcUdI7E862nmb7KRDNQl8b6reJHd2CZIyOr1lrfiUx5tHKsddam1xOekZ-NMtZQllQG09QFs-Jyb-KzveEX7Bhs7miWgrSaNzUGX_7Z84ne5BfXoYhHbxWJGzVPicYrFhHam4clc7lH5p4a-KBcJ6-XglahA.webp"
+   },
+   "b": {
+    "name": "Zero Tenacity",
+    "short": "Z10",
+    "logo": "https://api.citoapi.com/img/m/AbkFTgms0lmGxhaHkx3AYiUozstqnltPqGZTzEAKQyNfm-06LFFlv_KjIGwebaM9goihHWvtDp9r8KVPnoWYpXI7V0tR2XUM720C9x2wVh1bBCGcnd7YX9_MtiLd04ZHOwRrfQSbh59wjvRwU8rRcjFvc6i_C1q1eZ42wvhorCNS5oE.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "EPL Masters IV",
+   "bestOf": 3
+  },
+  {
+   "id": "664886",
+   "at": "2026-12-17T19:00:00.000Z",
+   "a": {
+    "name": "Dawn Bulls",
+    "short": "DB",
+    "logo": "https://api.citoapi.com/img/m/AcURv30yJohea3U7yKyyYqfMLJoUSdZhf2qDFbAvFZ8JSKm8nMjs2hq25RaG2NcPa7B8jS3bGWEESsMmkngtzjW8PhAlV9yNGQIEaDGzzbhuq6l7MM7kt3Z0dK4YhQ-vOXMCX8aiahhhxPw-AjO5wCzJSnl37ONu4F6Zg38swkIw1-o.webp"
+   },
+   "b": {
+    "name": "Yellow Submarine",
+    "short": "YeS",
+    "logo": "https://api.citoapi.com/img/m/Ad3Em55c11qMMst1JTV_Gpky9glmOMbxVuYfFfRPYzIWQi4lEgrJbnLK0UapZrvUyzqSWmEL3TLi6j5TMUXl74xbE4XGeV5oaGHasFwfaTyVM8gepRjge04hRshlZMluk-WSy3lY_c4XxustwbYq9F6BOeTjr7HWGzqa1PycRjdqAoM.jpg"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "EPL Masters IV",
+   "bestOf": 3
+  },
+  {
+   "id": "664486",
+   "at": "2026-12-18T03:00:00.000Z",
+   "a": {
+    "name": "Team Indonesia",
+    "short": "INA",
+    "logo": "https://api.citoapi.com/img/m/ASMDFtx_J6Oswd9pPG3AmzNY5wAuLzkq7lEEZfoKkRwKzSjor8ATUBC3WtM7R4iVQ8m-MDnJI3dCz_bkzk-adhZYS-sVv5mQis9SrSzslL5Kt1IC1r8-sFu1yIuy73IyXSZLSWkOp0zcQb56m--4AdV2_0Wq7j63CclJTNZXuxpaUco.webp"
+   },
+   "b": {
+    "name": "Team Egypt",
+    "short": "EGY",
+    "logo": "https://api.citoapi.com/img/m/AaghdSdiFWgMTDCmWbhYVHEzkwSrhmn-C9qa1Ha2qirC_4Xeaafj8oCoDkSuAWnLmczglXhv2pQvQcWe_ho6J7enG2HqgZDH0ZfTNMrXlXVhnUjSROOhbGrhsh8AK6x7Kt9nSAMnHoU--bC__2RbZUjCWpmpgFkSiExI0xSm-V3z1jw.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "DOTA 2 IESF World Esports Championship 2026",
+   "bestOf": 1
+  },
+  {
+   "id": "664489",
+   "at": "2026-12-18T03:00:00.000Z",
+   "a": {
+    "name": "Team Mongolia",
+    "short": "MGL",
+    "logo": "https://api.citoapi.com/img/m/ATCAq7hP2f8GhvjCRG4tOjEaSy55UBKdvHzl5u1xqVJzMJLv-Am86Qysq8yrRerF0Ro6Gfr4ETFHoARpw9X9L4fAtTBDJfSSyX2YG7hETr4Epa0dsTRV1jxFCvvHwrsKd_h2gnXPRggk-2YvyV1wIhAlPiXQT5WWb-48gd4WL8AHTs0.webp"
+   },
+   "b": {
+    "name": "Team Venezuela",
+    "short": "VEN",
+    "logo": "https://api.citoapi.com/img/m/AVkIu1t4iTEYcDyriud6onqFpBUL1xmpa7Rs55AACh2ih3aN-2RZ5VKtoUm6rsZUiwkznOld3xQq7OJDmdiG5RMvo8zQDyHKe0a3yvZEos-thPOZKD47az6otf7sn-puAj00pILOpoupQKIZy5YkuVl-VkD8azBIb8Wh0V_QuYLEsSg.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "DOTA 2 IESF World Esports Championship 2026",
+   "bestOf": 1
+  },
+  {
+   "id": "664491",
+   "at": "2026-12-18T03:00:00.000Z",
+   "a": {
+    "name": "Team Kazakhstan",
+    "short": "KAZ",
+    "logo": "https://api.citoapi.com/img/m/AV5qBpshkclpKAxPqIUD2UC4fSP5jCAcPN9G36cvfp6QlbGBtrzVnREJkoah3VtpihHOLZ48WkbB_DIVdcMrMIpkFJPvRG4mll98Ur__DZGOhRQRwZJ9ElmrB4K6yd7b00emVT62g43cp7OXRyuxlYidCSn2meuNuE-lEdECdt8jStA.webp"
+   },
+   "b": {
+    "name": "Team North Macedonia",
+    "short": "MKD",
+    "logo": "https://api.citoapi.com/img/m/AXPs65n3yyt-N9mL7aV5hL6LyC0QXXG3OWJDmRJM6U8h1ZDGkXkkwY1qtRtKh_NwGL6s-r0hhUF07yYQ7Gqb2Ke4_ZwcvotPeHKyb4BT725O_xIR9spwFgU2ExDJ9LWmia-8NyAwsEIvBR7sX45y_DBVT5sxyydMxlxPfMwg0p9Kkg.png"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "DOTA 2 IESF World Esports Championship 2026",
+   "bestOf": 1
+  },
+  {
+   "id": "664372",
+   "at": "2026-12-18T04:00:00.000Z",
+   "a": {
+    "name": "Cloud Rising",
+    "short": "CR",
+    "logo": "https://api.citoapi.com/img/m/AT9W7xn-NdGaul-qDoRinU7sU9bs5ZhusAjXdlh2LaT_uJpVvG6sZK_0b-quW5iQaS6l6WBb9lvJOOgPIk4k7xv4v_JrLxAarOPfdMKi2WBm565wqHFYpzZYWuyeOKWt9hLN2V7Qkpbrh3urNARQe9V4Hk9F28WSFHWEj-PF2MWFDbk.webp"
+   },
+   "b": {
+    "name": "Su4 Esports",
+    "short": "Su4",
+    "logo": "https://api.citoapi.com/img/m/AQRLnx41aLo5znWwx8Em_Owl5yr9zrrB3q_o01INwK32-BbREwMG3MO2yaeoVavz15VqgzxJTDhaen81fY86kVV9oFQ_pEBSiqcscW9-UQ.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "EPL World Series: Southeast Asia Season 21",
+   "bestOf": 3
+  },
+  {
+   "id": "664501",
+   "at": "2026-12-18T04:30:00.000Z",
+   "a": {
+    "name": "Team Greece",
+    "short": "Greece",
+    "logo": "https://api.citoapi.com/img/m/AckC0r89lMY0RIVfcxfi_7EC8LK91vDsQfIxlF1sWn2E25GwLqsxSLWOZjLwxUd19UbHMRmfF3zSLeYyfI6jREHvTHmL_EJTO3frXavv8O9Z3RSqHd3yci9U6lx-yuWebDYt2UcXyDy52Qw8tJra_4ZmyE8N7tWqmDvdzmA-3OhVJhU.jpg"
+   },
+   "b": {
+    "name": "Team South Africa",
+    "short": "RSA",
+    "logo": "https://api.citoapi.com/img/m/Aa2TIVi4yN0KNTHVAExXl0NYd0yLoNxbVB9TAmWByCXvmfxELTMB1GSMgHeLlKHACQwrfx8ka7VrL9HtN-ZOnmHBgToQb5fl4A2yKvFHxHv39eiZfgjAhCTbbfkSmVhJtQvZluHfJTh-IWRo-Y065fzQ6qk4ICp9pnPVseRAEoTH4mY.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "DOTA 2 IESF World Esports Championship 2026",
+   "bestOf": 1
+  },
+  {
+   "id": "664504",
+   "at": "2026-12-18T04:30:00.000Z",
+   "a": {
+    "name": "Team Iran",
+    "short": "IRI",
+    "logo": "https://api.citoapi.com/img/m/AReVE8MtuxtoaWquz6T5nM_IGt5PmJAsfgpel7KFC-WShcIaA7WXm06nzgBwnYGCs8I7bov1289yWy389Td3RwzDg3Eg9Vhgal4uYNfFY1IHVVtgOKplI0q15rcyHRsqddj02G-Fo3GccqvdcK0UedjebqFzjjOjzyyB_O6ze7XSN24.webp"
+   },
+   "b": {
+    "name": "Team Argentina",
+    "short": "ARG",
+    "logo": "https://api.citoapi.com/img/m/AXjPysSqDpxyon8QqqNWIbQ5bbHDvouWDy4cxiPY4lE6owu5jBKNtormOEkfkJd_-IY_27dH8oG4FKw93eBvzjFMsFjdGK7FQyeRhzzwtaAAxb848p8cxl_omhZNtWh6nBD_pny7EmC_JxoBvwIhr9hP9VLaBLYBu4kkqhpmiJuKzbw.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "DOTA 2 IESF World Esports Championship 2026",
+   "bestOf": 1
+  },
+  {
+   "id": "664506",
+   "at": "2026-12-18T04:30:00.000Z",
+   "a": {
+    "name": "Team New Zealand",
+    "short": "NZL",
+    "logo": "https://api.citoapi.com/img/m/AW0UdU2c6WR1u6ixooNE6YrLWKBhwHyazVYcclSX6OryDH2SgyIyCDDAbUm839YXp3Pfjw4olGDn8VEidF2_ovVjeSYJRyEO6zHuscDZ71Q6W2oYFsf6w55LptO-8gWn18hF2E7S6CwyKRMPPGprBknsdeZeJpVfNapNp0x0-YN3TGY.webp"
+   },
+   "b": {
+    "name": "Team Belarus",
+    "short": "BLR",
+    "logo": "https://api.citoapi.com/img/m/AVIVWaU05Cwv7-ncaPrNDhJrOXm2vaeFYqnC3ZO-Zeh2Be5U0qFndqtm-dDVeBJR49ejnD_h_bAF39pLYi4PFByUAEWg_UPMJZruXFLFEM4-75y34BT_FibDyQA2DP7-8gRYvQN1zz5ayidTQ104ph4XFPBfAO76dF0uCjW6ggnYHV8.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "DOTA 2 IESF World Esports Championship 2026",
+   "bestOf": 1
+  },
+  {
    "id": "664375",
    "at": "2026-12-18T10:00:00.000Z",
    "a": {
@@ -6816,6 +6791,25 @@
    "bestOf": 3
   },
   {
+   "id": "664384",
+   "at": "2026-12-20T07:00:00.000Z",
+   "a": {
+    "name": "Execration",
+    "short": "XctN",
+    "logo": "https://api.citoapi.com/img/m/ASz2nJNMigAaWPq-sLq5i-uqDHOSSaqmkOfBiaotaiDPUQSITpBWi3jFJ8QMRVl3Ux_hZ-V2K8NU1owfMFV_ks0JFuByZfjL0GejeuzrxPXalArBXlXLo-44340z-TVjWaRoyDNgbiEGBYVBiPiuptibri4ORnL_PgF39Y_4zCZa_g.png"
+   },
+   "b": {
+    "name": "Team Nemesis Academy",
+    "short": "NMSS.Ac",
+    "logo": "https://api.citoapi.com/img/m/Af0maqtN3RL7kxsdr-jqgG1FSKEs-DhII6n34OGEY1IMfLrapmJ2pUL511R3hqx8urLqXf22d3_TeO-UD3q3B_qQGzoia-XYWerHVitOVvmkkuImIGtDamjCK4OJZLJmZIc-pRYu1pQP-J3Im2yTuH3QloDAIlQlitsljOKVhrzkswc.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "EPL World Series: Southeast Asia Season 21",
+   "bestOf": 3
+  },
+  {
    "id": "664395",
    "at": "2026-12-20T07:00:00.000Z",
    "a": {
@@ -6851,6 +6845,25 @@
    "sb": null,
    "status": "upcoming",
    "event": "EPL World Series: Southeast Asia Season 21",
+   "bestOf": 3
+  },
+  {
+   "id": "dota-22388798e0",
+   "at": "2026-12-20T13:00:00.000Z",
+   "a": {
+    "name": "CasinOK",
+    "short": "CasinOK",
+    "logo": "https://api.citoapi.com/img/m/AfqPlFCAIa8Amdk39MahKK7oQ4QQlbg2i0P3xSdfWsI5Tzmp2EvL8q2ZDsxhnzXQgc5shK5CXgQ4QSjMRobztvQayCKlOfTMYvj4wzCvFTAu1NiXp-eLpdtuCMOeyKSrxMLWGPJ_yZM4PYwvS8Vp3AqXpEyKYSDHReJPP-WDOFgrZDI.webp"
+   },
+   "b": {
+    "name": "Team Lynx",
+    "short": "Lynx",
+    "logo": "https://api.citoapi.com/img/m/AShBQq-4V2I8llsgMv2kOu-6_jU-SWpBY4tHPLHfzvNV8WI1G7f7tznqB4Hk8otvat-So71-i0kB1g5idtAp64pgMeQIp9BdV40jz1ApprakqFPt6iagA01tSU6EYLOH_ylVrJOvivCnDQBrLH_dpuuFtQ3Ob_E_qaUhlSKJOBr5898.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "EPL Masters IV",
    "bestOf": 3
   },
   {
