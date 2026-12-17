@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T20:00:05.826Z",
+ "at": "2026-12-17T07:38:53.496Z",
  "leagues": {
   "cdl": {
    "ok": true,
@@ -155,7 +155,7 @@
      "ok": true,
      "shape": {
       "top": "success,data,meta",
-      "count": 50,
+      "count": 25,
       "firstKeys": [
        "id",
        "tournamentId",
