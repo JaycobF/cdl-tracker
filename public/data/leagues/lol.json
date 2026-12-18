@@ -1,46 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-17T14:39:17.192Z",
- "upcomingFetched": "2026-12-17T14:39:17.192Z",
- "recentFetched": "2026-12-14T06:47:42.943Z",
+ "updated": "2026-12-18T15:13:56.438Z",
+ "upcomingFetched": "2026-12-18T15:13:56.438Z",
+ "recentFetched": "2026-12-18T15:13:56.438Z",
  "matches": [
-  {
-   "id": "lol-off-lpls5-bomba-team-vs-power-rangers-2026-11-26-82544a20cf9d",
-   "at": "2026-11-26T16:00:00.000Z",
-   "a": {
-    "name": "BOMBA Team",
-    "short": "BOOM",
-    "logo": "https://api.citoapi.com/img/m/ARH6bWhX_1Cod0fiZ3J6x6eUilyyskQrjyWpwvNRy4QUyb8Mf1YyZ2WpeWp8BksqhM7yqaGvv_o5V3CB9cNZeI66oQWKwMteSHvvODp-PgRooGs6OSykGQXymAjjPTSTSY0.png"
-   },
-   "b": {
-    "name": "Power Rangers",
-    "short": "power-rangers"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "Legends Premier League Season 5",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-lpls5-francesinhas-vs-zena-2026-11-26-5c2b7c9dd2ba",
-   "at": "2026-11-26T19:00:00.000Z",
-   "a": {
-    "name": "Francesinhas",
-    "short": "FCN",
-    "logo": "https://api.citoapi.com/img/m/AU0O822hmAz2WWWM6rfGVCrw7hDgT9mxSDZ2tcRLRHFaksL3RhluKcRTa68jA5Fy1SJwS11H_0oiBGqYBAqCuyuCwb17sFrYBpw9wCuBSCxr-FhCxiok4g.png"
-   },
-   "b": {
-    "name": "Zena Esports",
-    "short": "ZENA",
-    "logo": "https://api.citoapi.com/img/m/AQsrKKUt1ehNVTgrUJAASRzG5Az5pvVrMtoIeVQD8zllcYHoRvHVtPELLrJEkUdocaBlr1YTMBaIxmleOaU5uQFGTSaQMNvFwNtSZ0LzcxV1Vp_cM_i1drV1IDfJs3j2lnzE5aIdHWsilARMfo7BHF0YbWDZaKg.png"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "Legends Premier League Season 5",
-   "bestOf": 3
-  },
   {
    "id": "lol-off-lpls5-power-rangers-vs-bubliki-2026-11-27-79fae023ab5b",
    "at": "2026-11-27T16:00:00.000Z",
@@ -1827,6 +1790,24 @@
    "b": {
     "name": "Dorado Gaming White",
     "short": "dorado-gaming-white"
+   },
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
+   "event": "ACL 2026 Fall",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-acl26fall-blue-vs-meebos-weebos-2026-12-0b8c35ad7231",
+   "at": "2026-12-17T00:22:00.000Z",
+   "a": {
+    "name": "Blue Otter",
+    "short": "BLUE",
+    "logo": "https://api.citoapi.com/img/m/ARUVtggqQxIkM2TKj6R4fxkVqzY4rjKJmeLVLWThi5INojdVvkAcjQcb7nLR3l-3IvSYDkTGIM14qAHufDfxDtOJyUiaDzGw_w4ZVH3HegUEQiF7wnvmlKkEeBU.png"
+   },
+   "b": {
+    "name": "Meebo's Weebos",
+    "short": "meebos-weebos"
    },
    "sa": 0,
    "sb": 2,
