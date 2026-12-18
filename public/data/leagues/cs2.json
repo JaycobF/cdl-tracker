@@ -1,254 +1,9 @@
 {
  "id": "cs2",
- "updated": "2026-12-18T15:13:56.438Z",
+ "updated": "2026-12-18T19:50:18.571Z",
  "upcomingFetched": "2026-12-18T15:13:56.438Z",
- "recentFetched": "2026-12-18T08:18:38.150Z",
+ "recentFetched": "2026-12-18T19:50:18.571Z",
  "matches": [
-  {
-   "id": "cs2-match-2400993",
-   "at": "2026-12-05T02:00:00.000Z",
-   "a": {
-    "name": "Overtake Sector",
-    "short": "OS",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/3f7e5bcae305d2c6c29cfff1ad22b83f.webp"
-   },
-   "b": {
-    "name": "Marsborne",
-    "short": "MARSBORN",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/3da4ca9ea4931c597cd1bbca72aced80.webp"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 North America Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400994",
-   "at": "2026-12-05T02:00:00.000Z",
-   "a": {
-    "name": "regain",
-    "short": "REGAIN",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/83d25b70ba5e78a4d39f801c78199265.webp"
-   },
-   "b": {
-    "name": "LAG",
-    "short": "LAG",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/1767d57fdef82006ac8f736a0f56ffee.webp"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 North America Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400995",
-   "at": "2026-12-05T02:00:00.000Z",
-   "a": {
-    "name": "Desi Boyz",
-    "short": "DESIBOYZ"
-   },
-   "b": {
-    "name": "Without a Roof",
-    "short": "WAR",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/aa31b91c6baddec8f1cd70ccf90a7169.svg"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 North America Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400996",
-   "at": "2026-12-05T02:00:00.000Z",
-   "a": {
-    "name": "Wanted Goons",
-    "short": "WG",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/ce0b7edf0fc9eafad20bad1599e6dd1e.webp"
-   },
-   "b": {
-    "name": "Iowa Stormboar",
-    "short": "IS",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/114a7640c9c289efffafa80a28065b19.webp"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 North America Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400997",
-   "at": "2026-12-05T02:00:00.000Z",
-   "a": {
-    "name": "Villainous",
-    "short": "VILLAINO",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/b8b54d2efa48267fb7c2d39abccaf156.webp"
-   },
-   "b": {
-    "name": "FarmVille",
-    "short": "FARMVILL"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 North America Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400998",
-   "at": "2026-12-05T02:00:00.000Z",
-   "a": {
-    "name": "KODEX",
-    "short": "KODEX",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/961aec48f70893f95b41243f4ecfcb05.webp"
-   },
-   "b": {
-    "name": "NuTorious",
-    "short": "NUTORIOU",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/48dd2f8ef732dde7b96b54573b8153c5.webp"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 North America Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400999",
-   "at": "2026-12-05T02:00:00.000Z",
-   "a": {
-    "name": "EMPIRE",
-    "short": "EMPIRE",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/fb351b672065bb7aa043a5e5c22df6b8.webp"
-   },
-   "b": {
-    "name": "Club 333",
-    "short": "CLUB333",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/ea9e121250b3f1e0aceeaa822ad04e51.webp"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 North America Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400780",
-   "at": "2026-12-05T05:59:03.662Z",
-   "a": {
-    "name": "Ninjas in Pyjamas",
-    "short": "NIP",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/3d69c0ad0de004529d4b993c4fd9d856.webp"
-   },
-   "b": {
-    "name": "Vitality",
-    "short": "VITALITY",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0cd34febd1ad61ff888f21b55756003b.webp"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "PGL Major Singapore 2026",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400781",
-   "at": "2026-12-05T06:00:00.000Z",
-   "a": {
-    "name": "Nemiga",
-    "short": "NEMIGA",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/e7cf8239c8a0af13105344085234ef8e.webp"
-   },
-   "b": {
-    "name": "Legacy",
-    "short": "LEGACY",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/6e72fb54a4e09a5c6e4564710cea5913.webp"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "PGL Major Singapore 2026",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400782",
-   "at": "2026-12-05T08:00:00.000Z",
-   "a": {
-    "name": "1win",
-    "short": "1WIN",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/7442be8961c6da2ddc8010fc1a571e3c.webp"
-   },
-   "b": {
-    "name": "MOUZ",
-    "short": "MOUZ",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0ad08abfc7542d74ca19505208967289.svg"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "PGL Major Singapore 2026",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400783",
-   "at": "2026-12-05T08:20:00.000Z",
-   "a": {
-    "name": "Natus Vincere",
-    "short": "NV",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/33aea6490b84e8284318ac8d52d9b8f3.svg"
-   },
-   "b": {
-    "name": "BETBOOM",
-    "short": "BETBOOM",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/a91d19576e1c705c518bc30bd6aacdbc.webp"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "PGL Major Singapore 2026",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400690",
-   "at": "2026-12-05T09:00:00.000Z",
-   "a": {
-    "name": "GenOne",
-    "short": "GENONE",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/8d3280d5ea49595ba7b47d70ac00686c.webp"
-   },
-   "b": {
-    "name": "Leo",
-    "short": "LEO",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/5edf6ccae4779dc22bb759938f629fa4.webp"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "CCT 2026 Europe Series 15",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400838",
-   "at": "2026-12-05T09:00:00.000Z",
-   "a": {
-    "name": "BAKS",
-    "short": "BAKS",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/c925a6d446e66fd050c441c49c45bfc7.webp"
-   },
-   "b": {
-    "name": "MOUZ NXT",
-    "short": "MOUZNXT",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/00ca50c3587519e67d5d1b31d74ec610.webp"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "CCT 2026 Europe Series 16",
-   "bestOf": 3
-  },
   {
    "id": "cs2-match-2401077",
    "at": "2026-12-05T09:00:00.000Z",
@@ -6774,7 +6529,7 @@
    "b": {
     "name": "Stallions",
     "short": "STALLION",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/49ca7d24a3e1b8460ad4a69144428b4c.avif"
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/f9d131c808daf8f6e23c61fa72294836.png"
    },
    "sa": 1,
    "sb": 0,
@@ -6821,8 +6576,64 @@
    "bestOf": 1
   },
   {
+   "id": "cs2-match-2401341",
+   "at": "2026-12-18T06:00:00.000Z",
+   "a": {
+    "name": "Kazakhstan",
+    "short": "KAZAKHST",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/f528966acaf76e9d3b237574a18bdffc.webp"
+   },
+   "b": {
+    "name": "Argentina",
+    "short": "ARGENTIN",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/e0e75aede69f9099d23246897fdf5a7b.svg"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "IESF World Championship 2026",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401342",
+   "at": "2026-12-18T06:00:00.000Z",
+   "a": {
+    "name": "Mongolia",
+    "short": "MONGOLIA",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/bb12cec0ede642d99d924de5e3834b5b.webp"
+   },
+   "b": {
+    "name": "Iraq",
+    "short": "IRAQ"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "IESF World Championship 2026",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401373",
+   "at": "2026-12-18T08:10:20.570Z",
+   "a": {
+    "name": "Stallions",
+    "short": "STALLION",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/f9d131c808daf8f6e23c61fa72294836.png"
+   },
+   "b": {
+    "name": "Chinggis Warriors",
+    "short": "CW",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/07f8aa3ca5e4006d68956e71b1e9d57c.webp"
+   },
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
+   "event": "ZOWIE eXTREMES",
+   "bestOf": 3
+  },
+  {
    "id": "cs2-match-2401105",
-   "at": "2026-12-18T09:00:00.000Z",
+   "at": "2026-12-18T08:57:52.989Z",
    "a": {
     "name": "Acend",
     "short": "ACEND",
@@ -6833,15 +6644,33 @@
     "short": "NJ",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/32a0d6fec7440beb8d7b356bbdc06fbc.svg"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "European Pro League Series 11",
    "bestOf": 3
   },
   {
+   "id": "cs2-match-2401344",
+   "at": "2026-12-18T09:52:29.309Z",
+   "a": {
+    "name": "Romania",
+    "short": "ROMANIA",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/09a019a0c4dd583eac8d52f01e8ac126.webp"
+   },
+   "b": {
+    "name": "Indonesia",
+    "short": "INDONESI"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "IESF World Championship 2026",
+   "bestOf": 3
+  },
+  {
    "id": "cs2-match-2401334",
-   "at": "2026-12-18T10:00:00.000Z",
+   "at": "2026-12-18T09:57:33.816Z",
    "a": {
     "name": "ex-Alter Ego",
     "short": "EAE"
@@ -6851,15 +6680,71 @@
     "short": "TYLOO",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/992d90188ac05d285d7a556d8f11dad9.svg"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 3,
+   "sb": 2,
+   "status": "completed",
    "event": "ESL Challenger League Season 52 Asia-Pacific Finals",
    "bestOf": 5
   },
   {
+   "id": "cs2-match-2401343",
+   "at": "2026-12-18T10:05:19.438Z",
+   "a": {
+    "name": "Lithuania",
+    "short": "LITHUANI",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/c12c6aa06d3d4b3a2e3c17d059364414.webp"
+   },
+   "b": {
+    "name": "Iran",
+    "short": "IRAN"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "IESF World Championship 2026",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401375",
+   "at": "2026-12-18T10:15:00.000Z",
+   "a": {
+    "name": "FlyQuest",
+    "short": "FLYQUEST",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/8c4b645e4ba882c1c6e0759120597464.webp"
+   },
+   "b": {
+    "name": "Chinggis Warriors",
+    "short": "CW",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/07f8aa3ca5e4006d68956e71b1e9d57c.webp"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "ZOWIE eXTREMES",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401237",
+   "at": "2026-12-18T10:59:30.756Z",
+   "a": {
+    "name": "Famalicão",
+    "short": "FAMALICO",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/b97c47d1981471e4a8a4dc42b4941da9.webp"
+   },
+   "b": {
+    "name": "ABT",
+    "short": "ABT",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/aeb0d4119f1c56125bfa7cf055b788fc.webp"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "Roman Imperium Cup X",
+   "bestOf": 3
+  },
+  {
    "id": "cs2-match-2401106",
-   "at": "2026-12-18T11:30:00.000Z",
+   "at": "2026-12-18T11:28:35.375Z",
    "a": {
     "name": "QUAZAR",
     "short": "QUAZAR",
@@ -6868,35 +6753,93 @@
    "b": {
     "name": "Spectre",
     "short": "SPECTRE",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/24a6dfef1f581b490b6c5782b9b6c97d.png"
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/1bd7c5b1183f3086463835569a1f8959.avif"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "European Pro League Series 11",
    "bestOf": 3
   },
   {
-   "id": "cs2-match-2401353",
-   "at": "2026-12-18T12:00:00.000Z",
+   "id": "cs2-match-2401194",
+   "at": "2026-12-18T11:53:02.699Z",
    "a": {
-    "name": "USA fe",
-    "short": "USAFE",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/807938bfb93c3c9888e8a616f5c66a13.webp"
+    "name": "WBT",
+    "short": "WBT",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/c8c732a2a2926b38a5c48070128b6ab8.webp"
    },
    "b": {
-    "name": "Brazil fe",
-    "short": "BRAZILFE"
+    "name": "Hype Tech",
+    "short": "HYPETECH",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/7d2f0d3baa778050042bcc08c585e334.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "IESF Women World Championship 2026",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "Digital Crusade DraculaN Season 8",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401193",
+   "at": "2026-12-18T11:53:44.593Z",
+   "a": {
+    "name": "9INE",
+    "short": "9INE",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/6e04b28048be2fb82e0df66cd09639b3.webp"
+   },
+   "b": {
+    "name": "Envy",
+    "short": "ENVY",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/7247afa0b91e9aea7d492deb8f06fa90.svg"
+   },
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
+   "event": "Digital Crusade DraculaN Season 8",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401191",
+   "at": "2026-12-18T11:57:16.800Z",
+   "a": {
+    "name": "HOTU",
+    "short": "HOTU",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/b6b4159840f3b94b63e4444784757457.webp"
+   },
+   "b": {
+    "name": "Luminosity",
+    "short": "LUMINOSI",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/dea2d12a0038a4ef7f83b9b776d67112.webp"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "Digital Crusade DraculaN Season 8",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401192",
+   "at": "2026-12-18T12:00:00.000Z",
+   "a": {
+    "name": "Monte",
+    "short": "MONTE",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/49bcb3a4a727cffb4c21a733aa435bad.webp"
+   },
+   "b": {
+    "name": "BBL",
+    "short": "BBL",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/790e88e0391510f8da8d0afa8c2b83f2.webp"
+   },
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
+   "event": "Digital Crusade DraculaN Season 8",
    "bestOf": 3
   },
   {
    "id": "cs2-match-2401354",
-   "at": "2026-12-18T12:00:00.000Z",
+   "at": "2026-12-18T12:51:58.367Z",
    "a": {
     "name": "Netherlands fe",
     "short": "NF",
@@ -6907,15 +6850,71 @@
     "short": "POLANDFE",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/87a3d41be2fb0b7106fad88e401d05f0.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "IESF Women World Championship 2026",
    "bestOf": 3
   },
   {
+   "id": "cs2-match-2401353",
+   "at": "2026-12-18T12:58:36.077Z",
+   "a": {
+    "name": "USA fe",
+    "short": "USAFE",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/807938bfb93c3c9888e8a616f5c66a13.webp"
+   },
+   "b": {
+    "name": "Brazil fe",
+    "short": "BRAZILFE"
+   },
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
+   "event": "IESF Women World Championship 2026",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401239",
+   "at": "2026-12-18T13:45:06.646Z",
+   "a": {
+    "name": "ZOTIX",
+    "short": "ZOTIX",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0313e3cbc20ceb29bae3b6cad627ef61.webp"
+   },
+   "b": {
+    "name": "Famalicão",
+    "short": "FAMALICO",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/b97c47d1981471e4a8a4dc42b4941da9.webp"
+   },
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
+   "event": "Roman Imperium Cup X",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401238",
+   "at": "2026-12-18T13:48:39.847Z",
+   "a": {
+    "name": "Lazer Cats",
+    "short": "LC",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/932f9438da8e9b66ea098558faa48acf.webp"
+   },
+   "b": {
+    "name": "BIG Academy",
+    "short": "BA",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/e646940e504c40e391df0e71b59b5896.webp"
+   },
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
+   "event": "Roman Imperium Cup X",
+   "bestOf": 3
+  },
+  {
    "id": "cs2-match-2401195",
-   "at": "2026-12-18T15:30:00.000Z",
+   "at": "2026-12-18T15:25:36.620Z",
    "a": {
     "name": "Inner Circle",
     "short": "IC",
@@ -6926,15 +6925,15 @@
     "short": "B8",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/3653c35c86f009aab7a0eb112e9ebc9c.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
    "event": "Digital Crusade DraculaN Season 8",
    "bestOf": 3
   },
   {
    "id": "cs2-match-2401196",
-   "at": "2026-12-18T15:30:00.000Z",
+   "at": "2026-12-18T15:25:37.451Z",
    "a": {
     "name": "STATE",
     "short": "STATE",
@@ -6945,9 +6944,9 @@
     "short": "HEROIC",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/e52f99078fa1bcfb51f557a572c8618a.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "Digital Crusade DraculaN Season 8",
    "bestOf": 3
   },
@@ -6963,9 +6962,9 @@
     "name": "KOMANDA",
     "short": "KOMANDA"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "AR3NA Epicbet Open Season 2",
    "bestOf": 3
   },
@@ -6982,9 +6981,9 @@
     "short": "KAPPABAR",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/e73641349df243ace44c458ec98643bb.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "Svenska Cupen 2026",
    "bestOf": 3
   },
