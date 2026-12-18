@@ -1,45 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-18T15:13:56.438Z",
+ "updated": "2026-12-18T23:25:59.906Z",
  "upcomingFetched": "2026-12-18T15:13:56.438Z",
- "recentFetched": "2026-12-18T15:13:56.438Z",
+ "recentFetched": "2026-12-18T23:25:59.906Z",
  "matches": [
-  {
-   "id": "lol-off-lpls5-power-rangers-vs-bubliki-2026-11-27-79fae023ab5b",
-   "at": "2026-11-27T16:00:00.000Z",
-   "a": {
-    "name": "Power Rangers",
-    "short": "power-rangers"
-   },
-   "b": {
-    "name": "Bubliki",
-    "short": "BBK",
-    "logo": "https://api.citoapi.com/img/m/AfvmCHO-RZ24-ovymvj7bzf6S8H5oAYwlWXgo6MzTW0YsfNr8hVVcKzQOOJoxrUVCho1jQx8V3KzIm5jmuup-I84fmDaTM60mw-JdUi0l5AU_e43lkDSmQ.png"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "Legends Premier League Season 5",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-lpls5-regnum4games-vs-wlgaming-esports-2026-11-27-d52f9ba5c6f3",
-   "at": "2026-11-27T19:00:00.000Z",
-   "a": {
-    "name": "regnum4games",
-    "short": "regnum4games"
-   },
-   "b": {
-    "name": "WLGaming",
-    "short": "WLG",
-    "logo": "https://api.citoapi.com/img/m/AWevJ4R0zw3buILKYk4HebuSUyTc4TJBffGhY2zLF8voYARbPo0vvsXjvJq-mNYE0iywgUfk2e4XLZANvlg7unlENGjwNlkNM6ZTwQ.png"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "Legends Premier League Season 5",
-   "bestOf": 3
-  },
   {
    "id": "lol-off-lpls5-francesinhas-vs-sawadika-2026-11-28-8ce7c0c7b29b",
    "at": "2026-11-28T10:00:00.000Z",
@@ -1829,6 +1793,23 @@
    "sa": null,
    "sb": null,
    "status": "upcoming",
+   "event": "ElmiilloR Invitational Cup 2026",
+   "bestOf": 5
+  },
+  {
+   "id": "lol-off-elmiillor-invitational-cup-2026-round-4-aa5abd018f6d",
+   "at": "2026-12-18T15:00:00.000Z",
+   "a": {
+    "name": "Sakura",
+    "short": "sakura"
+   },
+   "b": {
+    "name": "Quesazos",
+    "short": "quesazos"
+   },
+   "sa": 3,
+   "sb": 0,
+   "status": "completed",
    "event": "ElmiilloR Invitational Cup 2026",
    "bestOf": 5
   },
