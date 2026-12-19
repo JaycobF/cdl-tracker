@@ -1,8 +1,8 @@
 {
  "id": "lol",
- "updated": "2026-12-18T23:25:59.906Z",
+ "updated": "2026-12-19T08:29:11.725Z",
  "upcomingFetched": "2026-12-18T15:13:56.438Z",
- "recentFetched": "2026-12-18T23:25:59.906Z",
+ "recentFetched": "2026-12-19T08:29:11.725Z",
  "matches": [
   {
    "id": "lol-off-lpls5-francesinhas-vs-sawadika-2026-11-28-8ce7c0c7b29b",
@@ -1812,6 +1812,162 @@
    "status": "completed",
    "event": "ElmiilloR Invitational Cup 2026",
    "bestOf": 5
+  },
+  {
+   "id": "lol-off-acl26fall-classic-esports-red-vs-milk-e-2611a46c85b5",
+   "at": "2026-12-19T00:28:00.000Z",
+   "a": {
+    "name": "Classic eSports Red",
+    "short": "classic-esports-red"
+   },
+   "b": {
+    "name": "Milk Esports",
+    "short": "milk-esports"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "ACL 2026 Fall",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-acl26fall-stasis-gaming-vs-nine-lives-e-49ca13cb9b7c",
+   "at": "2026-12-19T01:10:00.000Z",
+   "a": {
+    "name": "Stasis Gaming",
+    "short": "STASIS-GAMING"
+   },
+   "b": {
+    "name": "Nine Lives Esports",
+    "short": "nine-lives-esports"
+   },
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
+   "event": "ACL 2026 Fall",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-acl26fall-university-of-pikeville-vs-fi-34ed649c0a47",
+   "at": "2026-12-19T01:13:00.000Z",
+   "a": {
+    "name": "University of Pikeville",
+    "short": "university-of-pikeville"
+   },
+   "b": {
+    "name": "Final Boss Esports",
+    "short": "FINAL-BOSS-ESPORTS"
+   },
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
+   "event": "ACL 2026 Fall",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-acl26fall-ccg-esports-vs-conviction-cal-e576478d3920",
+   "at": "2026-12-19T01:17:00.000Z",
+   "a": {
+    "name": "CCG Esports",
+    "short": "CCG",
+    "logo": "https://api.citoapi.com/img/m/Aa7CQ_nCqYvzFBaP75YFi0403hgIdpDpGiTEsDAzAvgc7TCNZb5ltDWTQqWS3BnEYfaxXqOb1wpkKGZc2qB7WKomTlLzbTsQDGksqvh35KTguZdiyR_GQSJqk3hIdrS1.png"
+   },
+   "b": {
+    "name": "Conviction Calamity",
+    "short": "conviction-calamity"
+   },
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
+   "event": "ACL 2026 Fall",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-acl26fall-contingent-esports-vs-jigglyp-21789742199c",
+   "at": "2026-12-19T01:22:00.000Z",
+   "a": {
+    "name": "Contingent Esports",
+    "short": "CONT",
+    "logo": "https://api.citoapi.com/img/m/ATHywN3uNG0dC_PNhbdXUoHtNXrnFqnrYaBONdIkeJiBgLq3uOnwZlr67j7qQanreWzKDhMj_lD9vF6tsoqf1SleK9P3rBT0h7i8LxtJ1jN3iCgOnl1ppOsW.png"
+   },
+   "b": {
+    "name": "Jigglypuff Guild",
+    "short": "jigglypuff-guild"
+   },
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
+   "event": "ACL 2026 Fall",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-acl26fall-team-samsara-vs-nle-kittens-2-90bc4a03b02c",
+   "at": "2026-12-19T01:25:00.000Z",
+   "a": {
+    "name": "Team Samsara",
+    "short": "TEAM-SAMSARA"
+   },
+   "b": {
+    "name": "NLE Kittens",
+    "short": "NLE-KITTENS"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "ACL 2026 Fall",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-acl26fall-kits-esports-vs-team-six-gami-b2508502944f",
+   "at": "2026-12-19T01:32:00.000Z",
+   "a": {
+    "name": "Kits Esports",
+    "short": "KITS",
+    "logo": "https://api.citoapi.com/img/m/AZ8qEGNbK3dNBtn07GelaFBiXNyu-07I4cmaveNENKr51WKtgBfcotAeUeYFqii4daCs9FO6kJyewww-NOyo3KyAFzipYU4r-iqLFauNPCGDL3rnYu3Tx3KYHKxagW3X.png"
+   },
+   "b": {
+    "name": "Team Six Gaming",
+    "short": "TEAM-SIX-GAMING"
+   },
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
+   "event": "ACL 2026 Fall",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-acl26fall-dragon-ascendant-esports-vs-g-10ad4146bbc6",
+   "at": "2026-12-19T01:34:00.000Z",
+   "a": {
+    "name": "Dragon Ascendant Esports",
+    "short": "DRAGON-ASCENDANT-ESP"
+   },
+   "b": {
+    "name": "Gamers Collecting Club Esports",
+    "short": "gamers-collecting-club-esports"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "ACL 2026 Fall",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-acl26fall-dragon-ascendant-nap-vs-death-00df7b0b3b2f",
+   "at": "2026-12-19T01:36:00.000Z",
+   "a": {
+    "name": "Dragon Ascendant NAP",
+    "short": "dragon-ascendant-nap"
+   },
+   "b": {
+    "name": "DeathMark E-Sports",
+    "short": "deathmark-e-sports"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "ACL 2026 Fall",
+   "bestOf": 3
   },
   {
    "id": "lol-off-hellenic-legends-league-2026-season-sup-fdfa3a41b6cf",
