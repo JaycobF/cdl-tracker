@@ -1,44 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-20T05:41:25.571Z",
+ "updated": "2026-12-20T16:12:38.504Z",
  "upcomingFetched": "2026-12-19T18:52:39.154Z",
- "recentFetched": "2026-12-20T05:41:25.571Z",
+ "recentFetched": "2026-12-20T16:12:38.504Z",
  "matches": [
-  {
-   "id": "lol-off-breeze-of-glory-2026-grand-final-1-9d240ea1ef62",
-   "at": "2026-11-29T09:00:00.000Z",
-   "a": {
-    "name": "HMBLE",
-    "short": "HMB",
-    "logo": "https://api.citoapi.com/img/m/AQ7RcpNWVMtUDNOLTaIYuVb09CTvDPT6Y14yIqmMx7N2NacyH_PCdRVEWoelY2SqQX3eI_DpXnhFSL7BIRFbWD-O8hpRLqOjbrhOW5qaz05mCVHn2_IWo19cgPSld5r1ieLeLzxB.png"
-   },
-   "b": {
-    "name": "GONGJI",
-    "short": "gongji"
-   },
-   "sa": 3,
-   "sb": 1,
-   "status": "completed",
-   "event": "Breeze of Glory 2026",
-   "bestOf": 5
-  },
-  {
-   "id": "lol-off-rivals-league-2026-season-season-2-playoffs-round-4-1-3e9155c52e93",
-   "at": "2026-11-29T14:00:00.000Z",
-   "a": {
-    "name": "Tung Sahur Mid",
-    "short": "tung-sahur-mid"
-   },
-   "b": {
-    "name": "B2U",
-    "short": "b2u"
-   },
-   "sa": 1,
-   "sb": 3,
-   "status": "completed",
-   "event": "RIVALS LEAGUE Season 2 Playoffs",
-   "bestOf": 5
-  },
   {
    "id": "lol-off-hellenic-legends-league-2026-season-super-cup-stage-2-round-1-2-b27560a3617b",
    "at": "2026-11-29T17:00:00.000Z",
@@ -1887,11 +1852,30 @@
     "name": "ITU Rangers",
     "short": "itu-rangers"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "Legends Premier League Season 6",
    "bestOf": 3
+  },
+  {
+   "id": "lol-off-hellenic-legends-league-2026-season-sup-29567eb91328",
+   "at": "2026-12-20T11:00:00.000Z",
+   "a": {
+    "name": "Valerion",
+    "short": "VLR",
+    "logo": "https://api.citoapi.com/img/m/AeK-4P9Ovm3k8Zv7-G2QFlnmLUAIkS4OoMQaFG6DoFtCjLNe5Kk0K4L1GLy8zYklZabaO-BwXJxY4TKiDQnIvSEe8Edg_Dun35tK4R0AuAkFQ0__gafejMlDZ7tE2r0.png"
+   },
+   "b": {
+    "name": "WLGaming",
+    "short": "WLG",
+    "logo": "https://api.citoapi.com/img/m/AWevJ4R0zw3buILKYk4HebuSUyTc4TJBffGhY2zLF8voYARbPo0vvsXjvJq-mNYE0iywgUfk2e4XLZANvlg7unlENGjwNlkNM6ZTwQ.png"
+   },
+   "sa": 3,
+   "sb": 1,
+   "status": "completed",
+   "event": "HLL 2026 Super Cup",
+   "bestOf": 5
   },
   {
    "id": "lol-off-legends-premier-league-season-6-round-1-352766055769",
@@ -1905,9 +1889,9 @@
     "name": "Sawadika",
     "short": "sawadika"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "Legends Premier League Season 6",
    "bestOf": 3
   },
