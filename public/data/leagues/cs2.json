@@ -1,66 +1,9 @@
 {
  "id": "cs2",
- "updated": "2026-12-20T16:12:38.504Z",
- "upcomingFetched": "2026-12-19T18:52:39.154Z",
+ "updated": "2026-12-20T20:08:17.568Z",
+ "upcomingFetched": "2026-12-20T20:08:17.568Z",
  "recentFetched": "2026-12-20T16:12:38.504Z",
  "matches": [
-  {
-   "id": "cs2-match-2400842",
-   "at": "2026-12-06T09:00:00.000Z",
-   "a": {
-    "name": "NT",
-    "short": "NT",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/c9ed4ead309c4ae64bff189a4387df23.webp"
-   },
-   "b": {
-    "name": "Lunacy",
-    "short": "LUNACY",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/bfbc6dd5ae5abc9b6db84eff3cd5b45a.webp"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "CCT 2026 Europe Series 16",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400946",
-   "at": "2026-12-06T09:59:48.815Z",
-   "a": {
-    "name": "Staqued",
-    "short": "STAQUED",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/2c4c26b799f99bd8f3fccbca0fc5d022.webp"
-   },
-   "b": {
-    "name": "KZG",
-    "short": "KZG",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/affab61789c6a09c5e7099ebf428e8f2.webp"
-   },
-   "sa": 1,
-   "sb": 2,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 Oceania Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400787",
-   "at": "2026-12-06T10:00:00.000Z",
-   "a": {
-    "name": "Natus Vincere",
-    "short": "NV",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/33aea6490b84e8284318ac8d52d9b8f3.svg"
-   },
-   "b": {
-    "name": "Aurora",
-    "short": "AURORA",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/3a93403cb145304a3bef0105c002d8b8.webp"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "PGL Major Singapore 2026",
-   "bestOf": 3
-  },
   {
    "id": "cs2-match-2400944",
    "at": "2026-12-06T10:00:00.000Z",
@@ -7269,6 +7212,42 @@
    "bestOf": 3
   },
   {
+   "id": "cs2-match-2401427",
+   "at": "2026-12-20T21:45:00.000Z",
+   "a": {
+    "name": "Fortress",
+    "short": "FORTRESS",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/28e0a7a008387a1ce1d690123281fc2e.webp"
+   },
+   "b": {
+    "name": "ENCELADE",
+    "short": "ENCELADE"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "CCT 2026 Contenders Europe Series 12",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401403",
+   "at": "2026-12-21T01:30:00.000Z",
+   "a": {
+    "name": "Marsborne",
+    "short": "MARSBORN",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/3da4ca9ea4931c597cd1bbca72aced80.webp"
+   },
+   "b": {
+    "name": "FarmVille",
+    "short": "FARMVILL"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "ESEA Season 59 North America Finals",
+   "bestOf": 3
+  },
+  {
    "id": "cs2-match-2401111",
    "at": "2026-12-21T09:00:00.000Z",
    "a": {
@@ -7280,6 +7259,25 @@
     "name": "Fire Flux",
     "short": "FIREFLUX",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/a7c86e27844633ce357b2577e10240b5.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "European Pro League Series 11",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401112",
+   "at": "2026-12-21T11:30:00.000Z",
+   "a": {
+    "name": "Glitch",
+    "short": "GLITCH",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/b8432597e7712b7776531923d595defe.webp"
+   },
+   "b": {
+    "name": "NAVI Junior",
+    "short": "NJ",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/32a0d6fec7440beb8d7b356bbdc06fbc.svg"
    },
    "sa": null,
    "sb": null,

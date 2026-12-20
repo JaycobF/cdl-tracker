@@ -1,28 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-20T16:12:38.504Z",
- "upcomingFetched": "2026-12-19T18:52:39.154Z",
+ "updated": "2026-12-20T20:08:17.568Z",
+ "upcomingFetched": "2026-12-20T20:08:17.568Z",
  "recentFetched": "2026-12-20T16:12:38.504Z",
  "matches": [
-  {
-   "id": "lol-off-hellenic-legends-league-2026-season-super-cup-stage-2-round-1-2-b27560a3617b",
-   "at": "2026-11-29T17:00:00.000Z",
-   "a": {
-    "name": "Valerion",
-    "short": "VLR",
-    "logo": "https://api.citoapi.com/img/m/AeK-4P9Ovm3k8Zv7-G2QFlnmLUAIkS4OoMQaFG6DoFtCjLNe5Kk0K4L1GLy8zYklZabaO-BwXJxY4TKiDQnIvSEe8Edg_Dun35tK4R0AuAkFQ0__gafejMlDZ7tE2r0.png"
-   },
-   "b": {
-    "name": "Team Phantasma",
-    "short": "TP",
-    "logo": "https://api.citoapi.com/img/m/Af5X9oQYc7XNMEzH0jdMP1ozPuu51ozmxxf42zrzECkk0byTVFVnqTjehDdJ6ToVW4zHHxqNl-1kEONfSudOh5p2y4rmOlk6ZEBQU4EzhUE8-w.png"
-   },
-   "sa": 3,
-   "sb": 0,
-   "status": "completed",
-   "event": "HLL 2026 Super Cup",
-   "bestOf": 5
-  },
   {
    "id": "lol-off-acl26fall-classic-esports-red-vs-nine-lives-esports-2026-11-30-5b58aa4ce163",
    "at": "2026-11-30T01:00:00.000Z",

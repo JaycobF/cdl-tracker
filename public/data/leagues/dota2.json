@@ -1,94 +1,9 @@
 {
  "id": "dota2",
- "updated": "2026-12-20T16:12:38.504Z",
- "upcomingFetched": "2026-12-19T18:52:39.154Z",
+ "updated": "2026-12-20T20:08:17.568Z",
+ "upcomingFetched": "2026-12-20T20:08:17.568Z",
  "recentFetched": "2026-12-20T16:12:38.504Z",
  "matches": [
-  {
-   "id": "dota-39e2834642",
-   "at": "2026-12-13T21:00:00.000Z",
-   "a": {
-    "name": "Silent killer",
-    "short": "silent-killer"
-   },
-   "b": {
-    "name": "Vitality Warriors",
-    "short": "vitality-warriors"
-   },
-   "sa": 0,
-   "sb": 0,
-   "status": "completed",
-   "event": "Dota 2 Space League 2026 Season 78",
-   "bestOf": 3
-  },
-  {
-   "id": "dota-58e404f204",
-   "at": "2026-12-13T21:06:36.049Z",
-   "a": {
-    "name": "PAMANTUL ARE PLATFUS",
-    "short": "pamantul-are-platfus"
-   },
-   "b": {
-    "name": "Respekt",
-    "short": "respekt"
-   },
-   "sa": 0,
-   "sb": 1,
-   "status": "completed",
-   "event": "Lobby Puternik",
-   "bestOf": 1
-  },
-  {
-   "id": "dota-e274fe0122",
-   "at": "2026-12-13T21:22:48.212Z",
-   "a": {
-    "name": "Vitality Warriors",
-    "short": "vitality-warriors"
-   },
-   "b": {
-    "name": "Real Eclipse",
-    "short": ""
-   },
-   "sa": 1,
-   "sb": 2,
-   "status": "completed",
-   "event": "Dota 2 Space League 2026 Season 77",
-   "bestOf": 3
-  },
-  {
-   "id": "dota-929d2dba53",
-   "at": "2026-12-13T21:37:19.595Z",
-   "a": {
-    "name": "dick sisters",
-    "short": "dick-sisters"
-   },
-   "b": {
-    "name": "gubina13",
-    "short": "gubina13"
-   },
-   "sa": 0,
-   "sb": 1,
-   "status": "completed",
-   "event": "All Stars League",
-   "bestOf": 1
-  },
-  {
-   "id": "dota-78f25e618a",
-   "at": "2026-12-13T21:39:09.817Z",
-   "a": {
-    "name": "Team mrtq",
-    "short": "team-mrtq"
-   },
-   "b": {
-    "name": "Team PRAV TOT KTO DOBR",
-    "short": "team-prav-tot-kto-dobr"
-   },
-   "sa": 1,
-   "sb": 0,
-   "status": "completed",
-   "event": "PARI Mixer Cup",
-   "bestOf": 1
-  },
   {
    "id": "dota-081dd21244",
    "at": "2026-12-13T21:58:16.564Z",
@@ -3921,25 +3836,6 @@
    "bestOf": 1
   },
   {
-   "id": "664886",
-   "at": "2026-12-17T19:00:00.000Z",
-   "a": {
-    "name": "Dawn Bulls",
-    "short": "DB",
-    "logo": "https://api.citoapi.com/img/m/AcURv30yJohea3U7yKyyYqfMLJoUSdZhf2qDFbAvFZ8JSKm8nMjs2hq25RaG2NcPa7B8jS3bGWEESsMmkngtzjW8PhAlV9yNGQIEaDGzzbhuq6l7MM7kt3Z0dK4YhQ-vOXMCX8aiahhhxPw-AjO5wCzJSnl37ONu4F6Zg38swkIw1-o.webp"
-   },
-   "b": {
-    "name": "Yellow Submarine",
-    "short": "YeS",
-    "logo": "https://api.citoapi.com/img/m/Ad3Em55c11qMMst1JTV_Gpky9glmOMbxVuYfFfRPYzIWQi4lEgrJbnLK0UapZrvUyzqSWmEL3TLi6j5TMUXl74xbE4XGeV5oaGHasFwfaTyVM8gepRjge04hRshlZMluk-WSy3lY_c4XxustwbYq9F6BOeTjr7HWGzqa1PycRjdqAoM.jpg"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "EPL Masters IV",
-   "bestOf": 3
-  },
-  {
    "id": "dota-71f84a3c4e",
    "at": "2026-12-18T01:57:52.250Z",
    "a": {
@@ -6805,6 +6701,120 @@
    "sb": null,
    "status": "upcoming",
    "event": "EPL World Series: Southeast Asia Season 21",
+   "bestOf": 3
+  },
+  {
+   "id": "664867",
+   "at": "2026-12-21T10:00:00.000Z",
+   "a": {
+    "name": "V",
+    "short": "V",
+    "logo": "https://api.citoapi.com/img/m/AQRLnx41aLo5znWwx8Em_Owl5yr9zrrB3q_o01INwK32-BbREwMG3MO2yaeoVavz15VqgzxJTDhaen81fY86kVV9oFQ_pEBSiqcscW9-UQ.webp"
+   },
+   "b": {
+    "name": "CyberHero",
+    "short": "CyberHero",
+    "logo": "https://api.citoapi.com/img/m/AcHkljtkeUhGL-VGfBnUnq1_AOSgyznaK4g7CXUKAgWPGzQmRvc7ZHfIDswUGRk0uEQ5RDBkHNPdsTMvvE8f7pR_X6XADeH_quPOl6mPFdErK7UdZY9KALoDLjrAWge18W-aF_1KoHk-TnrcrIyF5A3NpskiULhM_9FbMyjP6N3Kkg0.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "EPL Masters IV",
+   "bestOf": 3
+  },
+  {
+   "id": "664876",
+   "at": "2026-12-21T13:00:00.000Z",
+   "a": {
+    "name": "Huligani",
+    "short": "Huligani",
+    "logo": "https://api.citoapi.com/img/m/AR19UU6vmJXp5-pOU-HvcUdI7E862nmb7KRDNQl8b6reJHd2CZIyOr1lrfiUx5tHKsddam1xOekZ-NMtZQllQG09QFs-Jyb-KzveEX7Bhs7miWgrSaNzUGX_7Z84ne5BfXoYhHbxWJGzVPicYrFhHam4clc7lH5p4a-KBcJ6-XglahA.webp"
+   },
+   "b": {
+    "name": "Team Lynx",
+    "short": "Lynx",
+    "logo": "https://api.citoapi.com/img/m/AShBQq-4V2I8llsgMv2kOu-6_jU-SWpBY4tHPLHfzvNV8WI1G7f7tznqB4Hk8otvat-So71-i0kB1g5idtAp64pgMeQIp9BdV40jz1ApprakqFPt6iagA01tSU6EYLOH_ylVrJOvivCnDQBrLH_dpuuFtQ3Ob_E_qaUhlSKJOBr5898.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "EPL Masters IV",
+   "bestOf": 3
+  },
+  {
+   "id": "665038",
+   "at": "2026-12-21T13:00:00.000Z",
+   "a": {
+    "name": "Team Stariy_Bog",
+    "short": "Stariy_bog",
+    "logo": "https://api.citoapi.com/img/m/AWQJu7534_UBXV3rRNZ1RiPw6ql_Jnf4fLIefVfa7QdMXbyIu3S_5iv1jhgMmoTfuzBnuWN-B8ZenIKr6YX87PGnZ-cdM4ImoTBB9lwrY3oycwwe9cV1zRJH61IsNrQmf6nSPkBHktxdYoxHAKf6ZOa6tV832bzz4zErT6kCXqm9ABw.webp"
+   },
+   "b": {
+    "name": "Team Recrent",
+    "short": "Recrent",
+    "logo": "https://api.citoapi.com/img/m/AcVx202u-nuE2gi-hNIiy3ig20vHQu86EaEFZLHierMXGCxKFgrBMT7AMo7i6xIbgzwIY59SG6wRGz19OmiTGNtWFxFpCbGTlw9p6kKpn_ElJmaMmK5VAo3RpQwuBUDEDhga-PYUtQtSlr5-n6EPzw5ps0I1FZW5MfSg65yyXYA4F_E.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "WINLINE Star Series Season 5",
+   "bestOf": 1
+  },
+  {
+   "id": "664895",
+   "at": "2026-12-21T16:00:00.000Z",
+   "a": {
+    "name": "MODUS",
+    "short": "MODUS",
+    "logo": "https://api.citoapi.com/img/m/AQpTzymeu8ny3Y1D_QqsweM7Ghy_YFV8Bw8e95lD7DY5WGqd2WCH9RrjP6FlcfBfAgHdvs-Ex7MDODfToVnw4Xpbi-cyLbY5LM_ozurRigxfMhscQ9uUpcwlF-ZtYayxaLKi4a8JQDvah7myUQSo63CorTtOzi5qHJXPouDkFDe-688.webp"
+   },
+   "b": {
+    "name": "Yellow Submarine",
+    "short": "YeS",
+    "logo": "https://api.citoapi.com/img/m/Ad3Em55c11qMMst1JTV_Gpky9glmOMbxVuYfFfRPYzIWQi4lEgrJbnLK0UapZrvUyzqSWmEL3TLi6j5TMUXl74xbE4XGeV5oaGHasFwfaTyVM8gepRjge04hRshlZMluk-WSy3lY_c4XxustwbYq9F6BOeTjr7HWGzqa1PycRjdqAoM.jpg"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "EPL Masters IV",
+   "bestOf": 3
+  },
+  {
+   "id": "665050",
+   "at": "2026-12-21T16:00:00.000Z",
+   "a": {
+    "name": "Team Rostik999",
+    "short": "Rostik999",
+    "logo": "https://api.citoapi.com/img/m/AetmB3CHf_8Xmky5OlqyihOvkhBV2whJujMHkflfTvNTE1mtlrOnF-VPRKm8if2hqfRlDBqhNhHk8_neF1a4ZeqAxNM9aLf_48zLek4OZa6PsVqfvm0YSGmTRozsefAoLzc8cca83K_DViduUIXhXhW_JJC5PA6vBfR4hmiX2RujU9M.webp"
+   },
+   "b": {
+    "name": "Team Daxak",
+    "short": "Daxak",
+    "logo": "https://api.citoapi.com/img/m/AbLix-1WpzTA6R6hKrXOewgJFsROW3cs9Bm9leVpJyUN6IY98u8lE7J4dcT7SnjFmanzb1phHExGQsK4ZVcCz5Mf1uj2RGD65EnhrnuyqFhz2L_fS1EKkrKz8tBOcS88hpIvFtmrYpxmF1cn5MTSNZdDb6O1GXa7hgRZiDXXq3CXFNk.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "WINLINE Star Series Season 5",
+   "bestOf": 1
+  },
+  {
+   "id": "664889",
+   "at": "2026-12-21T19:00:00.000Z",
+   "a": {
+    "name": "Inner Circle x Insanity",
+    "short": "INC",
+    "logo": "https://api.citoapi.com/img/m/AWc-8KFL8TclSa0qNcyhkJ3LaZdzdAzG7SD65Pyim_VfNuD3BJXbTYCGIKP-_NkHfNrl2dHUnbIErE7Uws4KJ0zU-EkhykhZuFcMyzvv8GGbC4uvw8UaUoeFHhSHVko8Vr2fvy3amfHPDFg1BE2xFQJbjoO88WccHNhS_556_OPgjKk.webp"
+   },
+   "b": {
+    "name": "Team Spirit Academy",
+    "short": " TS.Ac",
+    "logo": "https://api.citoapi.com/img/m/AYEiVS4Rt8iPlKv2ZrNTtxONjZ_IZ3lpwc9W7fxRNJswepmd7MO3lcYZaDjw296mBczCDagToJRTAd6ZDqYTJj3cvACuH_Pv_j1o9gL1WLQ-_RphzpG6xQG4xqtPthda4Hepb5rD_zhaD2dLeNjR8RhW0tqYkCSmEdlVcWFIVb7uajg.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "EPL Masters IV",
    "bestOf": 3
   },
   {
