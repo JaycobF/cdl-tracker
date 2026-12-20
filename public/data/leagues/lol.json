@@ -1,46 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-19T18:52:39.154Z",
+ "updated": "2026-12-20T05:41:25.571Z",
  "upcomingFetched": "2026-12-19T18:52:39.154Z",
- "recentFetched": "2026-12-19T18:52:39.154Z",
+ "recentFetched": "2026-12-20T05:41:25.571Z",
  "matches": [
-  {
-   "id": "lol-off-lpls5-zena-vs-fsk-2026-11-28-bff1f61b5a8e",
-   "at": "2026-11-28T19:00:00.000Z",
-   "a": {
-    "name": "Zena Esports",
-    "short": "ZENA",
-    "logo": "https://api.citoapi.com/img/m/AQsrKKUt1ehNVTgrUJAASRzG5Az5pvVrMtoIeVQD8zllcYHoRvHVtPELLrJEkUdocaBlr1YTMBaIxmleOaU5uQFGTSaQMNvFwNtSZ0LzcxV1Vp_cM_i1drV1IDfJs3j2lnzE5aIdHWsilARMfo7BHF0YbWDZaKg.png"
-   },
-   "b": {
-    "name": "Forsaken",
-    "short": "FSK",
-    "logo": "https://api.citoapi.com/img/m/AbEBLyD0FGFm7xo3dX19neuEsmf4_p2WhnOs5J6D22CcVqJLhnkYyo_lr5pb-z4fPukPhi2PB_N6nGE8czbUMbcEsv1PKufvwd_G1I630Z5plzSJScBjpNuihvwJEx_v.png"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "Legends Premier League Season 5",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-2026-asia-esports-championship-finals-1-45afe0d0ba79",
-   "at": "2026-11-29T05:30:00.000Z",
-   "a": {
-    "name": "Sponge Gaming",
-    "short": "SG7",
-    "logo": "https://api.citoapi.com/img/m/Af6bRYAg476e4g3J9JjiKzZbdKghw7fzBr62VWoK6QVNinq9SehEuel-tWyKSJRZI45XetT7sDWT4pgff-q1cLaYXy6EtdNMUUOIfaAQsVUePf0N73o.png"
-   },
-   "b": {
-    "name": "KR迎神隊",
-    "short": "kr"
-   },
-   "sa": 3,
-   "sb": 1,
-   "status": "completed",
-   "event": "Asia Esports Championship 2026",
-   "bestOf": 5
-  },
   {
    "id": "lol-off-breeze-of-glory-2026-grand-final-1-9d240ea1ef62",
    "at": "2026-11-29T09:00:00.000Z",
@@ -1877,6 +1840,23 @@
    "bestOf": 3
   },
   {
+   "id": "lol-off-elmiillor-invitational-cup-2026-finals-c594b7fe63eb",
+   "at": "2026-12-19T14:00:00.000Z",
+   "a": {
+    "name": "Los Xokeros",
+    "short": "los-xokeros"
+   },
+   "b": {
+    "name": "Sakura",
+    "short": "sakura"
+   },
+   "sa": 3,
+   "sb": 0,
+   "status": "completed",
+   "event": "ElmiilloR Invitational Cup 2026",
+   "bestOf": 5
+  },
+  {
    "id": "lol-off-hellenic-legends-league-2026-season-sup-fdfa3a41b6cf",
    "at": "2026-12-19T16:00:00.000Z",
    "a": {
@@ -1889,9 +1869,9 @@
     "short": "TP",
     "logo": "https://api.citoapi.com/img/m/Af5X9oQYc7XNMEzH0jdMP1ozPuu51ozmxxf42zrzECkk0byTVFVnqTjehDdJ6ToVW4zHHxqNl-1kEONfSudOh5p2y4rmOlk6ZEBQU4EzhUE8-w.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 3,
+   "sb": 0,
+   "status": "completed",
    "event": "HLL 2026 Super Cup",
    "bestOf": 5
   },
