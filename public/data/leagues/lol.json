@@ -1,62 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-20T20:08:17.568Z",
+ "updated": "2026-12-21T02:42:16.065Z",
  "upcomingFetched": "2026-12-20T20:08:17.568Z",
- "recentFetched": "2026-12-20T16:12:38.504Z",
+ "recentFetched": "2026-12-21T02:42:16.065Z",
  "matches": [
-  {
-   "id": "lol-off-acl26fall-classic-esports-red-vs-nine-lives-esports-2026-11-30-5b58aa4ce163",
-   "at": "2026-11-30T01:00:00.000Z",
-   "a": {
-    "name": "Classic eSports Red",
-    "short": "classic-esports-red"
-   },
-   "b": {
-    "name": "Nine Lives Esports",
-    "short": "nine-lives-esports"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "ACL 2026 Fall",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-acl26fall-contingent-esports-vs-ccg-esports-2026-11-30-8b6b08631f8c",
-   "at": "2026-11-30T01:00:00.000Z",
-   "a": {
-    "name": "Contingent Esports",
-    "short": "CONT",
-    "logo": "https://api.citoapi.com/img/m/ATHywN3uNG0dC_PNhbdXUoHtNXrnFqnrYaBONdIkeJiBgLq3uOnwZlr67j7qQanreWzKDhMj_lD9vF6tsoqf1SleK9P3rBT0h7i8LxtJ1jN3iCgOnl1ppOsW.png"
-   },
-   "b": {
-    "name": "CCG Esports",
-    "short": "CCG",
-    "logo": "https://api.citoapi.com/img/m/Aa7CQ_nCqYvzFBaP75YFi0403hgIdpDpGiTEsDAzAvgc7TCNZb5ltDWTQqWS3BnEYfaxXqOb1wpkKGZc2qB7WKomTlLzbTsQDGksqvh35KTguZdiyR_GQSJqk3hIdrS1.png"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "ACL 2026 Fall",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-acl26fall-final-boss-esports-vs-dorado-gaming-white-2026-11-30-bdb3f5d24efd",
-   "at": "2026-11-30T01:26:00.000Z",
-   "a": {
-    "name": "Final Boss Esports",
-    "short": "FINAL-BOSS-ESPORTS"
-   },
-   "b": {
-    "name": "Dorado Gaming White",
-    "short": "dorado-gaming-white"
-   },
-   "sa": 1,
-   "sb": 2,
-   "status": "completed",
-   "event": "ACL 2026 Fall",
-   "bestOf": 3
-  },
   {
    "id": "lol-off-lpls5-docisk-vs-regnum4games-2026-11-30-0a9cb869facd",
    "at": "2026-11-30T14:00:00.000Z",
@@ -1889,9 +1836,9 @@
     "short": "FLH",
     "logo": "https://api.citoapi.com/img/m/Aeaew1jlBuE1xlj8COgXpyISkWScQy16jMdPvM377my_rYRE5-StNFeCJWjyVWjGf_FrM8z1sBB5KlAoOd7M9nidfMieQTJa7g26DjjJdrC373DOF7LIIpgnsV5G.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "Legends Premier League Season 6",
    "bestOf": 3
   },
@@ -1908,9 +1855,9 @@
     "short": "FCN",
     "logo": "https://api.citoapi.com/img/m/AU0O822hmAz2WWWM6rfGVCrw7hDgT9mxSDZ2tcRLRHFaksL3RhluKcRTa68jA5Fy1SJwS11H_0oiBGqYBAqCuyuCwb17sFrYBpw9wCuBSCxr-FhCxiok4g.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "Legends Premier League Season 6",
    "bestOf": 3
   },

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T20:08:17.568Z",
+ "at": "2026-12-21T02:42:16.065Z",
  "leagues": {
   "cdl": {
    "ok": true,
@@ -9,54 +9,40 @@
    "ok": true,
    "requests": [
     {
-     "path": "/lol/schedule/upcoming",
+     "path": "/lol/schedule/results",
      "ok": true,
      "shape": {
-      "top": "success,status,count,data,meta",
-      "count": 20,
+      "top": "success,count,total,hasMore,filters,data",
+      "count": 50,
       "firstKeys": [
        "matchId",
        "tournamentId",
-       "tournamentName",
-       "leagueId",
-       "leagueName",
-       "leagueSlug",
+       "tournament",
        "blockName",
        "round",
-       "team1",
-       "team2",
-       "winnerSlug",
+       "state",
        "strategy",
        "startTime",
        "endTime",
-       "state",
-       "source",
-       "metadataWarning",
-       "metadataWarnings",
-       "odds",
-       "h2hOdds",
-       "oddsAvailable"
+       "winnerSlug",
+       "teams",
+       "gameCount"
       ],
       "nested": {
-       "team1": [
+       "tournament": [
+        "tournamentId",
+        "name",
+        "slug",
+        "league"
+       ],
+       "teams": [
+        "[array]",
         "slug",
         "name",
-        "code",
+        "shortName",
         "logoUrl",
-        "score"
-       ],
-       "team2": [
-        "slug",
-        "name",
-        "code",
-        "logoUrl",
-        "score"
-       ],
-       "metadataWarnings": [
-        "[array]"
-       ],
-       "odds": [
-        "[array]"
+        "score",
+        "outcome"
        ]
       }
      }
@@ -67,11 +53,11 @@
    "ok": true,
    "requests": [
     {
-     "path": "/cs2/matches/upcoming",
+     "path": "/cs2/matches/recent",
      "ok": true,
      "shape": {
       "top": "success,data,meta",
-      "count": 45,
+      "count": 50,
       "firstKeys": [
        "entityType",
        "id",
@@ -90,62 +76,43 @@
        "team1Score",
        "team2Score",
        "winnerTeamId",
-       "liveState",
        "vetoOrder",
-       "streamLinks",
-       "vodLinks",
        "source",
        "lastSyncedAt",
        "lastVerified",
-       "confidence"
+       "confidence",
+       "event",
+       "team1",
+       "team2"
       ],
       "nested": {
-       "liveState": [
-        "source",
-        "status",
-        "team1Score",
-        "team2Score",
-        "winnerTeamId"
-       ],
        "vetoOrder": [
-        "[array]"
-       ],
-       "streamLinks": [
         "[array]",
-        "url",
-        "label",
-        "language",
-        "platform"
-       ],
-       "vodLinks": [
-        "[array]"
+        "map",
+        "order",
+        "action",
+        "teamId",
+        "teamName",
+        "mapName",
+        "mapNumber",
+        "played"
        ],
        "event": [
         "id",
         "name",
         "slug",
         "imageUrl",
+        "bannerImageUrl",
         "prizePool",
         "currency",
-        "location",
-        "format",
-        "teamCount",
-        "standings",
-        "startsAt",
-        "endsAt",
-        "status",
         "tier",
         "prestigeScore",
+        "status",
         "region",
-        "isLan",
-        "confirmedStatus",
-        "streamLinks",
-        "vodLinks",
-        "source",
-        "lastSyncedAt",
-        "lastVerified",
-        "confidence",
-        "eventId"
+        "startsAt",
+        "endsAt",
+        "eventId",
+        "logoUrl"
        ],
        "team1": [
         "id",
@@ -155,12 +122,9 @@
         "logoUrl",
         "countryName",
         "countryCode",
-        "region",
         "worldRanking",
-        "source",
-        "lastSyncedAt",
-        "lastVerified",
-        "confidence",
+        "alternateLogoUrl",
+        "darkUiLogoUrl",
         "worldRankingStatus",
         "vrsRanking",
         "vrsRankingStatus",
@@ -175,12 +139,9 @@
         "logoUrl",
         "countryName",
         "countryCode",
-        "region",
         "worldRanking",
-        "source",
-        "lastSyncedAt",
-        "lastVerified",
-        "confidence",
+        "alternateLogoUrl",
+        "darkUiLogoUrl",
         "worldRankingStatus",
         "vrsRanking",
         "vrsRankingStatus",
@@ -201,10 +162,6 @@
         "winnerTeamId",
         "durationRounds",
         "lastSyncedAt",
-        "playerStats",
-        "bombEvents",
-        "bombStats",
-        "weaponAggregates",
         "mapImageUrl",
         "pickTeamId",
         "objectiveStats",
@@ -213,7 +170,11 @@
         "coverImageUrl",
         "resultType",
         "resultStatus",
-        "isForfeit"
+        "isForfeit",
+        "forfeitStage",
+        "roundsPlayed",
+        "statsEligible",
+        "unavailableReason"
        ],
        "availableSubresources": [
         "[array]"
@@ -224,9 +185,6 @@
        "unavailableFields": [],
        "dataAvailability": [
         "playerStats"
-       ],
-       "odds": [
-        "[array]"
        ]
       }
      }
@@ -237,11 +195,11 @@
    "ok": true,
    "requests": [
     {
-     "path": "/dota2/matches/upcoming",
+     "path": "/dota2/matches/recent",
      "ok": true,
      "shape": {
       "top": "success,data,meta",
-      "count": 14,
+      "count": 25,
       "firstKeys": [
        "id",
        "tournamentId",
@@ -308,7 +266,19 @@
         "lastSyncedAt"
        ],
        "games": [
-        "[array]"
+        "[array]",
+        "id",
+        "matchId",
+        "gameNumber",
+        "result",
+        "duration",
+        "radiantTeamId",
+        "direTeamId",
+        "winnerTeamId",
+        "lastSyncedAt",
+        "map_started_at",
+        "draft_completed_at",
+        "dotaMatchId"
        ]
       }
      }
