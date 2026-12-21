@@ -1,97 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-21T02:42:16.065Z",
+ "updated": "2026-12-21T19:42:24.629Z",
  "upcomingFetched": "2026-12-20T20:08:17.568Z",
- "recentFetched": "2026-12-21T02:42:16.065Z",
+ "recentFetched": "2026-12-21T19:42:24.629Z",
  "matches": [
-  {
-   "id": "lol-off-lpls5-docisk-vs-regnum4games-2026-11-30-0a9cb869facd",
-   "at": "2026-11-30T14:00:00.000Z",
-   "a": {
-    "name": "DOCISK",
-    "short": "DOC",
-    "logo": "https://api.citoapi.com/img/m/AWOQvo8CkWkS2BQVwQGEFTb0bXsmmXwLAiqpKMCqdnk6k5BvSvwOFS-PFdAamPvulEFynjv2YaAiRsQvL8RWwf8rw2ars1nTTm4bIDl75keuNQidv3MZDNHXJ-oBqgNwew.png"
-   },
-   "b": {
-    "name": "regnum4games",
-    "short": "regnum4games"
-   },
-   "sa": 1,
-   "sb": 2,
-   "status": "completed",
-   "event": "Legends Premier League Season 5",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-1-4-d55243b51d52",
-   "at": "2026-11-30T15:00:00.000Z",
-   "a": {
-    "name": "El Reinado Del Terror",
-    "short": "el-reinado-del-terror"
-   },
-   "b": {
-    "name": "Los Xokeros",
-    "short": "los-xokeros"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "ElmiilloR Invitational Cup 2026",
-   "bestOf": 2
-  },
-  {
-   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-1-2-c17ed2bd4536",
-   "at": "2026-11-30T17:00:00.000Z",
-   "a": {
-    "name": "Sakura",
-    "short": "sakura"
-   },
-   "b": {
-    "name": "Quesazos",
-    "short": "quesazos"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "ElmiilloR Invitational Cup 2026",
-   "bestOf": 2
-  },
-  {
-   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-1-1-97b0c09f4a32",
-   "at": "2026-11-30T19:00:00.000Z",
-   "a": {
-    "name": "Desqualificats",
-    "short": "desqualificats"
-   },
-   "b": {
-    "name": "Coi",
-    "short": "coi"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "ElmiilloR Invitational Cup 2026",
-   "bestOf": 2
-  },
-  {
-   "id": "lol-off-lpls5-francesinhas-vs-bubliki-2026-11-30-4e6983355449",
-   "at": "2026-11-30T19:00:00.000Z",
-   "a": {
-    "name": "Francesinhas",
-    "short": "FCN",
-    "logo": "https://api.citoapi.com/img/m/AU0O822hmAz2WWWM6rfGVCrw7hDgT9mxSDZ2tcRLRHFaksL3RhluKcRTa68jA5Fy1SJwS11H_0oiBGqYBAqCuyuCwb17sFrYBpw9wCuBSCxr-FhCxiok4g.png"
-   },
-   "b": {
-    "name": "Bubliki",
-    "short": "BBK",
-    "logo": "https://api.citoapi.com/img/m/AfvmCHO-RZ24-ovymvj7bzf6S8H5oAYwlWXgo6MzTW0YsfNr8hVVcKzQOOJoxrUVCho1jQx8V3KzIm5jmuup-I84fmDaTM60mw-JdUi0l5AU_e43lkDSmQ.png"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "Legends Premier League Season 5",
-   "bestOf": 3
-  },
   {
    "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-1-3-d25a0c0204b5",
    "at": "2026-11-30T21:00:00.000Z",
@@ -1543,23 +1455,6 @@
    "bestOf": 3
   },
   {
-   "id": "lol-off-elmiillor-invitational-cup-2026-round-4-9b6a0bc3855d",
-   "at": "2026-12-18T14:00:00.000Z",
-   "a": {
-    "name": "Sakura",
-    "short": "sakura"
-   },
-   "b": {
-    "name": "El Reinado Del Terror",
-    "short": "el-reinado-del-terror"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "ElmiilloR Invitational Cup 2026",
-   "bestOf": 5
-  },
-  {
    "id": "lol-off-elmiillor-invitational-cup-2026-round-4-aa5abd018f6d",
    "at": "2026-12-18T15:00:00.000Z",
    "a": {
@@ -1873,9 +1768,9 @@
     "short": "VLR",
     "logo": "https://api.citoapi.com/img/m/AeK-4P9Ovm3k8Zv7-G2QFlnmLUAIkS4OoMQaFG6DoFtCjLNe5Kk0K4L1GLy8zYklZabaO-BwXJxY4TKiDQnIvSEe8Edg_Dun35tK4R0AuAkFQ0__gafejMlDZ7tE2r0.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "Legends Premier League Season 6",
    "bestOf": 3
   },
@@ -1891,9 +1786,9 @@
     "name": "Team Aqua ASD",
     "short": "team-aqua-asd"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "Legends Premier League Season 6",
    "bestOf": 3
   },
@@ -1910,9 +1805,9 @@
     "short": "AP",
     "logo": "https://api.citoapi.com/img/m/AR7ktrbiqWlehKS-I3-s2lVNTcZD4lYwN1c63rUIGX1nNq89jybTq3SMGtJC9yblZozh_Rq2aqSEzr2Egoc9TkgRLmO27oIh6FlMwSV7k_za3700Dg.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "Legends Premier League Season 6",
    "bestOf": 3
   },

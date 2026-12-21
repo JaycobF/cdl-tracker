@@ -1,8 +1,8 @@
 {
  "id": "cs2",
- "updated": "2026-12-21T02:42:16.065Z",
+ "updated": "2026-12-21T19:42:24.629Z",
  "upcomingFetched": "2026-12-20T20:08:17.568Z",
- "recentFetched": "2026-12-21T02:42:16.065Z",
+ "recentFetched": "2026-12-21T19:42:24.629Z",
  "matches": [
   {
    "id": "cs2-match-2401025",
@@ -7228,7 +7228,7 @@
   },
   {
    "id": "cs2-match-2401403",
-   "at": "2026-12-21T01:30:00.000Z",
+   "at": "2026-12-21T01:35:00.000Z",
    "a": {
     "name": "Marsborne",
     "short": "MARSBORN",
@@ -7238,15 +7238,15 @@
     "name": "FarmVille",
     "short": "FARMVILL"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "ESEA Season 59 North America Finals",
    "bestOf": 3
   },
   {
    "id": "cs2-match-2401111",
-   "at": "2026-12-21T09:00:00.000Z",
+   "at": "2026-12-21T08:50:11.759Z",
    "a": {
     "name": "NT",
     "short": "NT",
@@ -7257,9 +7257,9 @@
     "short": "FIREFLUX",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/a7c86e27844633ce357b2577e10240b5.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
    "event": "European Pro League Series 11",
    "bestOf": 3
   },
@@ -7276,9 +7276,9 @@
     "short": "NJ",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/32a0d6fec7440beb8d7b356bbdc06fbc.svg"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
    "event": "European Pro League Series 11",
    "bestOf": 3
   },

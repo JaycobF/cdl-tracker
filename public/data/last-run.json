@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T02:42:16.065Z",
+ "at": "2026-12-21T19:42:24.629Z",
  "leagues": {
   "cdl": {
    "ok": true,
@@ -140,8 +140,6 @@
         "countryName",
         "countryCode",
         "worldRanking",
-        "alternateLogoUrl",
-        "darkUiLogoUrl",
         "worldRankingStatus",
         "vrsRanking",
         "vrsRankingStatus",
