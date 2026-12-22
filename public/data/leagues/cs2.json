@@ -1,45 +1,9 @@
 {
  "id": "cs2",
- "updated": "2026-12-22T01:53:57.752Z",
+ "updated": "2026-12-22T16:12:39.789Z",
  "upcomingFetched": "2026-12-22T01:53:57.752Z",
- "recentFetched": "2026-12-21T19:42:24.629Z",
+ "recentFetched": "2026-12-22T16:12:39.789Z",
  "matches": [
-  {
-   "id": "cs2-match-2401027",
-   "at": "2026-12-06T14:00:00.000Z",
-   "a": {
-    "name": "NEXVOID",
-    "short": "NEXVOID",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/3d2c04162ca17e9452df83d202bc56ed.webp"
-   },
-   "b": {
-    "name": "ex-Alter Ego",
-    "short": "EAE"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2401028",
-   "at": "2026-12-06T14:00:00.000Z",
-   "a": {
-    "name": "WXM",
-    "short": "WXM",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/a980fb218caf7a3dbeca21e48e053a8f.avif"
-   },
-   "b": {
-    "name": "bLight blue",
-    "short": "BB"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
-   "bestOf": 3
-  },
   {
    "id": "cs2-match-2400844",
    "at": "2026-12-06T15:00:00.000Z",
@@ -6414,7 +6378,8 @@
    "at": "2026-12-19T06:00:00.000Z",
    "a": {
     "name": "100RA",
-    "short": "100RA"
+    "short": "100RA",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/281f8310bfcc675b5ffb09447148378c.png"
    },
    "b": {
     "name": "BC.Game",
@@ -6489,7 +6454,8 @@
    "at": "2026-12-19T11:00:00.000Z",
    "a": {
     "name": "100RA",
-    "short": "100RA"
+    "short": "100RA",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/281f8310bfcc675b5ffb09447148378c.png"
    },
    "b": {
     "name": "Lynn Vision",
@@ -6940,7 +6906,8 @@
    },
    "b": {
     "name": "100RA",
-    "short": "100RA"
+    "short": "100RA",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/281f8310bfcc675b5ffb09447148378c.png"
    },
    "sa": 2,
    "sb": 0,
@@ -7246,8 +7213,42 @@
    "bestOf": 3
   },
   {
+   "id": "cs2-match-2401428",
+   "at": "2026-12-21T18:57:22.531Z",
+   "a": {
+    "name": "DNK",
+    "short": "DNK"
+   },
+   "b": {
+    "name": "ENCELADE",
+    "short": "ENCELADE"
+   },
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
+   "event": "CCT 2026 Contenders Europe Series 12",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401429",
+   "at": "2026-12-21T22:45:00.000Z",
+   "a": {
+    "name": "Haze",
+    "short": "HAZE"
+   },
+   "b": {
+    "name": "DNK",
+    "short": "DNK"
+   },
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
+   "event": "CCT 2026 Contenders Europe Series 12",
+   "bestOf": 3
+  },
+  {
    "id": "cs2-match-2401113",
-   "at": "2026-12-22T09:00:00.000Z",
+   "at": "2026-12-22T08:57:42.684Z",
    "a": {
     "name": "NT",
     "short": "NT",
@@ -7258,9 +7259,9 @@
     "short": "GLITCH",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/b8432597e7712b7776531923d595defe.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "European Pro League Series 11",
    "bestOf": 3
   },
