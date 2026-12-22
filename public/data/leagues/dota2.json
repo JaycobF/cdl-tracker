@@ -1,390 +1,9 @@
 {
  "id": "dota2",
- "updated": "2026-12-22T08:36:37.204Z",
+ "updated": "2026-12-22T21:31:21.345Z",
  "upcomingFetched": "2026-12-22T01:53:57.752Z",
- "recentFetched": "2026-12-22T08:36:37.204Z",
+ "recentFetched": "2026-12-22T21:31:21.345Z",
  "matches": [
-  {
-   "id": "dota-5c61e1ebf7",
-   "at": "2026-12-15T14:24:02.365Z",
-   "a": {
-    "name": "Blink Dagger Club",
-    "short": "blink-dagger-club"
-   },
-   "b": {
-    "name": "Cinqueblinks",
-    "short": "cinqueblinks"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "Ultras Dota Pro League 2026-2027 Season 60",
-   "bestOf": 3
-  },
-  {
-   "id": "dota-7de8568ba0",
-   "at": "2026-12-15T14:40:53.827Z",
-   "a": {
-    "name": "工作完成",
-    "short": "cito-1e0266f8d6"
-   },
-   "b": {
-    "name": "大明星",
-    "short": "cito-b124e465ff"
-   },
-   "sa": 0,
-   "sb": 1,
-   "status": "completed",
-   "event": "BKB天下第一武道会（2.0）",
-   "bestOf": 1
-  },
-  {
-   "id": "dota-d34daa416a",
-   "at": "2026-12-15T15:01:13.142Z",
-   "a": {
-    "name": "Dominion",
-    "short": "dominion"
-   },
-   "b": {
-    "name": "La Passion",
-    "short": "la-passion"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "Ultras Dota Pro League 2026-2027 Season 60",
-   "bestOf": 3
-  },
-  {
-   "id": "dota-aa8d5c4cd2",
-   "at": "2026-12-15T15:01:30.170Z",
-   "a": {
-    "name": "Team mrtq",
-    "short": "team-mrtq"
-   },
-   "b": {
-    "name": "Team Rеmember",
-    "short": "cito-fed2b9d3d8"
-   },
-   "sa": 1,
-   "sb": 0,
-   "status": "completed",
-   "event": "PARI Mixer Cup",
-   "bestOf": 1
-  },
-  {
-   "id": "dota-4dd2409b58",
-   "at": "2026-12-15T15:27:21.178Z",
-   "a": {
-    "name": "CREATIVES",
-    "short": "creatives"
-   },
-   "b": {
-    "name": "MAKENG BASHERS WORLDWIDE",
-    "short": "makeng-bashers-worldwide"
-   },
-   "sa": 0,
-   "sb": 1,
-   "status": "completed",
-   "event": "Xeno Esports Tournament",
-   "bestOf": 1
-  },
-  {
-   "id": "dota-107337bd1c",
-   "at": "2026-12-15T15:28:28.816Z",
-   "a": {
-    "name": "BLUMIS",
-    "short": "blumis"
-   },
-   "b": {
-    "name": "AloneWolf01",
-    "short": "alonewolf01"
-   },
-   "sa": 0,
-   "sb": 1,
-   "status": "completed",
-   "event": "All Stars League",
-   "bestOf": 1
-  },
-  {
-   "id": "dota-08c6c7aa12",
-   "at": "2026-12-15T15:41:33.130Z",
-   "a": {
-    "name": "CREATIVES",
-    "short": "creatives"
-   },
-   "b": {
-    "name": "Devunation",
-    "short": "devunation"
-   },
-   "sa": 1,
-   "sb": 0,
-   "status": "completed",
-   "event": "Xeno Esports Tournament",
-   "bestOf": 1
-  },
-  {
-   "id": "664429",
-   "at": "2026-12-15T16:00:00.000Z",
-   "a": {
-    "name": "Inner Circle x Insanity",
-    "short": "INC",
-    "logo": "https://api.citoapi.com/img/m/AWc-8KFL8TclSa0qNcyhkJ3LaZdzdAzG7SD65Pyim_VfNuD3BJXbTYCGIKP-_NkHfNrl2dHUnbIErE7Uws4KJ0zU-EkhykhZuFcMyzvv8GGbC4uvw8UaUoeFHhSHVko8Vr2fvy3amfHPDFg1BE2xFQJbjoO88WccHNhS_556_OPgjKk.webp"
-   },
-   "b": {
-    "name": "V",
-    "short": "V",
-    "logo": "https://api.citoapi.com/img/m/AQRLnx41aLo5znWwx8Em_Owl5yr9zrrB3q_o01INwK32-BbREwMG3MO2yaeoVavz15VqgzxJTDhaen81fY86kVV9oFQ_pEBSiqcscW9-UQ.webp"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "EPL Masters IV",
-   "bestOf": 3
-  },
-  {
-   "id": "dota-0d0488dd58",
-   "at": "2026-12-15T16:00:00.000Z",
-   "a": {
-    "name": "Team Synapse",
-    "short": "Synapse",
-    "logo": "https://api.citoapi.com/img/m/ARDj5MVyykCf3U6wYSiTBae3Ek9lzVLe0bUQqKQ6wf69RcSTLgTKY0oWH-xeyzrIphHk6iAcjrczzrS9O-ADwDOsydAT3YMXfU0EcdACc73H8pqk0l15hu0oQzUBOIWWxYiR0dp4kNUmSa1j6CpMov1qmu5-8rYIguWUzcVugYDatY8.webp"
-   },
-   "b": {
-    "name": "Legends Gaming",
-    "short": "Legends",
-    "logo": "https://api.citoapi.com/img/m/AQRLnx41aLo5znWwx8Em_Owl5yr9zrrB3q_o01INwK32-BbREwMG3MO2yaeoVavz15VqgzxJTDhaen81fY86kVV9oFQ_pEBSiqcscW9-UQ.webp"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "Esports Pro Circuit Season 4",
-   "bestOf": 3
-  },
-  {
-   "id": "dota-838aa1efe7",
-   "at": "2026-12-15T16:01:12.549Z",
-   "a": {
-    "name": "Team Malice",
-    "short": "team-malice"
-   },
-   "b": {
-    "name": "Team waste",
-    "short": "team-waste"
-   },
-   "sa": 0,
-   "sb": 1,
-   "status": "completed",
-   "event": "PARI Mixer Cup",
-   "bestOf": 1
-  },
-  {
-   "id": "dota-e808346b43",
-   "at": "2026-12-15T16:26:14.328Z",
-   "a": {
-    "name": "Nova Pulse",
-    "short": "nova-pulse"
-   },
-   "b": {
-    "name": "The Last Titan",
-    "short": "the-last-titan"
-   },
-   "sa": 1,
-   "sb": 2,
-   "status": "completed",
-   "event": "Destiny League 2026 Season 56",
-   "bestOf": 3
-  },
-  {
-   "id": "dota-7cbb0ed828",
-   "at": "2026-12-15T16:52:46.446Z",
-   "a": {
-    "name": "Kirin",
-    "short": "kirin"
-   },
-   "b": {
-    "name": "Cinqueblinks",
-    "short": "cinqueblinks"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "Ultras Dota Pro League 2026-2027 Season 60",
-   "bestOf": 3
-  },
-  {
-   "id": "dota-976792b2a1",
-   "at": "2026-12-15T17:00:00.000Z",
-   "a": {
-    "name": "Spirit Academy",
-    "short": "spirit-academy"
-   },
-   "b": {
-    "name": "Level UP",
-    "short": "LVLUP",
-    "logo": "https://api.citoapi.com/img/m/AX5-ckJo9LrlW3ztD5itSstcThW8U9eq3TdR9OCmPyIsUlaXXVtBZ8JTCSixVwd3Bcpg1Fh_eUR5yF8SUYtoUArVglEsSdVOQYGTjWFzkBjB7BMjmjZ4PvTa8LZpe75lavbY3g1hVtoJ8zy3PSHVXZ5Oyo0HpZY2WTEmyCLkDxi_xg.png"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "CIS Battle",
-   "bestOf": 3
-  },
-  {
-   "id": "dota-122d3e1b58",
-   "at": "2026-12-15T17:13:26.290Z",
-   "a": {
-    "name": "Moonlight Wispers",
-    "short": ""
-   },
-   "b": {
-    "name": "Project Achilles",
-    "short": "project-achilles"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "Mad Dogs League",
-   "bestOf": 3
-  },
-  {
-   "id": "dota-8033bc39d1",
-   "at": "2026-12-15T17:40:51.269Z",
-   "a": {
-    "name": "DISBAND",
-    "short": "disband"
-   },
-   "b": {
-    "name": "BBC",
-    "short": "bbc"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "League of Spirits",
-   "bestOf": 3
-  },
-  {
-   "id": "dota-6ef0aefd5d",
-   "at": "2026-12-15T18:16:16.563Z",
-   "a": {
-    "name": "DINO NUGGETS",
-    "short": "dino-nuggets"
-   },
-   "b": {
-    "name": "Fountain Tourists",
-    "short": "fountain-tourists"
-   },
-   "sa": 1,
-   "sb": 1,
-   "status": "completed",
-   "event": "REINCARNATION - D/A/CH Dota 2 by BEING ESPORTS Season 8",
-   "bestOf": 3
-  },
-  {
-   "id": "dota-e9e55f1238",
-   "at": "2026-12-15T18:33:09.841Z",
-   "a": {
-    "name": "Team misada",
-    "short": "team-misada"
-   },
-   "b": {
-    "name": "Team PRAV TOT KTO DOBR",
-    "short": "team-prav-tot-kto-dobr"
-   },
-   "sa": 0,
-   "sb": 1,
-   "status": "completed",
-   "event": "PARI Mixer Cup",
-   "bestOf": 1
-  },
-  {
-   "id": "dota-92088687c0",
-   "at": "2026-12-15T18:35:37.075Z",
-   "a": {
-    "name": "ГОЛДА",
-    "short": "cito-bff11b56c4"
-   },
-   "b": {
-    "name": "Paseka",
-    "short": "paseka"
-   },
-   "sa": 1,
-   "sb": 0,
-   "status": "completed",
-   "event": "All Stars League",
-   "bestOf": 1
-  },
-  {
-   "id": "dota-91fce9e2a5",
-   "at": "2026-12-15T18:50:20.142Z",
-   "a": {
-    "name": "Prime Legion",
-    "short": ""
-   },
-   "b": {
-    "name": "Freedom Fighters Team",
-    "short": "freedom-fighters-team"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "Mad Dogs League",
-   "bestOf": 3
-  },
-  {
-   "id": "664433",
-   "at": "2026-12-15T19:00:00.000Z",
-   "a": {
-    "name": "Red John",
-    "short": "Red John",
-    "logo": "https://api.citoapi.com/img/m/AQRLnx41aLo5znWwx8Em_Owl5yr9zrrB3q_o01INwK32-BbREwMG3MO2yaeoVavz15VqgzxJTDhaen81fY86kVV9oFQ_pEBSiqcscW9-UQ.webp"
-   },
-   "b": {
-    "name": "V",
-    "short": "V",
-    "logo": "https://api.citoapi.com/img/m/AQRLnx41aLo5znWwx8Em_Owl5yr9zrrB3q_o01INwK32-BbREwMG3MO2yaeoVavz15VqgzxJTDhaen81fY86kVV9oFQ_pEBSiqcscW9-UQ.webp"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "EPL Masters IV",
-   "bestOf": 3
-  },
-  {
-   "id": "dota-79ec4cda0a",
-   "at": "2026-12-15T19:00:25.034Z",
-   "a": {
-    "name": "5 kleine N",
-    "short": "5-kleine-n"
-   },
-   "b": {
-    "name": "Lotus Syndicate",
-    "short": "lotus-syndicate"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "REINCARNATION - D/A/CH Dota 2 by BEING ESPORTS Season 8",
-   "bestOf": 3
-  },
-  {
-   "id": "dota-c013315921",
-   "at": "2026-12-15T19:10:48.809Z",
-   "a": {
-    "name": "Everwood",
-    "short": "everwood"
-   },
-   "b": {
-    "name": "Ghoulmode Academy",
-    "short": "ghoulmode-academy"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "REINCARNATION - D/A/CH Dota 2 by BEING ESPORTS Season 8",
-   "bestOf": 3
-  },
   {
    "id": "dota-2ac1884ae5",
    "at": "2026-12-15T19:14:33.454Z",
@@ -6778,6 +6397,176 @@
    "bestOf": 3
   },
   {
+   "id": "dota-8097101098",
+   "at": "2026-12-22T13:11:50.620Z",
+   "a": {
+    "name": "WXKS",
+    "short": "wxks"
+   },
+   "b": {
+    "name": "GolDen pLane",
+    "short": "golden-plane"
+   },
+   "sa": 1,
+   "sb": 0,
+   "status": "completed",
+   "event": "鹏辉产业园第三届AMER讲伍德比赛",
+   "bestOf": 1
+  },
+  {
+   "id": "dota-8ace742e15",
+   "at": "2026-12-22T13:17:46.148Z",
+   "a": {
+    "name": "Team UFO",
+    "short": "team-ufo"
+   },
+   "b": {
+    "name": "金粉世家",
+    "short": "cito-a984722d5b"
+   },
+   "sa": 1,
+   "sb": 0,
+   "status": "completed",
+   "event": "蔬菜dota联赛",
+   "bestOf": 1
+  },
+  {
+   "id": "dota-d9d6ad0406",
+   "at": "2026-12-22T13:26:06.826Z",
+   "a": {
+    "name": "NTR",
+    "short": "ntr"
+   },
+   "b": {
+    "name": "COS PIG EAT TIGER",
+    "short": "cos-pig-eat-tiger"
+   },
+   "sa": 0,
+   "sb": 1,
+   "status": "completed",
+   "event": "BKB天下第一武道会（2.0）",
+   "bestOf": 1
+  },
+  {
+   "id": "dota-e53f6a7d39",
+   "at": "2026-12-22T13:35:30.582Z",
+   "a": {
+    "name": "chad",
+    "short": "chad"
+   },
+   "b": {
+    "name": "Tidak Siap Turney",
+    "short": "tidak-siap-turney"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "Direbattle Dota 2 Circuit",
+   "bestOf": 2
+  },
+  {
+   "id": "dota-4424d395fa",
+   "at": "2026-12-22T13:58:19.223Z",
+   "a": {
+    "name": "Team zultrew",
+    "short": "team-zultrew"
+   },
+   "b": {
+    "name": "Team maloydotos",
+    "short": "team-maloydotos"
+   },
+   "sa": 0,
+   "sb": 1,
+   "status": "completed",
+   "event": "PARI Mixer Cup",
+   "bestOf": 1
+  },
+  {
+   "id": "dota-79e1a1a487",
+   "at": "2026-12-22T14:04:58.376Z",
+   "a": {
+    "name": "566788",
+    "short": "566788"
+   },
+   "b": {
+    "name": "GolDen pLane",
+    "short": "golden-plane"
+   },
+   "sa": 0,
+   "sb": 1,
+   "status": "completed",
+   "event": "鹏辉产业园第三届AMER讲伍德比赛",
+   "bestOf": 1
+  },
+  {
+   "id": "dota-be3b32c379",
+   "at": "2026-12-22T14:10:43.639Z",
+   "a": {
+    "name": "anak bawang",
+    "short": "anak-bawang"
+   },
+   "b": {
+    "name": "Kicked Player",
+    "short": "kicked-player"
+   },
+   "sa": 1,
+   "sb": 1,
+   "status": "completed",
+   "event": "Direbattle Dota 2 Circuit",
+   "bestOf": 2
+  },
+  {
+   "id": "dota-2743103d29",
+   "at": "2026-12-22T14:24:11.835Z",
+   "a": {
+    "name": "有捷选杰",
+    "short": "cito-47f6538bb1"
+   },
+   "b": {
+    "name": "中坚联合",
+    "short": "cito-a205c59f54"
+   },
+   "sa": 1,
+   "sb": 0,
+   "status": "completed",
+   "event": "破晓之峰联赛",
+   "bestOf": 1
+  },
+  {
+   "id": "dota-9b72d655c1",
+   "at": "2026-12-22T14:41:57.386Z",
+   "a": {
+    "name": "Wiser Warriors",
+    "short": "wiser-warriors"
+   },
+   "b": {
+    "name": "The Last Titan",
+    "short": "the-last-titan"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "Destiny League 2026 Season 56",
+   "bestOf": 3
+  },
+  {
+   "id": "dota-6d6bf04fc1",
+   "at": "2026-12-22T15:43:18.356Z",
+   "a": {
+    "name": "Team Buter",
+    "short": "team-buter"
+   },
+   "b": {
+    "name": "Team nettsystemsad",
+    "short": "team-nettsystemsad"
+   },
+   "sa": 0,
+   "sb": 1,
+   "status": "completed",
+   "event": "PARI Mixer Cup",
+   "bestOf": 1
+  },
+  {
    "id": "664881",
    "at": "2026-12-22T16:00:00.000Z",
    "a": {
@@ -6790,11 +6579,185 @@
     "short": "Z10",
     "logo": "https://api.citoapi.com/img/m/AbkFTgms0lmGxhaHkx3AYiUozstqnltPqGZTzEAKQyNfm-06LFFlv_KjIGwebaM9goihHWvtDp9r8KVPnoWYpXI7V0tR2XUM720C9x2wVh1bBCGcnd7YX9_MtiLd04ZHOwRrfQSbh59wjvRwU8rRcjFvc6i_C1q1eZ42wvhorCNS5oE.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 1,
+   "status": "completed",
    "event": "EPL Masters IV",
+   "bestOf": 1
+  },
+  {
+   "id": "664877",
+   "at": "2026-12-22T16:00:00.000Z",
+   "a": {
+    "name": "Huligani",
+    "short": "Huligani",
+    "logo": "https://api.citoapi.com/img/m/AR19UU6vmJXp5-pOU-HvcUdI7E862nmb7KRDNQl8b6reJHd2CZIyOr1lrfiUx5tHKsddam1xOekZ-NMtZQllQG09QFs-Jyb-KzveEX7Bhs7miWgrSaNzUGX_7Z84ne5BfXoYhHbxWJGzVPicYrFhHam4clc7lH5p4a-KBcJ6-XglahA.webp"
+   },
+   "b": {
+    "name": "Team Synapse",
+    "short": "Synapse",
+    "logo": "https://api.citoapi.com/img/m/ARDj5MVyykCf3U6wYSiTBae3Ek9lzVLe0bUQqKQ6wf69RcSTLgTKY0oWH-xeyzrIphHk6iAcjrczzrS9O-ADwDOsydAT3YMXfU0EcdACc73H8pqk0l15hu0oQzUBOIWWxYiR0dp4kNUmSa1j6CpMov1qmu5-8rYIguWUzcVugYDatY8.webp"
+   },
+   "sa": 1,
+   "sb": 0,
+   "status": "completed",
+   "event": "EPL Masters IV",
+   "bestOf": 1
+  },
+  {
+   "id": "dota-474dd0e546",
+   "at": "2026-12-22T16:03:51.772Z",
+   "a": {
+    "name": "Zero Tenacity",
+    "short": "Z10",
+    "logo": "https://api.citoapi.com/img/m/AbkFTgms0lmGxhaHkx3AYiUozstqnltPqGZTzEAKQyNfm-06LFFlv_KjIGwebaM9goihHWvtDp9r8KVPnoWYpXI7V0tR2XUM720C9x2wVh1bBCGcnd7YX9_MtiLd04ZHOwRrfQSbh59wjvRwU8rRcjFvc6i_C1q1eZ42wvhorCNS5oE.webp"
+   },
+   "b": {
+    "name": "LVL UP",
+    "short": "lvl-up"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "PREMIER SERIES 2",
    "bestOf": 3
+  },
+  {
+   "id": "dota-d4a966c152",
+   "at": "2026-12-22T16:10:18.512Z",
+   "a": {
+    "name": "LV United",
+    "short": "lv-united"
+   },
+   "b": {
+    "name": "Lunar Vibes",
+    "short": "lunar-vibes"
+   },
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
+   "event": "Destiny League 2026 Season 56",
+   "bestOf": 3
+  },
+  {
+   "id": "dota-ad545d1ca3",
+   "at": "2026-12-22T16:26:23.362Z",
+   "a": {
+    "name": "Stray228 Team",
+    "short": "stray228-team"
+   },
+   "b": {
+    "name": "gpk Team",
+    "short": "gpk",
+    "logo": "https://api.citoapi.com/img/m/Ac_7uUxAFlxKrk9ZnGzqVi2gtYd9DCSdtxqKR2LRv_KH-2osOB4u3hBwpSdFRan7FHFJrZ-ZBvwUfkTW5sP1neIBVT9RbFiS2g3cpkTYtZHwKLtH-Gbmstbj2Z3eCKlB0lX-Z3siQ9TdLgYsWUaNKPBU3AC5lWOo5yT0_HC17nQJJBQ.webp"
+   },
+   "sa": 3,
+   "sb": 0,
+   "status": "completed",
+   "event": "1win Streamers League #4",
+   "bestOf": 5
+  },
+  {
+   "id": "dota-94a14d8e07",
+   "at": "2026-12-22T17:02:30.001Z",
+   "a": {
+    "name": "Team playas",
+    "short": "team-playas"
+   },
+   "b": {
+    "name": "Team Asanjeles",
+    "short": "team-asanjeles"
+   },
+   "sa": 0,
+   "sb": 1,
+   "status": "completed",
+   "event": "PARI Mixer Cup",
+   "bestOf": 1
+  },
+  {
+   "id": "dota-a4dc3c7345",
+   "at": "2026-12-22T17:21:38.642Z",
+   "a": {
+    "name": "Prime Legion",
+    "short": ""
+   },
+   "b": {
+    "name": "Freedom Fighters Team",
+    "short": "freedom-fighters-team"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "Mad Dogs League",
+   "bestOf": 3
+  },
+  {
+   "id": "dota-b96d0f93c1",
+   "at": "2026-12-22T17:53:41.202Z",
+   "a": {
+    "name": "Cream Esports",
+    "short": "cream-esports"
+   },
+   "b": {
+    "name": "Sin Talento LV",
+    "short": "sin-talento-lv"
+   },
+   "sa": 0,
+   "sb": 1,
+   "status": "completed",
+   "event": "GIOR DOTA",
+   "bestOf": 1
+  },
+  {
+   "id": "dota-98420a2eba",
+   "at": "2026-12-22T18:01:25.412Z",
+   "a": {
+    "name": "SOS Esports",
+    "short": "sos-esports"
+   },
+   "b": {
+    "name": "Die Erfinder",
+    "short": "die-erfinder"
+   },
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
+   "event": "REINCARNATION - D/A/CH Dota 2 by BEING ESPORTS Season 8",
+   "bestOf": 3
+  },
+  {
+   "id": "dota-ffa08b22c9",
+   "at": "2026-12-22T18:08:51.607Z",
+   "a": {
+    "name": "Team Ronaldo",
+    "short": "team-ronaldo"
+   },
+   "b": {
+    "name": "Team ca",
+    "short": "team-ca"
+   },
+   "sa": 1,
+   "sb": 0,
+   "status": "completed",
+   "event": "PARI Mixer Cup",
+   "bestOf": 1
+  },
+  {
+   "id": "dota-b6f16ff8b6",
+   "at": "2026-12-22T18:52:52.319Z",
+   "a": {
+    "name": "ONLYFANS",
+    "short": "onlyfans"
+   },
+   "b": {
+    "name": "Legacy",
+    "short": "legacy"
+   },
+   "sa": 0,
+   "sb": 1,
+   "status": "completed",
+   "event": "Dota 2 Community League",
+   "bestOf": 1
   },
   {
    "id": "664871",
@@ -6809,11 +6772,62 @@
     "short": "Z10",
     "logo": "https://api.citoapi.com/img/m/AbkFTgms0lmGxhaHkx3AYiUozstqnltPqGZTzEAKQyNfm-06LFFlv_KjIGwebaM9goihHWvtDp9r8KVPnoWYpXI7V0tR2XUM720C9x2wVh1bBCGcnd7YX9_MtiLd04ZHOwRrfQSbh59wjvRwU8rRcjFvc6i_C1q1eZ42wvhorCNS5oE.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "EPL Masters IV",
    "bestOf": 3
+  },
+  {
+   "id": "dota-31bdd18b54",
+   "at": "2026-12-22T19:03:18.531Z",
+   "a": {
+    "name": "Moonlight Wispers",
+    "short": ""
+   },
+   "b": {
+    "name": "Project Achilles",
+    "short": "project-achilles"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "Mad Dogs League",
+   "bestOf": 3
+  },
+  {
+   "id": "dota-93f996c3f5",
+   "at": "2026-12-22T19:11:44.339Z",
+   "a": {
+    "name": "Team AMG",
+    "short": "team-amg"
+   },
+   "b": {
+    "name": "NO DRAMA",
+    "short": "no-drama"
+   },
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
+   "event": "REINCARNATION - D/A/CH Dota 2 by BEING ESPORTS Season 8",
+   "bestOf": 3
+  },
+  {
+   "id": "dota-f1be46d278",
+   "at": "2026-12-22T19:23:05.513Z",
+   "a": {
+    "name": "Team altywka",
+    "short": "team-altywka"
+   },
+   "b": {
+    "name": "Team Murl",
+    "short": "team-murl"
+   },
+   "sa": 0,
+   "sb": 1,
+   "status": "completed",
+   "event": "PARI Mixer Cup",
+   "bestOf": 1
   },
   {
    "id": "664375",
@@ -6884,25 +6898,6 @@
     "name": "MODUS",
     "short": "MODUS",
     "logo": "https://api.citoapi.com/img/m/AQpTzymeu8ny3Y1D_QqsweM7Ghy_YFV8Bw8e95lD7DY5WGqd2WCH9RrjP6FlcfBfAgHdvs-Ex7MDODfToVnw4Xpbi-cyLbY5LM_ozurRigxfMhscQ9uUpcwlF-ZtYayxaLKi4a8JQDvah7myUQSo63CorTtOzi5qHJXPouDkFDe-688.webp"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "EPL Masters IV",
-   "bestOf": 3
-  },
-  {
-   "id": "664877",
-   "at": "2026-12-23T16:00:00.000Z",
-   "a": {
-    "name": "Huligani",
-    "short": "Huligani",
-    "logo": "https://api.citoapi.com/img/m/AR19UU6vmJXp5-pOU-HvcUdI7E862nmb7KRDNQl8b6reJHd2CZIyOr1lrfiUx5tHKsddam1xOekZ-NMtZQllQG09QFs-Jyb-KzveEX7Bhs7miWgrSaNzUGX_7Z84ne5BfXoYhHbxWJGzVPicYrFhHam4clc7lH5p4a-KBcJ6-XglahA.webp"
-   },
-   "b": {
-    "name": "Team Synapse",
-    "short": "Synapse",
-    "logo": "https://api.citoapi.com/img/m/ARDj5MVyykCf3U6wYSiTBae3Ek9lzVLe0bUQqKQ6wf69RcSTLgTKY0oWH-xeyzrIphHk6iAcjrczzrS9O-ADwDOsydAT3YMXfU0EcdACc73H8pqk0l15hu0oQzUBOIWWxYiR0dp4kNUmSa1j6CpMov1qmu5-8rYIguWUzcVugYDatY8.webp"
    },
    "sa": null,
    "sb": null,

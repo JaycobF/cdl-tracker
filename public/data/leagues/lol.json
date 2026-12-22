@@ -1,96 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-22T08:36:37.204Z",
+ "updated": "2026-12-22T21:31:21.345Z",
  "upcomingFetched": "2026-12-22T01:53:57.752Z",
- "recentFetched": "2026-12-22T08:36:37.204Z",
+ "recentFetched": "2026-12-22T21:31:21.345Z",
  "matches": [
-  {
-   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-2-1-39181be97f1a",
-   "at": "2026-12-01T15:00:00.000Z",
-   "a": {
-    "name": "Desqualificats",
-    "short": "desqualificats"
-   },
-   "b": {
-    "name": "Pilates &amp; Matcha",
-    "short": "pilates-amp-matcha"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "ElmiilloR Invitational Cup 2026",
-   "bestOf": 2
-  },
-  {
-   "id": "lol-off-rivals-league-2026-season-season-2-playoffs-round-3-1-097cd79118e3",
-   "at": "2026-12-01T17:00:00.000Z",
-   "a": {
-    "name": "Turbo Gaming",
-    "short": "turbo-gaming"
-   },
-   "b": {
-    "name": "Lund Esports Organization OGs",
-    "short": "LUND-ESPORTS-ORGANIZ"
-   },
-   "sa": 3,
-   "sb": 2,
-   "status": "completed",
-   "event": "RIVALS LEAGUE Season 2 Playoffs",
-   "bestOf": 5
-  },
-  {
-   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-2-2-4ec706e782ca",
-   "at": "2026-12-01T17:00:00.000Z",
-   "a": {
-    "name": "Sakura",
-    "short": "sakura"
-   },
-   "b": {
-    "name": "El Reinado Del Terror",
-    "short": "el-reinado-del-terror"
-   },
-   "sa": 1,
-   "sb": 1,
-   "status": "completed",
-   "event": "ElmiilloR Invitational Cup 2026",
-   "bestOf": 2
-  },
-  {
-   "id": "lol-off-lpls5-vfb-stuttgart-vs-fsk-2026-12-01-024e834e94c1",
-   "at": "2026-12-01T18:00:00.000Z",
-   "a": {
-    "name": "VfB Stuttgart",
-    "short": "VFB",
-    "logo": "https://api.citoapi.com/img/m/AXlXaXeWl4JKzKw14jVhWg6WRVxK1xL3NJI8d9lIx2jjM0vn8Ap_BTLyj2mOaDr6S8IkkaJ3D-C21Vdqpbk6CFabc3Ob054qieeF8rvE3Yvr-iC9rq8.png"
-   },
-   "b": {
-    "name": "Forsaken",
-    "short": "FSK",
-    "logo": "https://api.citoapi.com/img/m/AbEBLyD0FGFm7xo3dX19neuEsmf4_p2WhnOs5J6D22CcVqJLhnkYyo_lr5pb-z4fPukPhi2PB_N6nGE8czbUMbcEsv1PKufvwd_G1I630Z5plzSJScBjpNuihvwJEx_v.png"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "Legends Premier League Season 5",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-2-3-d9775cc24d78",
-   "at": "2026-12-01T19:00:00.000Z",
-   "a": {
-    "name": "Los Chavalines",
-    "short": "los-chavalines"
-   },
-   "b": {
-    "name": "Quesazos",
-    "short": "quesazos"
-   },
-   "sa": 1,
-   "sb": 1,
-   "status": "completed",
-   "event": "ElmiilloR Invitational Cup 2026",
-   "bestOf": 2
-  },
   {
    "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-2-4-f5e547147ee8",
    "at": "2026-12-02T15:00:00.000Z",
@@ -1911,9 +1824,9 @@
     "short": "VLR",
     "logo": "https://api.citoapi.com/img/m/AeK-4P9Ovm3k8Zv7-G2QFlnmLUAIkS4OoMQaFG6DoFtCjLNe5Kk0K4L1GLy8zYklZabaO-BwXJxY4TKiDQnIvSEe8Edg_Dun35tK4R0AuAkFQ0__gafejMlDZ7tE2r0.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "Legends Premier League Season 6",
    "bestOf": 3
   },
@@ -1930,9 +1843,9 @@
     "short": "BBK",
     "logo": "https://api.citoapi.com/img/m/AfvmCHO-RZ24-ovymvj7bzf6S8H5oAYwlWXgo6MzTW0YsfNr8hVVcKzQOOJoxrUVCho1jQx8V3KzIm5jmuup-I84fmDaTM60mw-JdUi0l5AU_e43lkDSmQ.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "Legends Premier League Season 6",
    "bestOf": 3
   },
@@ -1949,9 +1862,9 @@
     "short": "WLG",
     "logo": "https://api.citoapi.com/img/m/AWevJ4R0zw3buILKYk4HebuSUyTc4TJBffGhY2zLF8voYARbPo0vvsXjvJq-mNYE0iywgUfk2e4XLZANvlg7unlENGjwNlkNM6ZTwQ.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "Legends Premier League Season 6",
    "bestOf": 3
   },
@@ -1968,9 +1881,9 @@
     "short": "GOB",
     "logo": "https://api.citoapi.com/img/m/AZoNSK2iSD0xDqyc2-EZv26S9P_HmP1fGbrkqehsCJ4s-E4XxDgish3yrbIHkZNdypGV85NPSGD_azVFLMmXHasPWh6LpoMNH5eDRaH2lGPMDSmVUGpg_RU.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
    "event": "Legends Premier League Season 6",
    "bestOf": 3
   },

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T16:12:39.789Z",
+ "at": "2026-12-22T21:31:21.345Z",
  "leagues": {
   "cdl": {
    "ok": true,
@@ -7,26 +7,71 @@
   },
   "lol": {
    "ok": true,
-   "requests": []
+   "requests": [
+    {
+     "path": "/lol/schedule/results",
+     "ok": true,
+     "shape": {
+      "top": "success,count,total,hasMore,filters,data",
+      "count": 50,
+      "firstKeys": [
+       "matchId",
+       "tournamentId",
+       "tournament",
+       "blockName",
+       "round",
+       "state",
+       "strategy",
+       "startTime",
+       "endTime",
+       "winnerSlug",
+       "teams",
+       "gameCount"
+      ],
+      "nested": {
+       "tournament": [
+        "tournamentId",
+        "name",
+        "slug",
+        "league"
+       ],
+       "teams": [
+        "[array]",
+        "slug",
+        "name",
+        "shortName",
+        "logoUrl",
+        "score",
+        "outcome"
+       ]
+      }
+     }
+    }
+   ]
   },
   "cs2": {
    "ok": true,
+   "requests": []
+  },
+  "dota2": {
+   "ok": true,
    "requests": [
     {
-     "path": "/cs2/matches/recent",
+     "path": "/dota2/matches/recent",
      "ok": true,
      "shape": {
       "top": "success,data,meta",
-      "count": 50,
+      "count": 25,
       "firstKeys": [
-       "entityType",
        "id",
-       "eventId",
-       "eventName",
-       "eventSlug",
+       "tournamentId",
+       "tournamentName",
+       "tournamentSlug",
        "stageName",
+       "roundName",
+       "groupName",
+       "matchNumber",
        "startsAt",
-       "endsAt",
        "bestOf",
        "status",
        "team1Id",
@@ -36,122 +81,71 @@
        "team1Score",
        "team2Score",
        "winnerTeamId",
-       "vetoOrder",
+       "matchResult",
        "source",
        "lastSyncedAt",
-       "lastVerified",
-       "confidence",
-       "event",
+       "tournament",
        "team1",
-       "team2"
+       "team2",
+       "games"
       ],
       "nested": {
-       "vetoOrder": [
-        "[array]",
-        "map",
-        "order",
-        "action",
-        "teamId",
-        "teamName",
-        "mapName",
-        "mapNumber",
-        "played"
-       ],
-       "event": [
+       "tournament": [
         "id",
         "name",
         "slug",
         "imageUrl",
-        "bannerImageUrl",
         "prizePool",
         "currency",
-        "tier",
-        "prestigeScore",
-        "status",
-        "region",
         "startsAt",
         "endsAt",
-        "eventId",
-        "logoUrl"
+        "status",
+        "source",
+        "lastSyncedAt"
        ],
        "team1": [
         "id",
         "name",
+        "tag",
         "slug",
-        "teamTag",
-        "logoUrl",
+        "imageUrl",
         "countryName",
         "countryCode",
         "worldRanking",
-        "worldRankingStatus",
-        "vrsRanking",
-        "vrsRankingStatus",
-        "vrsRegion",
-        "logoIsPlaceholder"
+        "source",
+        "lastSyncedAt"
        ],
        "team2": [
         "id",
         "name",
+        "tag",
         "slug",
-        "teamTag",
-        "logoUrl",
+        "imageUrl",
         "countryName",
         "countryCode",
         "worldRanking",
-        "alternateLogoUrl",
-        "darkUiLogoUrl",
-        "worldRankingStatus",
-        "vrsRanking",
-        "vrsRankingStatus",
-        "vrsRegion",
-        "logoIsPlaceholder"
+        "source",
+        "lastSyncedAt"
        ],
-       "maps": [
+       "games": [
         "[array]",
         "id",
         "matchId",
-        "mapNumber",
-        "mapName",
-        "status",
-        "team1Score",
-        "team2Score",
-        "team1Halves",
-        "team2Halves",
+        "gameNumber",
+        "result",
+        "duration",
+        "radiantTeamId",
+        "direTeamId",
         "winnerTeamId",
-        "durationRounds",
         "lastSyncedAt",
-        "mapImageUrl",
-        "pickTeamId",
-        "objectiveStats",
-        "mapNameCanonical",
-        "imageUrl",
-        "coverImageUrl",
-        "resultType",
-        "resultStatus",
-        "isForfeit",
-        "forfeitStage",
-        "roundsPlayed",
-        "statsEligible",
-        "unavailableReason"
-       ],
-       "availableSubresources": [
-        "[array]"
-       ],
-       "unavailableSubresources": [
-        "[array]"
-       ],
-       "unavailableFields": [],
-       "dataAvailability": [
-        "playerStats"
+        "map_started_at",
+        "draft_completed_at",
+        "dotaMatchId"
        ]
       }
      }
     }
    ]
-  },
-  "dota2": {
-   "ok": true,
-   "requests": []
   }
  }
 }
