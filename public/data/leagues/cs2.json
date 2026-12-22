@@ -1,46 +1,9 @@
 {
  "id": "cs2",
- "updated": "2026-12-21T19:42:24.629Z",
- "upcomingFetched": "2026-12-20T20:08:17.568Z",
+ "updated": "2026-12-22T01:53:57.752Z",
+ "upcomingFetched": "2026-12-22T01:53:57.752Z",
  "recentFetched": "2026-12-21T19:42:24.629Z",
  "matches": [
-  {
-   "id": "cs2-match-2401025",
-   "at": "2026-12-06T14:00:00.000Z",
-   "a": {
-    "name": "TYLOO",
-    "short": "TYLOO",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/992d90188ac05d285d7a556d8f11dad9.svg"
-   },
-   "b": {
-    "name": "Kaleido",
-    "short": "KALEIDO",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/cd731f9358cafa3914caa68ae62b1f40.webp"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2401026",
-   "at": "2026-12-06T14:00:00.000Z",
-   "a": {
-    "name": "Avengers",
-    "short": "AVENGERS"
-   },
-   "b": {
-    "name": "Morningstar",
-    "short": "MORNINGS",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/c25eb3b864b3a71da8c842f225be45f2.webp"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
-   "bestOf": 3
-  },
   {
    "id": "cs2-match-2401027",
    "at": "2026-12-06T14:00:00.000Z",
@@ -7283,6 +7246,25 @@
    "bestOf": 3
   },
   {
+   "id": "cs2-match-2401113",
+   "at": "2026-12-22T09:00:00.000Z",
+   "a": {
+    "name": "NT",
+    "short": "NT",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/c9ed4ead309c4ae64bff189a4387df23.webp"
+   },
+   "b": {
+    "name": "Glitch",
+    "short": "GLITCH",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/b8432597e7712b7776531923d595defe.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "European Pro League Series 11",
+   "bestOf": 3
+  },
+  {
    "id": "cs2-match-2401412",
    "at": "2026-12-23T06:00:00.000Z",
    "a": {
@@ -7298,7 +7280,7 @@
    "sb": null,
    "status": "upcoming",
    "event": "MySkill LG UltraGear 1000 Hz Cup 2026",
-   "bestOf": 3
+   "bestOf": 1
   },
   {
    "id": "cs2-match-2401413",
@@ -7315,7 +7297,7 @@
    "sb": null,
    "status": "upcoming",
    "event": "MySkill LG UltraGear 1000 Hz Cup 2026",
-   "bestOf": 3
+   "bestOf": 1
   },
   {
    "id": "cs2-match-2401417",
@@ -7334,7 +7316,7 @@
    "sb": null,
    "status": "upcoming",
    "event": "MySkill LG UltraGear 1000 Hz Cup 2026",
-   "bestOf": 3
+   "bestOf": 1
   },
   {
    "id": "cs2-match-2401418",
@@ -7353,7 +7335,26 @@
    "sb": null,
    "status": "upcoming",
    "event": "MySkill LG UltraGear 1000 Hz Cup 2026",
-   "bestOf": 3
+   "bestOf": 1
+  },
+  {
+   "id": "cs2-match-2401114",
+   "at": "2026-12-23T09:00:00.000Z",
+   "a": {
+    "name": "Fire Flux",
+    "short": "FIREFLUX",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/a7c86e27844633ce357b2577e10240b5.webp"
+   },
+   "b": {
+    "name": "NAVI Junior",
+    "short": "NJ",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/32a0d6fec7440beb8d7b356bbdc06fbc.svg"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "European Pro League Series 11",
+   "bestOf": 5
   },
   {
    "id": "cs2-match-2401259",
