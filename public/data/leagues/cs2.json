@@ -1,8 +1,8 @@
 {
  "id": "cs2",
- "updated": "2026-12-22T16:12:39.789Z",
- "upcomingFetched": "2026-12-22T01:53:57.752Z",
- "recentFetched": "2026-12-22T16:12:39.789Z",
+ "updated": "2026-12-23T08:29:35.274Z",
+ "upcomingFetched": "2026-12-23T08:29:35.274Z",
+ "recentFetched": "2026-12-23T08:29:35.274Z",
  "matches": [
   {
    "id": "cs2-match-2400844",
@@ -7277,9 +7277,9 @@
     "name": "Elimai",
     "short": "ELIMAI"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 0,
+   "status": "completed",
    "event": "MySkill LG UltraGear 1000 Hz Cup 2026",
    "bestOf": 1
   },
@@ -7294,9 +7294,9 @@
     "name": "DNK",
     "short": "DNK"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 1,
+   "status": "completed",
    "event": "MySkill LG UltraGear 1000 Hz Cup 2026",
    "bestOf": 1
   },
@@ -7313,9 +7313,9 @@
     "short": "CE",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/9caac235eb8b82959b031a5a734a7d20.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 0,
+   "status": "completed",
    "event": "MySkill LG UltraGear 1000 Hz Cup 2026",
    "bestOf": 1
   },
@@ -7332,9 +7332,9 @@
     "short": "Y27",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/a2661e6610fdde3b7db36d11af7754cf.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 1,
+   "status": "completed",
    "event": "MySkill LG UltraGear 1000 Hz Cup 2026",
    "bestOf": 1
   },
@@ -7354,7 +7354,7 @@
    "sa": null,
    "sb": null,
    "status": "upcoming",
-   "event": "European Pro League Series 11",
+   "event": "European Pro League Series 10undefined",
    "bestOf": 5
   },
   {
