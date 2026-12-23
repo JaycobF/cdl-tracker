@@ -1,159 +1,9 @@
 {
  "id": "cs2",
- "updated": "2026-12-23T08:29:35.274Z",
+ "updated": "2026-12-23T21:13:37.379Z",
  "upcomingFetched": "2026-12-23T08:29:35.274Z",
- "recentFetched": "2026-12-23T08:29:35.274Z",
+ "recentFetched": "2026-12-23T21:13:37.379Z",
  "matches": [
-  {
-   "id": "cs2-match-2400844",
-   "at": "2026-12-06T15:00:00.000Z",
-   "a": {
-    "name": "Phantom",
-    "short": "PHANTOM",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/efa259edfdf9754d171e7d54624b9bb3.webp"
-   },
-   "b": {
-    "name": "Hype Tech",
-    "short": "HYPETECH",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/7d2f0d3baa778050042bcc08c585e334.png"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "CCT 2026 Europe Series 16",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2401072",
-   "at": "2026-12-06T16:30:00.000Z",
-   "a": {
-    "name": "Fire Flux",
-    "short": "FIREFLUX",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/a7c86e27844633ce357b2577e10240b5.webp"
-   },
-   "b": {
-    "name": "Spirit Academy Green",
-    "short": "SAG"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "ESEA Advanced Season 59 Europe",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400696",
-   "at": "2026-12-06T16:33:59.126Z",
-   "a": {
-    "name": "Nuclear TigeRES",
-    "short": "NT",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/2c776ce246629823be711ca0572b57d1.webp"
-   },
-   "b": {
-    "name": "33",
-    "short": "33",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/4cb113879694b523b9c748c4006faec1.webp"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "CCT 2026 Europe Series 15",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400845",
-   "at": "2026-12-06T18:00:00.000Z",
-   "a": {
-    "name": "Butterfly",
-    "short": "BUTTERFL",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/fdd1f8a41c1042ac4139dd5a00d58c61.webp"
-   },
-   "b": {
-    "name": "ex-RUSTEC",
-    "short": "EXRUSTEC"
-   },
-   "sa": 1,
-   "sb": 2,
-   "status": "completed",
-   "event": "CCT 2026 Europe Series 16",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400697",
-   "at": "2026-12-06T18:49:29.981Z",
-   "a": {
-    "name": "INFINITE",
-    "short": "INFINITE",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/5ee730483d936e6e2873dbf45f963495.webp"
-   },
-   "b": {
-    "name": "UNiTY",
-    "short": "UNITY",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/963106ee965e1a1995de49bdbb86b762.webp"
-   },
-   "sa": 1,
-   "sb": 2,
-   "status": "completed",
-   "event": "CCT 2026 Europe Series 15",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400975",
-   "at": "2026-12-06T21:59:16.344Z",
-   "a": {
-    "name": "paiN",
-    "short": "PAIN",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/536b1fd4a83fbd5eb935e2d08bc51ab6.svg"
-   },
-   "b": {
-    "name": "Turma do Pagode",
-    "short": "TDP",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/9faad0ffb991f6db081aadbedfc0c855.webp"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 South America Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400976",
-   "at": "2026-12-06T21:59:18.595Z",
-   "a": {
-    "name": "AXORFY",
-    "short": "AXORFY",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/dce83a8f3ece977c2acb442443621138.webp"
-   },
-   "b": {
-    "name": "ALKA",
-    "short": "ALKA",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/f988514bd669e5568531ed83f320a56a.webp"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 South America Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400974",
-   "at": "2026-12-06T21:59:37.068Z",
-   "a": {
-    "name": "DENDELE",
-    "short": "DENDELE",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/bdd130b51327ab22bcd342bca67e4608.webp"
-   },
-   "b": {
-    "name": "ShindeN",
-    "short": "SHINDEN",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/5aecf8211fe6e34bd1c4863d1c2665ba.webp"
-   },
-   "sa": 1,
-   "sb": 2,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 South America Cup 4",
-   "bestOf": 3
-  },
   {
    "id": "cs2-match-2400977",
    "at": "2026-12-06T21:59:58.643Z",
@@ -7339,8 +7189,81 @@
    "bestOf": 1
   },
   {
+   "id": "cs2-match-2401414",
+   "at": "2026-12-23T07:00:00.000Z",
+   "a": {
+    "name": "LUNTIKI",
+    "short": "LUNTIKI",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0174f39ec144cec4b79ee0e97931bf32.webp"
+   },
+   "b": {
+    "name": "DNK",
+    "short": "DNK"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "MySkill LG UltraGear 1000 Hz Cup 2026",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401419",
+   "at": "2026-12-23T07:00:00.000Z",
+   "a": {
+    "name": "DEPO",
+    "short": "DEPO",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/a0077ebb625a1fb4b967642061e92902.webp"
+   },
+   "b": {
+    "name": "Y27",
+    "short": "Y27",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/a2661e6610fdde3b7db36d11af7754cf.webp"
+   },
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
+   "event": "MySkill LG UltraGear 1000 Hz Cup 2026",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401420",
+   "at": "2026-12-23T07:00:00.000Z",
+   "a": {
+    "name": "Chaos Enforcers",
+    "short": "CE",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/9caac235eb8b82959b031a5a734a7d20.webp"
+   },
+   "b": {
+    "name": "WW",
+    "short": "WW",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0bbc226567b97583ea036a6f49563f75.webp"
+   },
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
+   "event": "MySkill LG UltraGear 1000 Hz Cup 2026",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401415",
+   "at": "2026-12-23T08:00:00.000Z",
+   "a": {
+    "name": "Elimai",
+    "short": "ELIMAI"
+   },
+   "b": {
+    "name": "alienn academy",
+    "short": "AA"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "MySkill LG UltraGear 1000 Hz Cup 2026",
+   "bestOf": 3
+  },
+  {
    "id": "cs2-match-2401114",
-   "at": "2026-12-23T09:00:00.000Z",
+   "at": "2026-12-23T08:57:33.513Z",
    "a": {
     "name": "Fire Flux",
     "short": "FIREFLUX",
@@ -7351,11 +7274,84 @@
     "short": "NJ",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/32a0d6fec7440beb8d7b356bbdc06fbc.svg"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "European Pro League Series 10undefined",
+   "sa": 3,
+   "sb": 0,
+   "status": "completed",
+   "event": "European Pro League Series 11",
    "bestOf": 5
+  },
+  {
+   "id": "cs2-match-2401421",
+   "at": "2026-12-23T10:00:00.000Z",
+   "a": {
+    "name": "DEPO",
+    "short": "DEPO",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/a0077ebb625a1fb4b967642061e92902.webp"
+   },
+   "b": {
+    "name": "WW",
+    "short": "WW",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0bbc226567b97583ea036a6f49563f75.webp"
+   },
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
+   "event": "MySkill LG UltraGear 1000 Hz Cup 2026",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401416",
+   "at": "2026-12-23T10:00:00.000Z",
+   "a": {
+    "name": "DNK",
+    "short": "DNK"
+   },
+   "b": {
+    "name": "Elimai",
+    "short": "ELIMAI"
+   },
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
+   "event": "MySkill LG UltraGear 1000 Hz Cup 2026",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401422",
+   "at": "2026-12-23T13:00:00.000Z",
+   "a": {
+    "name": "LUNTIKI",
+    "short": "LUNTIKI",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0174f39ec144cec4b79ee0e97931bf32.webp"
+   },
+   "b": {
+    "name": "WW",
+    "short": "WW",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0bbc226567b97583ea036a6f49563f75.webp"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "MySkill LG UltraGear 1000 Hz Cup 2026",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401423",
+   "at": "2026-12-23T13:00:00.000Z",
+   "a": {
+    "name": "Y27",
+    "short": "Y27",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/a2661e6610fdde3b7db36d11af7754cf.webp"
+   },
+   "b": {
+    "name": "Elimai",
+    "short": "ELIMAI"
+   },
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
+   "event": "MySkill LG UltraGear 1000 Hz Cup 2026",
+   "bestOf": 3
   },
   {
    "id": "cs2-match-2401259",
