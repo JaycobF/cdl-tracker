@@ -1,26 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-23T08:29:35.274Z",
+ "updated": "2026-12-23T15:57:49.794Z",
  "upcomingFetched": "2026-12-23T08:29:35.274Z",
- "recentFetched": "2026-12-22T21:31:21.345Z",
+ "recentFetched": "2026-12-23T15:57:49.794Z",
  "matches": [
-  {
-   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-2-4-f5e547147ee8",
-   "at": "2026-12-02T15:00:00.000Z",
-   "a": {
-    "name": "Coi",
-    "short": "coi"
-   },
-   "b": {
-    "name": "Los Xokeros",
-    "short": "los-xokeros"
-   },
-   "sa": 1,
-   "sb": 1,
-   "status": "completed",
-   "event": "ElmiilloR Invitational Cup 2026",
-   "bestOf": 2
-  },
   {
    "id": "lol-off-lpls5-arctic-pandas-oy-vs-regnum4games-2026-12-02-7da9e35faf95",
    "at": "2026-12-02T18:00:00.000Z",
@@ -1899,9 +1882,9 @@
     "short": "TP",
     "logo": "https://api.citoapi.com/img/m/Af5X9oQYc7XNMEzH0jdMP1ozPuu51ozmxxf42zrzECkk0byTVFVnqTjehDdJ6ToVW4zHHxqNl-1kEONfSudOh5p2y4rmOlk6ZEBQU4EzhUE8-w.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "Legends Premier League Season 6",
    "bestOf": 3
   },
@@ -1917,9 +1900,9 @@
     "name": "Team Aqua ASD",
     "short": "team-aqua-asd"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "Legends Premier League Season 6",
    "bestOf": 3
   },
