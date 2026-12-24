@@ -1,78 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-23T15:57:49.794Z",
+ "updated": "2026-12-24T01:33:14.707Z",
  "upcomingFetched": "2026-12-23T08:29:35.274Z",
- "recentFetched": "2026-12-23T15:57:49.794Z",
+ "recentFetched": "2026-12-24T01:33:14.707Z",
  "matches": [
-  {
-   "id": "lol-off-lpls5-arctic-pandas-oy-vs-regnum4games-2026-12-02-7da9e35faf95",
-   "at": "2026-12-02T18:00:00.000Z",
-   "a": {
-    "name": "Arctic Pandas",
-    "short": "AP",
-    "logo": "https://api.citoapi.com/img/m/AR7ktrbiqWlehKS-I3-s2lVNTcZD4lYwN1c63rUIGX1nNq89jybTq3SMGtJC9yblZozh_Rq2aqSEzr2Egoc9TkgRLmO27oIh6FlMwSV7k_za3700Dg.png"
-   },
-   "b": {
-    "name": "regnum4games",
-    "short": "regnum4games"
-   },
-   "sa": 3,
-   "sb": 0,
-   "status": "completed",
-   "event": "Legends Premier League Season 5",
-   "bestOf": 5
-  },
-  {
-   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-3-1-a91672364fe1",
-   "at": "2026-12-02T19:00:00.000Z",
-   "a": {
-    "name": "Coi",
-    "short": "coi"
-   },
-   "b": {
-    "name": "Los Chavalines",
-    "short": "los-chavalines"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "ElmiilloR Invitational Cup 2026",
-   "bestOf": 2
-  },
-  {
-   "id": "lol-off-elmiillor-invitational-cup-2026-group-s-9fc1611888a9",
-   "at": "2026-12-02T19:00:00.000Z",
-   "a": {
-    "name": "Sakura",
-    "short": "sakura"
-   },
-   "b": {
-    "name": "Pilates &amp; Matcha",
-    "short": "pilates-amp-matcha"
-   },
-   "sa": 1,
-   "sb": 1,
-   "status": "completed",
-   "event": "ElmiilloR Invitational Cup 2026",
-   "bestOf": 2
-  },
-  {
-   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-3-2-743b6ac7c20c",
-   "at": "2026-12-02T21:00:00.000Z",
-   "a": {
-    "name": "Desqualificats",
-    "short": "desqualificats"
-   },
-   "b": {
-    "name": "Sakura",
-    "short": "sakura"
-   },
-   "sa": 1,
-   "sb": 1,
-   "status": "completed",
-   "event": "ElmiilloR Invitational Cup 2026",
-   "bestOf": 2
-  },
   {
    "id": "lol-off-lpls5-wlgaming-esports-vs-fsk-2026-12-0-48dcb26fb297",
    "at": "2026-12-03T16:45:00.000Z",
@@ -1918,9 +1849,9 @@
     "short": "AP",
     "logo": "https://api.citoapi.com/img/m/AR7ktrbiqWlehKS-I3-s2lVNTcZD4lYwN1c63rUIGX1nNq89jybTq3SMGtJC9yblZozh_Rq2aqSEzr2Egoc9TkgRLmO27oIh6FlMwSV7k_za3700Dg.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "Legends Premier League Season 6",
    "bestOf": 3
   },
@@ -1937,9 +1868,9 @@
     "short": "FCN",
     "logo": "https://api.citoapi.com/img/m/AU0O822hmAz2WWWM6rfGVCrw7hDgT9mxSDZ2tcRLRHFaksL3RhluKcRTa68jA5Fy1SJwS11H_0oiBGqYBAqCuyuCwb17sFrYBpw9wCuBSCxr-FhCxiok4g.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "Legends Premier League Season 6",
    "bestOf": 3
   }
