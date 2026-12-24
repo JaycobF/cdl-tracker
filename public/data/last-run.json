@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T01:33:14.707Z",
+ "at": "2026-12-24T07:54:21.517Z",
  "leagues": {
   "cdl": {
    "ok": true,
@@ -7,47 +7,7 @@
   },
   "lol": {
    "ok": true,
-   "requests": [
-    {
-     "path": "/lol/schedule/results",
-     "ok": true,
-     "shape": {
-      "top": "success,count,total,hasMore,filters,data",
-      "count": 50,
-      "firstKeys": [
-       "matchId",
-       "tournamentId",
-       "tournament",
-       "blockName",
-       "round",
-       "state",
-       "strategy",
-       "startTime",
-       "endTime",
-       "winnerSlug",
-       "teams",
-       "gameCount"
-      ],
-      "nested": {
-       "tournament": [
-        "tournamentId",
-        "name",
-        "slug",
-        "league"
-       ],
-       "teams": [
-        "[array]",
-        "slug",
-        "name",
-        "shortName",
-        "logoUrl",
-        "score",
-        "outcome"
-       ]
-      }
-     }
-    }
-   ]
+   "requests": []
   },
   "cs2": {
    "ok": true,
@@ -55,7 +15,97 @@
   },
   "dota2": {
    "ok": true,
-   "requests": []
+   "requests": [
+    {
+     "path": "/dota2/matches/recent",
+     "ok": true,
+     "shape": {
+      "top": "success,data,meta",
+      "count": 25,
+      "firstKeys": [
+       "id",
+       "tournamentId",
+       "tournamentName",
+       "tournamentSlug",
+       "stageName",
+       "roundName",
+       "groupName",
+       "matchNumber",
+       "startsAt",
+       "bestOf",
+       "status",
+       "team1Id",
+       "team2Id",
+       "team1Name",
+       "team2Name",
+       "team1Score",
+       "team2Score",
+       "winnerTeamId",
+       "matchResult",
+       "source",
+       "lastSyncedAt",
+       "tournament",
+       "team1",
+       "team2",
+       "games"
+      ],
+      "nested": {
+       "tournament": [
+        "id",
+        "name",
+        "slug",
+        "imageUrl",
+        "prizePool",
+        "currency",
+        "startsAt",
+        "endsAt",
+        "status",
+        "source",
+        "lastSyncedAt"
+       ],
+       "team1": [
+        "id",
+        "name",
+        "tag",
+        "slug",
+        "imageUrl",
+        "countryName",
+        "countryCode",
+        "worldRanking",
+        "source",
+        "lastSyncedAt"
+       ],
+       "team2": [
+        "id",
+        "name",
+        "tag",
+        "slug",
+        "imageUrl",
+        "countryName",
+        "countryCode",
+        "worldRanking",
+        "source",
+        "lastSyncedAt"
+       ],
+       "games": [
+        "[array]",
+        "id",
+        "matchId",
+        "gameNumber",
+        "result",
+        "duration",
+        "radiantTeamId",
+        "direTeamId",
+        "winnerTeamId",
+        "lastSyncedAt",
+        "map_started_at",
+        "draft_completed_at",
+        "dotaMatchId"
+       ]
+      }
+     }
+    }
+   ]
   }
  }
 }
