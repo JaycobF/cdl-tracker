@@ -1,7 +1,7 @@
 {
  "id": "dota2",
- "updated": "2026-12-24T07:54:21.517Z",
- "upcomingFetched": "2026-12-23T08:29:35.274Z",
+ "updated": "2026-12-24T15:30:38.372Z",
+ "upcomingFetched": "2026-12-24T15:30:38.372Z",
  "recentFetched": "2026-12-24T07:54:21.517Z",
  "matches": [
   {
@@ -4032,63 +4032,6 @@
    "bestOf": 1
   },
   {
-   "id": "664867",
-   "at": "2026-12-21T10:00:00.000Z",
-   "a": {
-    "name": "V",
-    "short": "V",
-    "logo": "https://api.citoapi.com/img/m/AQRLnx41aLo5znWwx8Em_Owl5yr9zrrB3q_o01INwK32-BbREwMG3MO2yaeoVavz15VqgzxJTDhaen81fY86kVV9oFQ_pEBSiqcscW9-UQ.webp"
-   },
-   "b": {
-    "name": "CyberHero",
-    "short": "CyberHero",
-    "logo": "https://api.citoapi.com/img/m/AcHkljtkeUhGL-VGfBnUnq1_AOSgyznaK4g7CXUKAgWPGzQmRvc7ZHfIDswUGRk0uEQ5RDBkHNPdsTMvvE8f7pR_X6XADeH_quPOl6mPFdErK7UdZY9KALoDLjrAWge18W-aF_1KoHk-TnrcrIyF5A3NpskiULhM_9FbMyjP6N3Kkg0.webp"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "EPL Masters IV",
-   "bestOf": 3
-  },
-  {
-   "id": "664876",
-   "at": "2026-12-21T13:00:00.000Z",
-   "a": {
-    "name": "Huligani",
-    "short": "Huligani",
-    "logo": "https://api.citoapi.com/img/m/AR19UU6vmJXp5-pOU-HvcUdI7E862nmb7KRDNQl8b6reJHd2CZIyOr1lrfiUx5tHKsddam1xOekZ-NMtZQllQG09QFs-Jyb-KzveEX7Bhs7miWgrSaNzUGX_7Z84ne5BfXoYhHbxWJGzVPicYrFhHam4clc7lH5p4a-KBcJ6-XglahA.webp"
-   },
-   "b": {
-    "name": "Team Lynx",
-    "short": "Lynx",
-    "logo": "https://api.citoapi.com/img/m/AShBQq-4V2I8llsgMv2kOu-6_jU-SWpBY4tHPLHfzvNV8WI1G7f7tznqB4Hk8otvat-So71-i0kB1g5idtAp64pgMeQIp9BdV40jz1ApprakqFPt6iagA01tSU6EYLOH_ylVrJOvivCnDQBrLH_dpuuFtQ3Ob_E_qaUhlSKJOBr5898.webp"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "EPL Masters IV",
-   "bestOf": 3
-  },
-  {
-   "id": "665038",
-   "at": "2026-12-21T13:00:00.000Z",
-   "a": {
-    "name": "Team Stariy_Bog",
-    "short": "Stariy_bog",
-    "logo": "https://api.citoapi.com/img/m/AWQJu7534_UBXV3rRNZ1RiPw6ql_Jnf4fLIefVfa7QdMXbyIu3S_5iv1jhgMmoTfuzBnuWN-B8ZenIKr6YX87PGnZ-cdM4ImoTBB9lwrY3oycwwe9cV1zRJH61IsNrQmf6nSPkBHktxdYoxHAKf6ZOa6tV832bzz4zErT6kCXqm9ABw.webp"
-   },
-   "b": {
-    "name": "Team Recrent",
-    "short": "Recrent",
-    "logo": "https://api.citoapi.com/img/m/AcVx202u-nuE2gi-hNIiy3ig20vHQu86EaEFZLHierMXGCxKFgrBMT7AMo7i6xIbgzwIY59SG6wRGz19OmiTGNtWFxFpCbGTlw9p6kKpn_ElJmaMmK5VAo3RpQwuBUDEDhga-PYUtQtSlr5-n6EPzw5ps0I1FZW5MfSg65yyXYA4F_E.webp"
-   },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
-   "event": "WINLINE Star Series Season 5",
-   "bestOf": 1
-  },
-  {
    "id": "dota-ec4a6b9a11",
    "at": "2026-12-21T13:59:52.603Z",
    "a": {
@@ -6831,6 +6774,44 @@
    "status": "completed",
    "event": "PARI Mixer Cup",
    "bestOf": 1
+  },
+  {
+   "id": "664442",
+   "at": "2026-12-24T16:00:00.000Z",
+   "a": {
+    "name": "Froglings",
+    "short": "Frog",
+    "logo": "https://api.citoapi.com/img/m/AQRLnx41aLo5znWwx8Em_Owl5yr9zrrB3q_o01INwK32-BbREwMG3MO2yaeoVavz15VqgzxJTDhaen81fY86kVV9oFQ_pEBSiqcscW9-UQ.webp"
+   },
+   "b": {
+    "name": "Kalmychata",
+    "short": "Kalm",
+    "logo": "https://api.citoapi.com/img/m/AWsLhRf-AAGoWDRuTVQp6z9M0RM0eqhtgDG3N-lrsPrxfVB860B9JcgNrWe-5g8jP8ECDYnDCsWUfsJG6hGWh7Lpc7-_e6gsuPiAxKGqBJN0WYVEfDViZ9AsCDday3sT1QhQFaLv5vqcl1VvbQMReBFKoI--LTOSaOKaN3xzeRxohSc.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "EPL Masters IV",
+   "bestOf": 3
+  },
+  {
+   "id": "664443",
+   "at": "2026-12-24T19:00:00.000Z",
+   "a": {
+    "name": "Natus Vincere",
+    "short": "Na`Vi",
+    "logo": "https://api.citoapi.com/img/m/AfGXqq40F7qH5iMsSqY_lehN1tb-7CZ2X6SFzi7Q65DMNZsamELqW5nQMabrkbismVezyVa0_l-s4n_U-aZ5bH_X5ZBtNGPEm0La0H1EoGfhQWsNHzGUhZpWIpIZtymcLb-bK9xqjOQ8kgVh_rqdxJnrUbyI0bPyhjFZP9cSswiDZg.png"
+   },
+   "b": {
+    "name": "CyberHero",
+    "short": "CyberHero",
+    "logo": "https://api.citoapi.com/img/m/AcHkljtkeUhGL-VGfBnUnq1_AOSgyznaK4g7CXUKAgWPGzQmRvc7ZHfIDswUGRk0uEQ5RDBkHNPdsTMvvE8f7pR_X6XADeH_quPOl6mPFdErK7UdZY9KALoDLjrAWge18W-aF_1KoHk-TnrcrIyF5A3NpskiULhM_9FbMyjP6N3Kkg0.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "EPL Masters IV",
+   "bestOf": 3
   },
   {
    "id": "664362",

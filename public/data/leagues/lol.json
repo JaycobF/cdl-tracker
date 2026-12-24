@@ -1,7 +1,7 @@
 {
  "id": "lol",
- "updated": "2026-12-24T01:33:14.707Z",
- "upcomingFetched": "2026-12-23T08:29:35.274Z",
+ "updated": "2026-12-24T15:30:38.372Z",
+ "upcomingFetched": "2026-12-24T15:30:38.372Z",
  "recentFetched": "2026-12-24T01:33:14.707Z",
  "matches": [
   {
@@ -1872,6 +1872,40 @@
    "sb": 2,
    "status": "completed",
    "event": "Legends Premier League Season 6",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-legend-cup-season-4-groups-day-2-1-01e5ae305b2e",
+   "at": "2026-12-25T09:00:00.000Z",
+   "a": {
+    "name": "Three Six Nine",
+    "short": "three-six-nine"
+   },
+   "b": {
+    "name": "Omnipotence",
+    "short": "omnipotence"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Legend Cup Season 4",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-legend-cup-season-4-groups-day-2-2-fe0bb9c988d3",
+   "at": "2026-12-25T11:00:00.000Z",
+   "a": {
+    "name": "Zeal Temperature",
+    "short": "zeal-temperature"
+   },
+   "b": {
+    "name": "PE",
+    "short": "pe"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Legend Cup Season 4",
    "bestOf": 3
   }
  ]
