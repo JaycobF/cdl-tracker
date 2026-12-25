@@ -1,61 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-25T15:13:40.581Z",
- "upcomingFetched": "2026-12-24T15:30:38.372Z",
+ "updated": "2026-12-25T20:37:56.991Z",
+ "upcomingFetched": "2026-12-25T20:37:56.991Z",
  "recentFetched": "2026-12-25T15:13:40.581Z",
  "matches": [
-  {
-   "id": "lol-off-lpls5-vlr-vs-sawadika-2026-12-04-a31c00295d0e",
-   "at": "2026-12-04T16:00:00.000Z",
-   "a": {
-    "name": "Valerion",
-    "short": "VLR",
-    "logo": "https://api.citoapi.com/img/m/AeK-4P9Ovm3k8Zv7-G2QFlnmLUAIkS4OoMQaFG6DoFtCjLNe5Kk0K4L1GLy8zYklZabaO-BwXJxY4TKiDQnIvSEe8Edg_Dun35tK4R0AuAkFQ0__gafejMlDZ7tE2r0.png"
-   },
-   "b": {
-    "name": "Sawadika",
-    "short": "sawadika"
-   },
-   "sa": 3,
-   "sb": 1,
-   "status": "completed",
-   "event": "Legends Premier League Season 5",
-   "bestOf": 5
-  },
-  {
-   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-5-1-a055d410755e",
-   "at": "2026-12-04T17:00:00.000Z",
-   "a": {
-    "name": "Coi",
-    "short": "coi"
-   },
-   "b": {
-    "name": "Sakura",
-    "short": "sakura"
-   },
-   "sa": 1,
-   "sb": 1,
-   "status": "completed",
-   "event": "ElmiilloR Invitational Cup 2026",
-   "bestOf": 2
-  },
-  {
-   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-5-2-d21584086b2c",
-   "at": "2026-12-04T19:00:00.000Z",
-   "a": {
-    "name": "Los Chavalines",
-    "short": "los-chavalines"
-   },
-   "b": {
-    "name": "El Reinado Del Terror",
-    "short": "el-reinado-del-terror"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "ElmiilloR Invitational Cup 2026",
-   "bestOf": 2
-  },
   {
    "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-5-3-5c9a8110c96e",
    "at": "2026-12-04T21:00:00.000Z",
@@ -1870,6 +1818,192 @@
    "sb": null,
    "status": "upcoming",
    "event": "Legend Cup Season 4",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-legends-premier-league-season-6-round-3-4e06718d693c",
+   "at": "2026-12-26T10:00:00.000Z",
+   "a": {
+    "name": "Terreno Gioco Esports",
+    "short": "terreno-gioco-esports"
+   },
+   "b": {
+    "name": "Dominion Goblins",
+    "short": "GOB",
+    "logo": "https://api.citoapi.com/img/m/AZoNSK2iSD0xDqyc2-EZv26S9P_HmP1fGbrkqehsCJ4s-E4XxDgish3yrbIHkZNdypGV85NPSGD_azVFLMmXHasPWh6LpoMNH5eDRaH2lGPMDSmVUGpg_RU.png"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Legends Premier League Season 6",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-legends-premier-league-season-6-round-3-f3311adf9388",
+   "at": "2026-12-26T13:00:00.000Z",
+   "a": {
+    "name": "WLGaming",
+    "short": "WLG",
+    "logo": "https://api.citoapi.com/img/m/AWevJ4R0zw3buILKYk4HebuSUyTc4TJBffGhY2zLF8voYARbPo0vvsXjvJq-mNYE0iywgUfk2e4XLZANvlg7unlENGjwNlkNM6ZTwQ.png"
+   },
+   "b": {
+    "name": "Sawadika",
+    "short": "sawadika"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Legends Premier League Season 6",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-legends-premier-league-season-6-round-3-9150669f9ca4",
+   "at": "2026-12-26T16:00:00.000Z",
+   "a": {
+    "name": "Dark Passage",
+    "short": "DP",
+    "logo": "https://api.citoapi.com/img/m/AQkUkCEaUaXbcphHTkIF2Uh9qYq2Jr9K7WPp_-lOjWYbK5QZ7mMz1ek9GrNDmat6t7PQcQXPeiPZDzY9HPjsClcPg_KbriHSm7gsrMZy7NiIPbPd63ZVXzlpHGYuDWhgaPN9KkZZ7QKlArZOpi1bmHRFRQ.png"
+   },
+   "b": {
+    "name": "Flame hard",
+    "short": "FLH",
+    "logo": "https://api.citoapi.com/img/m/Aeaew1jlBuE1xlj8COgXpyISkWScQy16jMdPvM377my_rYRE5-StNFeCJWjyVWjGf_FrM8z1sBB5KlAoOd7M9nidfMieQTJa7g26DjjJdrC373DOF7LIIpgnsV5G.png"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Legends Premier League Season 6",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-legends-premier-league-season-6-round-3-a6745c2711f6",
+   "at": "2026-12-26T19:00:00.000Z",
+   "a": {
+    "name": "Arctic Pandas",
+    "short": "AP",
+    "logo": "https://api.citoapi.com/img/m/AR7ktrbiqWlehKS-I3-s2lVNTcZD4lYwN1c63rUIGX1nNq89jybTq3SMGtJC9yblZozh_Rq2aqSEzr2Egoc9TkgRLmO27oIh6FlMwSV7k_za3700Dg.png"
+   },
+   "b": {
+    "name": "Francesinhas",
+    "short": "FCN",
+    "logo": "https://api.citoapi.com/img/m/AU0O822hmAz2WWWM6rfGVCrw7hDgT9mxSDZ2tcRLRHFaksL3RhluKcRTa68jA5Fy1SJwS11H_0oiBGqYBAqCuyuCwb17sFrYBpw9wCuBSCxr-FhCxiok4g.png"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Legends Premier League Season 6",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-legends-premier-league-season-6-round-3-f70723b98dee",
+   "at": "2026-12-27T10:00:00.000Z",
+   "a": {
+    "name": "Team Phantasma",
+    "short": "TP",
+    "logo": "https://api.citoapi.com/img/m/Af5X9oQYc7XNMEzH0jdMP1ozPuu51ozmxxf42zrzECkk0byTVFVnqTjehDdJ6ToVW4zHHxqNl-1kEONfSudOh5p2y4rmOlk6ZEBQU4EzhUE8-w.png"
+   },
+   "b": {
+    "name": "Team Aqua ASD",
+    "short": "team-aqua-asd"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Legends Premier League Season 6",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-legends-premier-league-season-6-round-3-3c8de554bf11",
+   "at": "2026-12-27T13:00:00.000Z",
+   "a": {
+    "name": "Onion Team",
+    "short": "ONT",
+    "logo": "https://api.citoapi.com/img/m/ATLbi0jWUz74jzyK9kuopQvp4tT8Hg6p9B6P1AQPc1b_7uYcxi6Al3jFN4GC0CXu7WDT7zVXPR18hPxfupNAtpx_fi9m70JoZJB3ewSJOqug4PhmH1zh5A.png"
+   },
+   "b": {
+    "name": "Valerion",
+    "short": "VLR",
+    "logo": "https://api.citoapi.com/img/m/AeK-4P9Ovm3k8Zv7-G2QFlnmLUAIkS4OoMQaFG6DoFtCjLNe5Kk0K4L1GLy8zYklZabaO-BwXJxY4TKiDQnIvSEe8Edg_Dun35tK4R0AuAkFQ0__gafejMlDZ7tE2r0.png"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Legends Premier League Season 6",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-legends-premier-league-season-6-round-3-386677ed2b45",
+   "at": "2026-12-27T16:00:00.000Z",
+   "a": {
+    "name": "ITU Rangers",
+    "short": "itu-rangers"
+   },
+   "b": {
+    "name": "BoostGate Esports",
+    "short": "BGT",
+    "logo": "https://api.citoapi.com/img/m/AXIzf1JVc9kaG0uiA0S5slgGZSlH8b5xJ0s6O8ux64X5nNOtbn45iuu1ozv2R_heJ41ZsjRwiG3T4IJVDjk5hgnJ4TGu60_ZNTIbHJbMPzzY5N8IasdU10uTQ0U.png"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Legends Premier League Season 6",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-legends-premier-league-season-6-round-3-2bfae4f953cd",
+   "at": "2026-12-27T19:00:00.000Z",
+   "a": {
+    "name": "CITA Kaizen",
+    "short": "CKZ",
+    "logo": "https://api.citoapi.com/img/m/AQykOe3TVyCVjclsDRM-H2r9M8ku5QkxayAn_yzLTpyAW-ZIgNAfdFxgcYdO5gkxCijEJtpWYXQxkKKYvZsx4FgwwjvkdiAFyn0nPVPymEN_1kZ-G7c.png"
+   },
+   "b": {
+    "name": "Bubliki",
+    "short": "BBK",
+    "logo": "https://api.citoapi.com/img/m/AfvmCHO-RZ24-ovymvj7bzf6S8H5oAYwlWXgo6MzTW0YsfNr8hVVcKzQOOJoxrUVCho1jQx8V3KzIm5jmuup-I84fmDaTM60mw-JdUi0l5AU_e43lkDSmQ.png"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Legends Premier League Season 6",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-match-117682466380217492",
+   "at": "2027-01-15T16:00:00.000Z",
+   "a": {
+    "name": "Team Vitality",
+    "short": "VIT",
+    "logo": "https://api.citoapi.com/img/m/AQG-WETts3gR3JgR40zybrQkAdPR3_6f0Ohzq05OEeKewqny-wyRYLvCymM4gOmdlPxwiiac6m7dYCk_jNa_3uuGtZSDoACQN_HXB0BrtavLX8miad33oW1W4ryLUdMli8bQiMo.png"
+   },
+   "b": {
+    "name": "GIANTX",
+    "short": "GX",
+    "logo": "https://api.citoapi.com/img/m/AUHVsDSyetX2FBIf9Fwdl8a-4dD5I1lEv8IMrcSnteQyu1XRN6Rd-PuOlFnhOjgemJIPBgwcvkiCR7mk3H63Hov7YSFFZ7H6pYrkFdtgSkV8rAWqfF6Fx8gE5IYV-YgnSH5y1Wy9tXA.png"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Winter 2027",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-match-117682466380217580",
+   "at": "2027-01-15T18:15:00.000Z",
+   "a": {
+    "name": "Movistar KOI",
+    "short": "MKOI",
+    "logo": "https://api.citoapi.com/img/m/AbFbjtqRhoIlJcnRxd4jSiPpCuCbvBGHMA1yHYhlhxPLL2FmEbwSHNu4kOmdFbMmmv4Ocx4a0lS6FBXRVheSFsCqScoe197WF_U8ao4wYqq_gT5jDC70qTYWqTfR-umJ4ZtAOBeY.png"
+   },
+   "b": {
+    "name": "Karmine Corp",
+    "short": "KC",
+    "logo": "https://api.citoapi.com/img/m/ARS_0DijO2BtIYpgP4y0ieFIk0lu-TVUYO5DHZ4niRFdAt1yhLy2g--pSj-v4pvLi4ZgQ1AyujXU7GtzvKA45ZqiVnevdwoArDMatJb5VGp4D9t5Ew.png"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Winter 2027",
    "bestOf": 3
   }
  ]

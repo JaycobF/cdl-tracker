@@ -1,85 +1,9 @@
 {
  "id": "cs2",
- "updated": "2026-12-25T07:40:56.234Z",
- "upcomingFetched": "2026-12-24T15:30:38.372Z",
- "recentFetched": "2026-12-25T07:40:56.234Z",
+ "updated": "2026-12-25T20:37:56.991Z",
+ "upcomingFetched": "2026-12-25T20:37:56.991Z",
+ "recentFetched": "2026-12-25T20:37:56.991Z",
  "matches": [
-  {
-   "id": "cs2-match-2401006",
-   "at": "2026-12-07T01:56:06.819Z",
-   "a": {
-    "name": "Iowa Stormboar",
-    "short": "IS",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/114a7640c9c289efffafa80a28065b19.webp"
-   },
-   "b": {
-    "name": "regain",
-    "short": "REGAIN",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/83d25b70ba5e78a4d39f801c78199265.webp"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 North America Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2401007",
-   "at": "2026-12-07T01:58:56.917Z",
-   "a": {
-    "name": "Marsborne",
-    "short": "MARSBORN",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/3da4ca9ea4931c597cd1bbca72aced80.webp"
-   },
-   "b": {
-    "name": "DETONATE",
-    "short": "DETONATE",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/eb7261a616a2761122917835015930c4.webp"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 North America Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2401004",
-   "at": "2026-12-07T02:00:00.000Z",
-   "a": {
-    "name": "Voca",
-    "short": "VOCA",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/97b7258809d8aa28407903d4fb47a86c.webp"
-   },
-   "b": {
-    "name": "Overtake Sector",
-    "short": "OS",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/3f7e5bcae305d2c6c29cfff1ad22b83f.webp"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 North America Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2401005",
-   "at": "2026-12-07T02:00:00.000Z",
-   "a": {
-    "name": "LAG",
-    "short": "LAG",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/1767d57fdef82006ac8f736a0f56ffee.webp"
-   },
-   "b": {
-    "name": "Without a Roof",
-    "short": "WAR",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/aa31b91c6baddec8f1cd70ccf90a7169.svg"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 North America Cup 4",
-   "bestOf": 3
-  },
   {
    "id": "cs2-match-2401148",
    "at": "2026-12-07T06:08:28.000Z",
@@ -7390,7 +7314,7 @@
   },
   {
    "id": "cs2-match-2401260",
-   "at": "2026-12-25T07:00:00.000Z",
+   "at": "2026-12-25T07:30:00.000Z",
    "a": {
     "name": "Kaleido",
     "short": "KALEIDO",
@@ -7401,15 +7325,15 @@
     "short": "MORNINGS",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/c25eb3b864b3a71da8c842f225be45f2.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
    "event": "MaceMedia VOID Masters 2026",
    "bestOf": 3
   },
   {
    "id": "cs2-match-2401262",
-   "at": "2026-12-25T09:00:00.000Z",
+   "at": "2026-12-25T08:40:00.000Z",
    "a": {
     "name": "The Huns",
     "short": "THEHUNS",
@@ -7420,15 +7344,15 @@
     "short": "WXM",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/a980fb218caf7a3dbeca21e48e053a8f.avif"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 1,
+   "status": "completed",
    "event": "MaceMedia VOID Masters 2026",
    "bestOf": 3
   },
   {
    "id": "cs2-match-2401406",
-   "at": "2026-12-25T12:00:00.000Z",
+   "at": "2026-12-25T11:55:04.077Z",
    "a": {
     "name": "WW",
     "short": "WW",
@@ -7439,9 +7363,9 @@
     "short": "LUNTIKI",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0174f39ec144cec4b79ee0e97931bf32.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "CIS Esports League CyberClash Season 3",
    "bestOf": 3
   },
@@ -7458,10 +7382,84 @@
     "short": "Y27",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/a2661e6610fdde3b7db36d11af7754cf.webp"
    },
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
+   "event": "CIS Esports League CyberClash Season 3",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401263",
+   "at": "2026-12-26T03:00:00.000Z",
+   "a": {
+    "name": "Lynn Vision",
+    "short": "LV",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/d402a884cf0a785e81aff54f8d15c403.webp"
+   },
+   "b": {
+    "name": "Morningstar",
+    "short": "MORNINGS",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/c25eb3b864b3a71da8c842f225be45f2.webp"
+   },
    "sa": null,
    "sb": null,
    "status": "upcoming",
-   "event": "CIS Esports League CyberClash Season 3",
+   "event": "MaceMedia VOID Masters 2026",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401264",
+   "at": "2026-12-26T05:00:00.000Z",
+   "a": {
+    "name": "5star",
+    "short": "5STAR",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/6771fb41728308e386d1c51a2d7e3f7e.webp"
+   },
+   "b": {
+    "name": "WXM",
+    "short": "WXM",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/a980fb218caf7a3dbeca21e48e053a8f.avif"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "MaceMedia VOID Masters 2026",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401265",
+   "at": "2026-12-26T07:00:00.000Z",
+   "a": {
+    "name": "DQZS",
+    "short": "DQZS"
+   },
+   "b": {
+    "name": "Kaleido",
+    "short": "KALEIDO",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/cd731f9358cafa3914caa68ae62b1f40.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "MaceMedia VOID Masters 2026",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401266",
+   "at": "2026-12-26T09:00:00.000Z",
+   "a": {
+    "name": "Beast",
+    "short": "BEAST"
+   },
+   "b": {
+    "name": "The Huns",
+    "short": "THEHUNS",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/1401d01a8a8e66775093948c81336f4a.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "MaceMedia VOID Masters 2026",
    "bestOf": 3
   }
  ]
