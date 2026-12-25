@@ -1,47 +1,9 @@
 {
  "id": "cs2",
- "updated": "2026-12-23T21:13:37.379Z",
+ "updated": "2026-12-25T07:40:56.234Z",
  "upcomingFetched": "2026-12-24T15:30:38.372Z",
- "recentFetched": "2026-12-23T21:13:37.379Z",
+ "recentFetched": "2026-12-25T07:40:56.234Z",
  "matches": [
-  {
-   "id": "cs2-match-2400977",
-   "at": "2026-12-06T21:59:58.643Z",
-   "a": {
-    "name": "Procyon",
-    "short": "PROCYON",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/71bf028e0e35d324e72eeb1f8dc3e96e.webp"
-   },
-   "b": {
-    "name": "BARCA",
-    "short": "BARCA",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/29e4e9876e96b35be1db798123693557.webp"
-   },
-   "sa": 1,
-   "sb": 2,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 South America Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2401079",
-   "at": "2026-12-06T23:00:00.000Z",
-   "a": {
-    "name": "Marsborne",
-    "short": "MARSBORN",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/3da4ca9ea4931c597cd1bbca72aced80.webp"
-   },
-   "b": {
-    "name": "regain",
-    "short": "REGAIN",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/83d25b70ba5e78a4d39f801c78199265.webp"
-   },
-   "sa": 1,
-   "sb": 2,
-   "status": "completed",
-   "event": "CROSSFIRE Season 7",
-   "bestOf": 3
-  },
   {
    "id": "cs2-match-2401006",
    "at": "2026-12-07T01:56:06.819Z",
@@ -7354,8 +7316,45 @@
    "bestOf": 3
   },
   {
+   "id": "cs2-match-2401424",
+   "at": "2026-12-24T09:00:00.000Z",
+   "a": {
+    "name": "WW",
+    "short": "WW",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0bbc226567b97583ea036a6f49563f75.webp"
+   },
+   "b": {
+    "name": "Elimai",
+    "short": "ELIMAI"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "MySkill LG UltraGear 1000 Hz Cup 2026",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401425",
+   "at": "2026-12-24T13:00:00.000Z",
+   "a": {
+    "name": "LUNTIKI",
+    "short": "LUNTIKI",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0174f39ec144cec4b79ee0e97931bf32.webp"
+   },
+   "b": {
+    "name": "Y27",
+    "short": "Y27",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/a2661e6610fdde3b7db36d11af7754cf.webp"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "MySkill LG UltraGear 1000 Hz Cup 2026",
+   "bestOf": 3
+  },
+  {
    "id": "cs2-match-2401259",
-   "at": "2026-12-25T03:00:00.000Z",
+   "at": "2026-12-25T02:46:48.709Z",
    "a": {
     "name": "Lynn Vision",
     "short": "LV",
@@ -7365,9 +7364,9 @@
     "name": "DQZS",
     "short": "DQZS"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "MaceMedia VOID Masters 2026",
    "bestOf": 3
   },
@@ -7383,9 +7382,9 @@
     "name": "Beast",
     "short": "BEAST"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "MaceMedia VOID Masters 2026",
    "bestOf": 3
   },
