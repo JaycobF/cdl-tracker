@@ -1,8 +1,8 @@
 {
  "id": "cs2",
- "updated": "2026-12-25T20:37:56.991Z",
+ "updated": "2026-12-26T06:43:37.838Z",
  "upcomingFetched": "2026-12-25T20:37:56.991Z",
- "recentFetched": "2026-12-25T20:37:56.991Z",
+ "recentFetched": "2026-12-26T06:43:37.838Z",
  "matches": [
   {
    "id": "cs2-match-2401148",
@@ -7390,7 +7390,7 @@
   },
   {
    "id": "cs2-match-2401263",
-   "at": "2026-12-26T03:00:00.000Z",
+   "at": "2026-12-26T02:56:54.978Z",
    "a": {
     "name": "Lynn Vision",
     "short": "LV",
@@ -7401,9 +7401,9 @@
     "short": "MORNINGS",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/c25eb3b864b3a71da8c842f225be45f2.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "MaceMedia VOID Masters 2026",
    "bestOf": 3
   },
