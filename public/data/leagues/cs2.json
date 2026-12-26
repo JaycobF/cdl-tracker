@@ -1,45 +1,9 @@
 {
  "id": "cs2",
- "updated": "2026-12-26T06:43:37.838Z",
+ "updated": "2026-12-26T18:41:18.053Z",
  "upcomingFetched": "2026-12-25T20:37:56.991Z",
- "recentFetched": "2026-12-26T06:43:37.838Z",
+ "recentFetched": "2026-12-26T18:41:18.053Z",
  "matches": [
-  {
-   "id": "cs2-match-2401148",
-   "at": "2026-12-07T06:08:28.000Z",
-   "a": {
-    "name": "Revenge",
-    "short": "REVENGE",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/bed726b29e1c82064caa44ada1b4aff4.webp"
-   },
-   "b": {
-    "name": "Penguins",
-    "short": "PENGUINS"
-   },
-   "sa": 0,
-   "sb": 1,
-   "status": "completed",
-   "event": "BRO Cyber League Season 3",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2401147",
-   "at": "2026-12-07T06:29:54.807Z",
-   "a": {
-    "name": "TulpaR",
-    "short": "TULPAR"
-   },
-   "b": {
-    "name": "VP.Future",
-    "short": "VPFUTURE",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0d0ab140a74fc4d13f13c80b514b08c0.webp"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "BRO Cyber League Season 3",
-   "bestOf": 3
-  },
   {
    "id": "cs2-match-2401145",
    "at": "2026-12-07T07:15:00.000Z",
@@ -7420,9 +7384,9 @@
     "short": "WXM",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/a980fb218caf7a3dbeca21e48e053a8f.avif"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "MaceMedia VOID Masters 2026",
    "bestOf": 3
   },
@@ -7438,15 +7402,15 @@
     "short": "KALEIDO",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/cd731f9358cafa3914caa68ae62b1f40.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "MaceMedia VOID Masters 2026",
    "bestOf": 3
   },
   {
    "id": "cs2-match-2401266",
-   "at": "2026-12-26T09:00:00.000Z",
+   "at": "2026-12-26T08:26:43.000Z",
    "a": {
     "name": "Beast",
     "short": "BEAST"
@@ -7456,10 +7420,48 @@
     "short": "THEHUNS",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/1401d01a8a8e66775093948c81336f4a.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 0,
+   "status": "completed",
    "event": "MaceMedia VOID Masters 2026",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401408",
+   "at": "2026-12-26T11:54:20.315Z",
+   "a": {
+    "name": "LUNTIKI",
+    "short": "LUNTIKI",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0174f39ec144cec4b79ee0e97931bf32.webp"
+   },
+   "b": {
+    "name": "Y27",
+    "short": "Y27",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/a2661e6610fdde3b7db36d11af7754cf.webp"
+   },
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
+   "event": "CIS Esports League CyberClash Season 3",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401409",
+   "at": "2026-12-26T15:00:00.000Z",
+   "a": {
+    "name": "WW",
+    "short": "WW",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0bbc226567b97583ea036a6f49563f75.webp"
+   },
+   "b": {
+    "name": "Nemesis",
+    "short": "NEMESIS",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/98524cfc483ab1a2e256906d61ee14bc.webp"
+   },
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
+   "event": "CIS Esports League CyberClash Season 3",
    "bestOf": 3
   }
  ]
