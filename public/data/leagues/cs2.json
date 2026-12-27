@@ -1,26 +1,9 @@
 {
  "id": "cs2",
- "updated": "2026-12-27T08:26:55.200Z",
+ "updated": "2026-12-27T20:06:10.461Z",
  "upcomingFetched": "2026-12-26T22:28:07.889Z",
- "recentFetched": "2026-12-27T08:26:55.200Z",
+ "recentFetched": "2026-12-27T20:06:10.461Z",
  "matches": [
-  {
-   "id": "cs2-match-2401151",
-   "at": "2026-12-07T09:00:00.000Z",
-   "a": {
-    "name": "Penguins",
-    "short": "PENGUINS"
-   },
-   "b": {
-    "name": "TulpaR",
-    "short": "TULPAR"
-   },
-   "sa": 1,
-   "sb": 2,
-   "status": "completed",
-   "event": "BRO Cyber League Season 3",
-   "bestOf": 3
-  },
   {
    "id": "cs2-match-2400948",
    "at": "2026-12-07T10:00:00.000Z",
@@ -6901,7 +6884,8 @@
    },
    "b": {
     "name": "Elimai",
-    "short": "ELIMAI"
+    "short": "ELIMAI",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/84db83e9b89087991178ce1fbcc186c5.png"
    },
    "sa": 1,
    "sb": 0,
@@ -7025,7 +7009,8 @@
    "at": "2026-12-23T08:00:00.000Z",
    "a": {
     "name": "Elimai",
-    "short": "ELIMAI"
+    "short": "ELIMAI",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/84db83e9b89087991178ce1fbcc186c5.png"
    },
    "b": {
     "name": "alienn academy",
@@ -7084,7 +7069,8 @@
    },
    "b": {
     "name": "Elimai",
-    "short": "ELIMAI"
+    "short": "ELIMAI",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/84db83e9b89087991178ce1fbcc186c5.png"
    },
    "sa": 1,
    "sb": 2,
@@ -7121,7 +7107,8 @@
    },
    "b": {
     "name": "Elimai",
-    "short": "ELIMAI"
+    "short": "ELIMAI",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/84db83e9b89087991178ce1fbcc186c5.png"
    },
    "sa": 2,
    "sb": 1,
@@ -7139,7 +7126,8 @@
    },
    "b": {
     "name": "Elimai",
-    "short": "ELIMAI"
+    "short": "ELIMAI",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/84db83e9b89087991178ce1fbcc186c5.png"
    },
    "sa": 2,
    "sb": 0,
@@ -7458,9 +7446,28 @@
     "short": "NEMESIS",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/98524cfc483ab1a2e256906d61ee14bc.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "CIS Esports League CyberClash Season 3",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401411",
+   "at": "2026-12-27T15:00:00.000Z",
+   "a": {
+    "name": "Y27",
+    "short": "Y27",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/a2661e6610fdde3b7db36d11af7754cf.webp"
+   },
+   "b": {
+    "name": "LUNTIKI",
+    "short": "LUNTIKI",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0174f39ec144cec4b79ee0e97931bf32.webp"
+   },
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
    "event": "CIS Esports League CyberClash Season 3",
    "bestOf": 3
   }
