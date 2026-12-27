@@ -1,28 +1,9 @@
 {
  "id": "cs2",
- "updated": "2026-12-26T22:28:07.889Z",
+ "updated": "2026-12-27T08:26:55.200Z",
  "upcomingFetched": "2026-12-26T22:28:07.889Z",
- "recentFetched": "2026-12-26T18:41:18.053Z",
+ "recentFetched": "2026-12-27T08:26:55.200Z",
  "matches": [
-  {
-   "id": "cs2-match-2401083",
-   "at": "2026-12-07T09:00:00.000Z",
-   "a": {
-    "name": "Walczaki",
-    "short": "WALCZAKI",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/60d1ef683fdb3e0b77e2d0ecd9da6207.webp"
-   },
-   "b": {
-    "name": "Noir Verse",
-    "short": "NV",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/3c4720cf4f05b7548a12dd8f73bae6a6.webp"
-   },
-   "sa": 0,
-   "sb": 1,
-   "status": "completed",
-   "event": "European Pro League Series 11",
-   "bestOf": 3
-  },
   {
    "id": "cs2-match-2401151",
    "at": "2026-12-07T09:00:00.000Z",
@@ -7410,8 +7391,26 @@
    "bestOf": 3
   },
   {
+   "id": "cs2-match-2401430",
+   "at": "2026-12-26T20:53:38.000Z",
+   "a": {
+    "name": "VP.Prodigy",
+    "short": "VP",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/57e7dbca21c6feab8ee0a2a4717dcd5e.webp"
+   },
+   "b": {
+    "name": "APG",
+    "short": "APG"
+   },
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
+   "event": "GLuck Community RAVE Cup 2026",
+   "bestOf": 3
+  },
+  {
    "id": "cs2-match-2401267",
-   "at": "2026-12-27T03:00:00.000Z",
+   "at": "2026-12-27T02:55:28.063Z",
    "a": {
     "name": "Morningstar",
     "short": "MORNINGS",
@@ -7422,9 +7421,9 @@
     "short": "KALEIDO",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/cd731f9358cafa3914caa68ae62b1f40.webp"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "MaceMedia VOID Masters 2026",
    "bestOf": 3
   },
@@ -7440,9 +7439,9 @@
     "name": "Beast",
     "short": "BEAST"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "MaceMedia VOID Masters 2026",
    "bestOf": 3
   },
