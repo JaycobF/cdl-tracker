@@ -1,26 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-27T20:06:10.461Z",
- "upcomingFetched": "2026-12-26T22:28:07.889Z",
+ "updated": "2026-12-27T23:57:01.374Z",
+ "upcomingFetched": "2026-12-27T23:57:01.374Z",
  "recentFetched": "2026-12-27T20:06:10.461Z",
  "matches": [
-  {
-   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-6-3-8d783a00d74f",
-   "at": "2026-12-06T21:00:00.000Z",
-   "a": {
-    "name": "Pilates &amp; Matcha",
-    "short": "pilates-amp-matcha"
-   },
-   "b": {
-    "name": "Los Xokeros",
-    "short": "los-xokeros"
-   },
-   "sa": 1,
-   "sb": 1,
-   "status": "completed",
-   "event": "ElmiilloR Invitational Cup 2026",
-   "bestOf": 2
-  },
   {
    "id": "lol-off-acl26fall-dorado-gaming-white-vs-dorado-526f04ce0c13",
    "at": "2026-12-07T01:43:00.000Z",
@@ -1542,6 +1525,117 @@
    "bestOf": 3
   },
   {
+   "id": "lol-off-legends-premier-league-season-6-round-4-44856af50365",
+   "at": "2026-12-28T13:00:00.000Z",
+   "a": {
+    "name": "WLGaming",
+    "short": "WLG",
+    "logo": "https://api.citoapi.com/img/m/AWevJ4R0zw3buILKYk4HebuSUyTc4TJBffGhY2zLF8voYARbPo0vvsXjvJq-mNYE0iywgUfk2e4XLZANvlg7unlENGjwNlkNM6ZTwQ.png"
+   },
+   "b": {
+    "name": "Valerion",
+    "short": "VLR",
+    "logo": "https://api.citoapi.com/img/m/AeK-4P9Ovm3k8Zv7-G2QFlnmLUAIkS4OoMQaFG6DoFtCjLNe5Kk0K4L1GLy8zYklZabaO-BwXJxY4TKiDQnIvSEe8Edg_Dun35tK4R0AuAkFQ0__gafejMlDZ7tE2r0.png"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Legends Premier League Season 6",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-legends-premier-league-season-6-round-4-b553ec21008d",
+   "at": "2026-12-28T16:00:00.000Z",
+   "a": {
+    "name": "Flame hard",
+    "short": "FLH",
+    "logo": "https://api.citoapi.com/img/m/Aeaew1jlBuE1xlj8COgXpyISkWScQy16jMdPvM377my_rYRE5-StNFeCJWjyVWjGf_FrM8z1sBB5KlAoOd7M9nidfMieQTJa7g26DjjJdrC373DOF7LIIpgnsV5G.png"
+   },
+   "b": {
+    "name": "CITA Kaizen",
+    "short": "CKZ",
+    "logo": "https://api.citoapi.com/img/m/AQykOe3TVyCVjclsDRM-H2r9M8ku5QkxayAn_yzLTpyAW-ZIgNAfdFxgcYdO5gkxCijEJtpWYXQxkKKYvZsx4FgwwjvkdiAFyn0nPVPymEN_1kZ-G7c.png"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Legends Premier League Season 6",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-legends-premier-league-season-6-round-4-469d4c4b5527",
+   "at": "2026-12-28T19:00:00.000Z",
+   "a": {
+    "name": "Sawadika",
+    "short": "sawadika"
+   },
+   "b": {
+    "name": "BoostGate Esports",
+    "short": "BGT",
+    "logo": "https://api.citoapi.com/img/m/AXIzf1JVc9kaG0uiA0S5slgGZSlH8b5xJ0s6O8ux64X5nNOtbn45iuu1ozv2R_heJ41ZsjRwiG3T4IJVDjk5hgnJ4TGu60_ZNTIbHJbMPzzY5N8IasdU10uTQ0U.png"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Legends Premier League Season 6",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-legends-premier-league-season-6-round-4-df4680f7528a",
+   "at": "2026-12-29T13:00:00.000Z",
+   "a": {
+    "name": "Terreno Gioco Esports",
+    "short": "terreno-gioco-esports"
+   },
+   "b": {
+    "name": "ITU Rangers",
+    "short": "itu-rangers"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Legends Premier League Season 6",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-legends-premier-league-season-6-round-4-bbde518675d3",
+   "at": "2026-12-29T16:00:00.000Z",
+   "a": {
+    "name": "Dominion Goblins",
+    "short": "GOB",
+    "logo": "https://api.citoapi.com/img/m/AZoNSK2iSD0xDqyc2-EZv26S9P_HmP1fGbrkqehsCJ4s-E4XxDgish3yrbIHkZNdypGV85NPSGD_azVFLMmXHasPWh6LpoMNH5eDRaH2lGPMDSmVUGpg_RU.png"
+   },
+   "b": {
+    "name": "Bubliki",
+    "short": "BBK",
+    "logo": "https://api.citoapi.com/img/m/AfvmCHO-RZ24-ovymvj7bzf6S8H5oAYwlWXgo6MzTW0YsfNr8hVVcKzQOOJoxrUVCho1jQx8V3KzIm5jmuup-I84fmDaTM60mw-JdUi0l5AU_e43lkDSmQ.png"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Legends Premier League Season 6",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-legends-premier-league-season-6-round-4-95a4004f9bc9",
+   "at": "2026-12-29T19:00:00.000Z",
+   "a": {
+    "name": "Francesinhas",
+    "short": "FCN",
+    "logo": "https://api.citoapi.com/img/m/AU0O822hmAz2WWWM6rfGVCrw7hDgT9mxSDZ2tcRLRHFaksL3RhluKcRTa68jA5Fy1SJwS11H_0oiBGqYBAqCuyuCwb17sFrYBpw9wCuBSCxr-FhCxiok4g.png"
+   },
+   "b": {
+    "name": "Team Phantasma",
+    "short": "TP",
+    "logo": "https://api.citoapi.com/img/m/Af5X9oQYc7XNMEzH0jdMP1ozPuu51ozmxxf42zrzECkk0byTVFVnqTjehDdJ6ToVW4zHHxqNl-1kEONfSudOh5p2y4rmOlk6ZEBQU4EzhUE8-w.png"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Legends Premier League Season 6",
+   "bestOf": 3
+  },
+  {
    "id": "lol-match-117682466380217492",
    "at": "2027-01-15T16:00:00.000Z",
    "a": {
@@ -1610,6 +1704,44 @@
     "name": "Team Heretics",
     "short": "TH",
     "logo": "https://api.citoapi.com/img/m/AYTZW6zmZMVuz5-QNuNzK-SxKObC-SOgs6knnB0llJjxEvOV05czFlgoNm1lwGUtk58x8dcKco6tYCsSjcGPNSGFtPKC2GfwfY_WAqiiZ7W-qK2M-qxKzMCbpknMvVV6bbMhWq_9.png"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Winter 2027",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-match-117682466380217540",
+   "at": "2027-01-17T16:00:00.000Z",
+   "a": {
+    "name": "GIANTX",
+    "short": "GX",
+    "logo": "https://api.citoapi.com/img/m/AUHVsDSyetX2FBIf9Fwdl8a-4dD5I1lEv8IMrcSnteQyu1XRN6Rd-PuOlFnhOjgemJIPBgwcvkiCR7mk3H63Hov7YSFFZ7H6pYrkFdtgSkV8rAWqfF6Fx8gE5IYV-YgnSH5y1Wy9tXA.png"
+   },
+   "b": {
+    "name": "SK Gaming",
+    "short": "SK",
+    "logo": "https://api.citoapi.com/img/m/AWjcM-7XC8ML3AxuOgURmd8XnsPVD7FXbV2JtzaKfYi8waJOmpYtUy5x2UjeC_yrxpJonT-fq3NVn9nY7lAxlTOuhLDP99RMhhFBNokoeXF8ZGxGif6DKwTSoPaDU0J9.png"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Winter 2027",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-match-117682466380217588",
+   "at": "2027-01-17T18:15:00.000Z",
+   "a": {
+    "name": "Karmine Corp",
+    "short": "KC",
+    "logo": "https://api.citoapi.com/img/m/ARS_0DijO2BtIYpgP4y0ieFIk0lu-TVUYO5DHZ4niRFdAt1yhLy2g--pSj-v4pvLi4ZgQ1AyujXU7GtzvKA45ZqiVnevdwoArDMatJb5VGp4D9t5Ew.png"
+   },
+   "b": {
+    "name": "Fnatic",
+    "short": "FNC",
+    "logo": "https://api.citoapi.com/img/m/AQOPnXiyAVR5Vr_gAK58MAP2D7qN6ErH-Rkm8zfiuOvttea4SywMyW_4bUtaatgOV1lZQbcg4TJGQJ5aOs6Rfi_7Au_ImMo-Lt6fIHioEiYlBdEzQ1Mv5yywKgwntFWTIno.png"
    },
    "sa": null,
    "sb": null,
