@@ -1,26 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-28T05:54:34.575Z",
+ "updated": "2026-12-28T15:52:54.733Z",
  "upcomingFetched": "2026-12-27T23:57:01.374Z",
- "recentFetched": "2026-12-28T05:54:34.575Z",
+ "recentFetched": "2026-12-28T15:52:54.733Z",
  "matches": [
-  {
-   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-7-1-1f754d58a5f3",
-   "at": "2026-12-07T15:00:00.000Z",
-   "a": {
-    "name": "Pilates &amp; Matcha",
-    "short": "pilates-amp-matcha"
-   },
-   "b": {
-    "name": "El Reinado Del Terror",
-    "short": "el-reinado-del-terror"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "ElmiilloR Invitational Cup 2026",
-   "bestOf": 2
-  },
   {
    "id": "lol-off-lpls5-arctic-pandas-oy-vs-wlgaming-espo-df231b34f4eb",
    "at": "2026-12-07T17:00:00.000Z",
@@ -1502,9 +1485,9 @@
     "short": "VLR",
     "logo": "https://api.citoapi.com/img/m/AeK-4P9Ovm3k8Zv7-G2QFlnmLUAIkS4OoMQaFG6DoFtCjLNe5Kk0K4L1GLy8zYklZabaO-BwXJxY4TKiDQnIvSEe8Edg_Dun35tK4R0AuAkFQ0__gafejMlDZ7tE2r0.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
    "event": "Legends Premier League Season 6",
    "bestOf": 3
   },
