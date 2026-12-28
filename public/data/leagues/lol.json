@@ -1,44 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-27T23:57:01.374Z",
+ "updated": "2026-12-28T05:54:34.575Z",
  "upcomingFetched": "2026-12-27T23:57:01.374Z",
- "recentFetched": "2026-12-27T20:06:10.461Z",
+ "recentFetched": "2026-12-28T05:54:34.575Z",
  "matches": [
-  {
-   "id": "lol-off-acl26fall-dorado-gaming-white-vs-dorado-526f04ce0c13",
-   "at": "2026-12-07T01:43:00.000Z",
-   "a": {
-    "name": "Dorado Gaming White",
-    "short": "dorado-gaming-white"
-   },
-   "b": {
-    "name": "Dorado Gaming Black",
-    "short": "dorado-gaming-black"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "ACL 2026 Fall",
-   "bestOf": 3
-  },
-  {
-   "id": "lol-off-acl26fall-contingent-esports-vs-classic-8fa5cf6c8f60",
-   "at": "2026-12-07T01:53:00.000Z",
-   "a": {
-    "name": "Contingent Esports",
-    "short": "CONT",
-    "logo": "https://api.citoapi.com/img/m/ATHywN3uNG0dC_PNhbdXUoHtNXrnFqnrYaBONdIkeJiBgLq3uOnwZlr67j7qQanreWzKDhMj_lD9vF6tsoqf1SleK9P3rBT0h7i8LxtJ1jN3iCgOnl1ppOsW.png"
-   },
-   "b": {
-    "name": "Classic eSports Red",
-    "short": "classic-esports-red"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "ACL 2026 Fall",
-   "bestOf": 3
-  },
   {
    "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-7-1-1f754d58a5f3",
    "at": "2026-12-07T15:00:00.000Z",
@@ -1518,9 +1483,9 @@
     "short": "BBK",
     "logo": "https://api.citoapi.com/img/m/AfvmCHO-RZ24-ovymvj7bzf6S8H5oAYwlWXgo6MzTW0YsfNr8hVVcKzQOOJoxrUVCho1jQx8V3KzIm5jmuup-I84fmDaTM60mw-JdUi0l5AU_e43lkDSmQ.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "Legends Premier League Season 6",
    "bestOf": 3
   },

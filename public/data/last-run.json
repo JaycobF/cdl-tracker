@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T23:57:01.374Z",
+ "at": "2026-12-28T05:54:34.575Z",
  "leagues": {
   "cdl": {
    "ok": true,
@@ -9,54 +9,40 @@
    "ok": true,
    "requests": [
     {
-     "path": "/lol/schedule/upcoming",
+     "path": "/lol/schedule/results",
      "ok": true,
      "shape": {
-      "top": "success,status,count,data,meta",
-      "count": 20,
+      "top": "success,count,total,hasMore,filters,data",
+      "count": 50,
       "firstKeys": [
        "matchId",
        "tournamentId",
-       "tournamentName",
-       "leagueId",
-       "leagueName",
-       "leagueSlug",
+       "tournament",
        "blockName",
        "round",
-       "team1",
-       "team2",
-       "winnerSlug",
+       "state",
        "strategy",
        "startTime",
        "endTime",
-       "state",
-       "source",
-       "metadataWarning",
-       "metadataWarnings",
-       "odds",
-       "h2hOdds",
-       "oddsAvailable"
+       "winnerSlug",
+       "teams",
+       "gameCount"
       ],
       "nested": {
-       "team1": [
+       "tournament": [
+        "tournamentId",
+        "name",
+        "slug",
+        "league"
+       ],
+       "teams": [
+        "[array]",
         "slug",
         "name",
-        "code",
+        "shortName",
         "logoUrl",
-        "score"
-       ],
-       "team2": [
-        "slug",
-        "name",
-        "code",
-        "logoUrl",
-        "score"
-       ],
-       "metadataWarnings": [
-        "[array]"
-       ],
-       "odds": [
-        "[array]"
+        "score",
+        "outcome"
        ]
       }
      }
@@ -65,101 +51,17 @@
   },
   "cs2": {
    "ok": true,
-   "requests": [
-    {
-     "path": "/cs2/matches/upcoming",
-     "ok": true,
-     "shape": {
-      "top": "success,data,meta",
-      "count": 6,
-      "firstKeys": [
-       "entityType",
-       "id",
-       "eventId",
-       "eventName",
-       "eventSlug",
-       "stageName",
-       "startsAt",
-       "endsAt",
-       "bestOf",
-       "status",
-       "team1Id",
-       "team2Id",
-       "team1Name",
-       "team2Name",
-       "team1Score",
-       "team2Score",
-       "winnerTeamId",
-       "liveState",
-       "vetoOrder",
-       "streamLinks",
-       "vodLinks",
-       "source",
-       "lastSyncedAt",
-       "lastVerified",
-       "confidence"
-      ],
-      "nested": {
-       "vetoOrder": [
-        "[array]"
-       ],
-       "event": [
-        "id",
-        "name",
-        "slug",
-        "imageUrl",
-        "prizePool",
-        "currency",
-        "location",
-        "format",
-        "teamCount",
-        "standings",
-        "startsAt",
-        "endsAt",
-        "status",
-        "tier",
-        "prestigeScore",
-        "region",
-        "isLan",
-        "confirmedStatus",
-        "streamLinks",
-        "vodLinks",
-        "source",
-        "lastSyncedAt",
-        "lastVerified",
-        "confidence",
-        "eventId"
-       ],
-       "maps": [
-        "[array]"
-       ],
-       "availableSubresources": [
-        "[array]"
-       ],
-       "unavailableSubresources": [
-        "[array]"
-       ],
-       "unavailableFields": [],
-       "dataAvailability": [
-        "playerStats"
-       ],
-       "odds": [
-        "[array]"
-       ]
-      }
-     }
-    }
-   ]
+   "requests": []
   },
   "dota2": {
    "ok": true,
    "requests": [
     {
-     "path": "/dota2/matches/upcoming",
+     "path": "/dota2/matches/recent",
      "ok": true,
      "shape": {
       "top": "success,data,meta",
-      "count": 8,
+      "count": 25,
       "firstKeys": [
        "id",
        "tournamentId",
@@ -226,7 +128,23 @@
         "lastSyncedAt"
        ],
        "games": [
-        "[array]"
+        "[array]",
+        "id",
+        "matchId",
+        "gameNumber",
+        "result",
+        "duration",
+        "radiantTeamId",
+        "direTeamId",
+        "winnerTeamId",
+        "lastSyncedAt",
+        "map_started_at",
+        "draft_completed_at",
+        "radiantScore",
+        "direScore",
+        "radiantWin",
+        "winnerSide",
+        "dotaMatchId"
        ]
       }
      }
