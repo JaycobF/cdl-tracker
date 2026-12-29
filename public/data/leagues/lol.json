@@ -1,79 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-28T15:52:54.733Z",
- "upcomingFetched": "2026-12-27T23:57:01.374Z",
- "recentFetched": "2026-12-28T15:52:54.733Z",
+ "updated": "2026-12-29T00:31:32.531Z",
+ "upcomingFetched": "2026-12-29T00:31:32.531Z",
+ "recentFetched": "2026-12-29T00:31:32.531Z",
  "matches": [
-  {
-   "id": "lol-off-lpls5-arctic-pandas-oy-vs-wlgaming-espo-df231b34f4eb",
-   "at": "2026-12-07T17:00:00.000Z",
-   "a": {
-    "name": "Arctic Pandas",
-    "short": "AP",
-    "logo": "https://api.citoapi.com/img/m/AR7ktrbiqWlehKS-I3-s2lVNTcZD4lYwN1c63rUIGX1nNq89jybTq3SMGtJC9yblZozh_Rq2aqSEzr2Egoc9TkgRLmO27oIh6FlMwSV7k_za3700Dg.png"
-   },
-   "b": {
-    "name": "WLGaming",
-    "short": "WLG",
-    "logo": "https://api.citoapi.com/img/m/AWevJ4R0zw3buILKYk4HebuSUyTc4TJBffGhY2zLF8voYARbPo0vvsXjvJq-mNYE0iywgUfk2e4XLZANvlg7unlENGjwNlkNM6ZTwQ.png"
-   },
-   "sa": 2,
-   "sb": 3,
-   "status": "completed",
-   "event": "Legends Premier League Season 5",
-   "bestOf": 5
-  },
-  {
-   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-7-2-95ba70c4c617",
-   "at": "2026-12-07T17:00:00.000Z",
-   "a": {
-    "name": "Coi",
-    "short": "coi"
-   },
-   "b": {
-    "name": "Pilates &amp; Matcha",
-    "short": "pilates-amp-matcha"
-   },
-   "sa": 1,
-   "sb": 1,
-   "status": "completed",
-   "event": "ElmiilloR Invitational Cup 2026",
-   "bestOf": 2
-  },
-  {
-   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-7-3-1610932b5b33",
-   "at": "2026-12-07T19:00:00.000Z",
-   "a": {
-    "name": "Desqualificats",
-    "short": "desqualificats"
-   },
-   "b": {
-    "name": "Quesazos",
-    "short": "quesazos"
-   },
-   "sa": 1,
-   "sb": 1,
-   "status": "completed",
-   "event": "ElmiilloR Invitational Cup 2026",
-   "bestOf": 2
-  },
-  {
-   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-8-3-7bb1ae6f4135",
-   "at": "2026-12-07T21:00:00.000Z",
-   "a": {
-    "name": "Sakura",
-    "short": "sakura"
-   },
-   "b": {
-    "name": "Los Chavalines",
-    "short": "los-chavalines"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "ElmiilloR Invitational Cup 2026",
-   "bestOf": 2
-  },
   {
    "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-8-1-83601c742aa9",
    "at": "2026-12-08T15:00:00.000Z",
@@ -1399,6 +1329,23 @@
    "bestOf": 3
   },
   {
+   "id": "lol-off-legend-cup-season-4-swiss-round-2-3-8840e8cfa024",
+   "at": "2026-12-27T08:00:00.000Z",
+   "a": {
+    "name": "Omnipotence",
+    "short": "omnipotence"
+   },
+   "b": {
+    "name": "7H",
+    "short": "7h"
+   },
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
+   "event": "Legend Cup Season 4",
+   "bestOf": 3
+  },
+  {
    "id": "lol-off-legends-premier-league-season-6-round-3-f70723b98dee",
    "at": "2026-12-27T10:00:00.000Z",
    "a": {
@@ -1414,6 +1361,23 @@
    "sb": 2,
    "status": "completed",
    "event": "Legends Premier League Season 6",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-legend-cup-season-4-swiss-round-2-4-fd11b9ad2e82",
+   "at": "2026-12-27T10:00:00.000Z",
+   "a": {
+    "name": "OIGaming",
+    "short": "oigaming"
+   },
+   "b": {
+    "name": "PE",
+    "short": "pe"
+   },
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "Legend Cup Season 4",
    "bestOf": 3
   },
   {
@@ -1504,9 +1468,9 @@
     "short": "CKZ",
     "logo": "https://api.citoapi.com/img/m/AQykOe3TVyCVjclsDRM-H2r9M8ku5QkxayAn_yzLTpyAW-ZIgNAfdFxgcYdO5gkxCijEJtpWYXQxkKKYvZsx4FgwwjvkdiAFyn0nPVPymEN_1kZ-G7c.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
    "event": "Legends Premier League Season 6",
    "bestOf": 3
   },
@@ -1522,9 +1486,9 @@
     "short": "BGT",
     "logo": "https://api.citoapi.com/img/m/AXIzf1JVc9kaG0uiA0S5slgGZSlH8b5xJ0s6O8ux64X5nNOtbn45iuu1ozv2R_heJ41ZsjRwiG3T4IJVDjk5hgnJ4TGu60_ZNTIbHJbMPzzY5N8IasdU10uTQ0U.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 1,
+   "sb": 2,
+   "status": "completed",
    "event": "Legends Premier League Season 6",
    "bestOf": 3
   },
@@ -1582,6 +1546,74 @@
    "status": "upcoming",
    "event": "Legends Premier League Season 6",
    "bestOf": 3
+  },
+  {
+   "id": "lol-off-legend-cup-season-4-swiss-round-3-1-fcf7d6a9b808",
+   "at": "2027-01-02T08:00:00.000Z",
+   "a": {
+    "name": "PE",
+    "short": "pe"
+   },
+   "b": {
+    "name": "7H",
+    "short": "7h"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Legend Cup Season 4",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-legend-cup-season-4-swiss-round-3-2-44cf3931a24d",
+   "at": "2027-01-02T10:00:00.000Z",
+   "a": {
+    "name": "Three Six Nine",
+    "short": "three-six-nine"
+   },
+   "b": {
+    "name": "Zeal Temperature",
+    "short": "zeal-temperature"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Legend Cup Season 4",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-legend-cup-season-4-swiss-round-3-3-8500230be129",
+   "at": "2027-01-03T06:00:00.000Z",
+   "a": {
+    "name": "K.O",
+    "short": "k-o"
+   },
+   "b": {
+    "name": "Big Green Mood",
+    "short": "big-green-mood"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Legend Cup Season 4",
+   "bestOf": 5
+  },
+  {
+   "id": "lol-off-legend-cup-season-4-swiss-round-3-4-551056dd85dc",
+   "at": "2027-01-03T09:00:00.000Z",
+   "a": {
+    "name": "OIGaming",
+    "short": "oigaming"
+   },
+   "b": {
+    "name": "Omnipotence",
+    "short": "omnipotence"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Legend Cup Season 4",
+   "bestOf": 5
   },
   {
    "id": "lol-match-117682466380217492",
@@ -1690,6 +1722,44 @@
     "name": "Fnatic",
     "short": "FNC",
     "logo": "https://api.citoapi.com/img/m/AQOPnXiyAVR5Vr_gAK58MAP2D7qN6ErH-Rkm8zfiuOvttea4SywMyW_4bUtaatgOV1lZQbcg4TJGQJ5aOs6Rfi_7Au_ImMo-Lt6fIHioEiYlBdEzQ1Mv5yywKgwntFWTIno.png"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Winter 2027",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-match-117682466380217428",
+   "at": "2027-01-18T16:00:00.000Z",
+   "a": {
+    "name": "Team Heretics",
+    "short": "TH",
+    "logo": "https://api.citoapi.com/img/m/AYTZW6zmZMVuz5-QNuNzK-SxKObC-SOgs6knnB0llJjxEvOV05czFlgoNm1lwGUtk58x8dcKco6tYCsSjcGPNSGFtPKC2GfwfY_WAqiiZ7W-qK2M-qxKzMCbpknMvVV6bbMhWq_9.png"
+   },
+   "b": {
+    "name": "Shifters",
+    "short": "SHFT",
+    "logo": "https://api.citoapi.com/img/m/AddrwqqGC3ARsXyWnYmx8w4YkvIle3qoWzQUX-FzQB-goOka5fuj5HgSkazyUBENIV1ks4k5FMhyWHoEEFbnj2VNRXClDsrAlGNCBp-nYICv2mMg2khtUgr3Z3v4KCX5TZAyPM_GBBQp.png"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Winter 2027",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-match-117682466380217576",
+   "at": "2027-01-18T18:15:00.000Z",
+   "a": {
+    "name": "Fnatic",
+    "short": "FNC",
+    "logo": "https://api.citoapi.com/img/m/AQOPnXiyAVR5Vr_gAK58MAP2D7qN6ErH-Rkm8zfiuOvttea4SywMyW_4bUtaatgOV1lZQbcg4TJGQJ5aOs6Rfi_7Au_ImMo-Lt6fIHioEiYlBdEzQ1Mv5yywKgwntFWTIno.png"
+   },
+   "b": {
+    "name": "Movistar KOI",
+    "short": "MKOI",
+    "logo": "https://api.citoapi.com/img/m/AbFbjtqRhoIlJcnRxd4jSiPpCuCbvBGHMA1yHYhlhxPLL2FmEbwSHNu4kOmdFbMmmv4Ocx4a0lS6FBXRVheSFsCqScoe197WF_U8ao4wYqq_gT5jDC70qTYWqTfR-umJ4ZtAOBeY.png"
    },
    "sa": null,
    "sb": null,
