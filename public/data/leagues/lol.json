@@ -1,45 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-29T00:31:32.531Z",
+ "updated": "2026-12-29T15:58:27.896Z",
  "upcomingFetched": "2026-12-29T00:31:32.531Z",
- "recentFetched": "2026-12-29T00:31:32.531Z",
+ "recentFetched": "2026-12-29T15:58:27.896Z",
  "matches": [
-  {
-   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-8-1-83601c742aa9",
-   "at": "2026-12-08T15:00:00.000Z",
-   "a": {
-    "name": "Coi",
-    "short": "coi"
-   },
-   "b": {
-    "name": "El Reinado Del Terror",
-    "short": "el-reinado-del-terror"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "ElmiilloR Invitational Cup 2026",
-   "bestOf": 2
-  },
-  {
-   "id": "lol-off-lpls5-colossal-gaming-vs-vlr-2026-12-08-afbe78b664cd",
-   "at": "2026-12-08T15:00:00.000Z",
-   "a": {
-    "name": "Colossal Gaming",
-    "short": "CG",
-    "logo": "https://api.citoapi.com/img/m/AcS52wBPwYobACG9aOZUfPqoL39d6AQmdhnmyTdaugyDkGTCO_E52XWbOO1AROICKVv40B7emaoNTdEDaESWzPrQ0xCjXPx9sAPfX3XVPJ_RLW3SjIHzDtxIeJgHQFDdWQgrPChHOugvOuAXLx5t.png"
-   },
-   "b": {
-    "name": "Valerion",
-    "short": "VLR",
-    "logo": "https://api.citoapi.com/img/m/AeK-4P9Ovm3k8Zv7-G2QFlnmLUAIkS4OoMQaFG6DoFtCjLNe5Kk0K4L1GLy8zYklZabaO-BwXJxY4TKiDQnIvSEe8Edg_Dun35tK4R0AuAkFQ0__gafejMlDZ7tE2r0.png"
-   },
-   "sa": 3,
-   "sb": 2,
-   "status": "completed",
-   "event": "Legends Premier League Season 5",
-   "bestOf": 5
-  },
   {
    "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-7-4-6f9623cc74cc",
    "at": "2026-12-08T19:00:00.000Z",
@@ -1503,9 +1467,9 @@
     "name": "ITU Rangers",
     "short": "itu-rangers"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
    "event": "Legends Premier League Season 6",
    "bestOf": 3
   },
