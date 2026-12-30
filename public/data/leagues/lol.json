@@ -1,26 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-30T02:42:41.964Z",
+ "updated": "2026-12-30T17:32:51.226Z",
  "upcomingFetched": "2026-12-30T02:42:41.964Z",
- "recentFetched": "2026-12-30T02:42:41.964Z",
+ "recentFetched": "2026-12-30T17:32:51.226Z",
  "matches": [
-  {
-   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-8-2-fc87ad48fc9b",
-   "at": "2026-12-09T15:00:00.000Z",
-   "a": {
-    "name": "Pilates &amp; Matcha",
-    "short": "pilates-amp-matcha"
-   },
-   "b": {
-    "name": "Quesazos",
-    "short": "quesazos"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "ElmiilloR Invitational Cup 2026",
-   "bestOf": 2
-  },
   {
    "id": "lol-off-lpls5-wlgaming-esports-vs-colossal-gami-2d7eff3a45c7",
    "at": "2026-12-10T14:00:00.000Z",
@@ -1489,9 +1472,9 @@
     "short": "CKZ",
     "logo": "https://api.citoapi.com/img/m/AQykOe3TVyCVjclsDRM-H2r9M8ku5QkxayAn_yzLTpyAW-ZIgNAfdFxgcYdO5gkxCijEJtpWYXQxkKKYvZsx4FgwwjvkdiAFyn0nPVPymEN_1kZ-G7c.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "Legends Premier League Season 6",
    "bestOf": 3
   },
