@@ -1,43 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-29T15:58:27.896Z",
- "upcomingFetched": "2026-12-29T00:31:32.531Z",
- "recentFetched": "2026-12-29T15:58:27.896Z",
+ "updated": "2026-12-30T02:42:41.964Z",
+ "upcomingFetched": "2026-12-30T02:42:41.964Z",
+ "recentFetched": "2026-12-30T02:42:41.964Z",
  "matches": [
-  {
-   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-7-4-6f9623cc74cc",
-   "at": "2026-12-08T19:00:00.000Z",
-   "a": {
-    "name": "Sakura",
-    "short": "sakura"
-   },
-   "b": {
-    "name": "Los Xokeros",
-    "short": "los-xokeros"
-   },
-   "sa": 1,
-   "sb": 1,
-   "status": "completed",
-   "event": "ElmiilloR Invitational Cup 2026",
-   "bestOf": 2
-  },
-  {
-   "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-6-2-775ab07618c4",
-   "at": "2026-12-08T21:00:00.000Z",
-   "a": {
-    "name": "Desqualificats",
-    "short": "desqualificats"
-   },
-   "b": {
-    "name": "Los Chavalines",
-    "short": "los-chavalines"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "ElmiilloR Invitational Cup 2026",
-   "bestOf": 2
-  },
   {
    "id": "lol-off-elmiillor-invitational-cup-2026-group-stage-round-8-2-fc87ad48fc9b",
    "at": "2026-12-09T15:00:00.000Z",
@@ -1486,9 +1452,9 @@
     "short": "BBK",
     "logo": "https://api.citoapi.com/img/m/AfvmCHO-RZ24-ovymvj7bzf6S8H5oAYwlWXgo6MzTW0YsfNr8hVVcKzQOOJoxrUVCho1jQx8V3KzIm5jmuup-I84fmDaTM60mw-JdUi0l5AU_e43lkDSmQ.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
    "event": "Legends Premier League Season 6",
    "bestOf": 3
   },
@@ -1504,6 +1470,61 @@
     "name": "Team Phantasma",
     "short": "TP",
     "logo": "https://api.citoapi.com/img/m/Af5X9oQYc7XNMEzH0jdMP1ozPuu51ozmxxf42zrzECkk0byTVFVnqTjehDdJ6ToVW4zHHxqNl-1kEONfSudOh5p2y4rmOlk6ZEBQU4EzhUE8-w.png"
+   },
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
+   "event": "Legends Premier League Season 6",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-legends-premier-league-season-6-round-5-f99f49dd2d17",
+   "at": "2026-12-30T13:00:00.000Z",
+   "a": {
+    "name": "Terreno Gioco Esports",
+    "short": "terreno-gioco-esports"
+   },
+   "b": {
+    "name": "CITA Kaizen",
+    "short": "CKZ",
+    "logo": "https://api.citoapi.com/img/m/AQykOe3TVyCVjclsDRM-H2r9M8ku5QkxayAn_yzLTpyAW-ZIgNAfdFxgcYdO5gkxCijEJtpWYXQxkKKYvZsx4FgwwjvkdiAFyn0nPVPymEN_1kZ-G7c.png"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Legends Premier League Season 6",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-legends-premier-league-season-6-round-5-8480c5d9268c",
+   "at": "2026-12-30T16:00:00.000Z",
+   "a": {
+    "name": "Valerion",
+    "short": "VLR",
+    "logo": "https://api.citoapi.com/img/m/AeK-4P9Ovm3k8Zv7-G2QFlnmLUAIkS4OoMQaFG6DoFtCjLNe5Kk0K4L1GLy8zYklZabaO-BwXJxY4TKiDQnIvSEe8Edg_Dun35tK4R0AuAkFQ0__gafejMlDZ7tE2r0.png"
+   },
+   "b": {
+    "name": "Bubliki",
+    "short": "BBK",
+    "logo": "https://api.citoapi.com/img/m/AfvmCHO-RZ24-ovymvj7bzf6S8H5oAYwlWXgo6MzTW0YsfNr8hVVcKzQOOJoxrUVCho1jQx8V3KzIm5jmuup-I84fmDaTM60mw-JdUi0l5AU_e43lkDSmQ.png"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Legends Premier League Season 6",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-off-legends-premier-league-season-6-round-5-f18a388b7734",
+   "at": "2026-12-30T19:00:00.000Z",
+   "a": {
+    "name": "Sawadika",
+    "short": "sawadika"
+   },
+   "b": {
+    "name": "Francesinhas",
+    "short": "FCN",
+    "logo": "https://api.citoapi.com/img/m/AU0O822hmAz2WWWM6rfGVCrw7hDgT9mxSDZ2tcRLRHFaksL3RhluKcRTa68jA5Fy1SJwS11H_0oiBGqYBAqCuyuCwb17sFrYBpw9wCuBSCxr-FhCxiok4g.png"
    },
    "sa": null,
    "sb": null,
