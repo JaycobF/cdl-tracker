@@ -1,28 +1,9 @@
 {
  "id": "cs2",
- "updated": "2026-12-30T02:42:41.964Z",
+ "updated": "2026-12-30T09:56:30.943Z",
  "upcomingFetched": "2026-12-30T02:42:41.964Z",
- "recentFetched": "2026-12-29T07:42:06.300Z",
+ "recentFetched": "2026-12-30T09:56:30.943Z",
  "matches": [
-  {
-   "id": "cs2-match-2401088",
-   "at": "2026-12-09T08:35:28.000Z",
-   "a": {
-    "name": "Azuolas",
-    "short": "AZUOLAS",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/163840ebae568e93c8b05f95e0963bb2.webp"
-   },
-   "b": {
-    "name": "Lunacy",
-    "short": "LUNACY",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/bfbc6dd5ae5abc9b6db84eff3cd5b45a.webp"
-   },
-   "sa": 0,
-   "sb": 1,
-   "status": "completed",
-   "event": "European Pro League Series 11",
-   "bestOf": 3
-  },
   {
    "id": "cs2-match-2400952",
    "at": "2026-12-09T10:00:00.000Z",
@@ -6399,9 +6380,28 @@
     "short": "WXM",
     "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/a980fb218caf7a3dbeca21e48e053a8f.avif"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 0,
+   "status": "completed",
+   "event": "MaceMedia VOID Masters 2026",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401274",
+   "at": "2026-12-30T05:00:00.000Z",
+   "a": {
+    "name": "5star",
+    "short": "5STAR",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/6771fb41728308e386d1c51a2d7e3f7e.webp"
+   },
+   "b": {
+    "name": "Lynn Vision",
+    "short": "LV",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/d402a884cf0a785e81aff54f8d15c403.webp"
+   },
+   "sa": 0,
+   "sb": 2,
+   "status": "completed",
    "event": "MaceMedia VOID Masters 2026",
    "bestOf": 3
   }
