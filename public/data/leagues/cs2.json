@@ -1,250 +1,9 @@
 {
  "id": "cs2",
- "updated": "2026-12-30T09:56:30.943Z",
- "upcomingFetched": "2026-12-30T02:42:41.964Z",
+ "updated": "2026-12-31T03:35:46.008Z",
+ "upcomingFetched": "2026-12-31T03:35:46.008Z",
  "recentFetched": "2026-12-30T09:56:30.943Z",
  "matches": [
-  {
-   "id": "cs2-match-2400952",
-   "at": "2026-12-09T10:00:00.000Z",
-   "a": {
-    "name": "Abyssal",
-    "short": "ABYSSAL",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/2b31b4e6edd633cd6980661c45f8737f.webp"
-   },
-   "b": {
-    "name": "Rooster",
-    "short": "ROOSTER",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/37f0653c4f19108ec45953e750ed9d63.webp"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 Oceania Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2401087",
-   "at": "2026-12-09T11:30:00.000Z",
-   "a": {
-    "name": "Spectre",
-    "short": "SPECTRE"
-   },
-   "b": {
-    "name": "TulpaR",
-    "short": "TULPAR"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "European Pro League Series 11",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400852",
-   "at": "2026-12-09T11:57:18.040Z",
-   "a": {
-    "name": "ex-ASTRAL",
-    "short": "EXASTRAL"
-   },
-   "b": {
-    "name": "BASEMENT BOYS",
-    "short": "BB",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/9437604732f8a7f6b9217dc56ffe3ce3.webp"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "CCT 2026 Europe Series 16",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2401033",
-   "at": "2026-12-09T13:56:43.940Z",
-   "a": {
-    "name": "Avengers",
-    "short": "AVENGERS"
-   },
-   "b": {
-    "name": "WXM",
-    "short": "WXM",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/a980fb218caf7a3dbeca21e48e053a8f.avif"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2401141",
-   "at": "2026-12-09T13:59:12.306Z",
-   "a": {
-    "name": "WBT Academy",
-    "short": "WA",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/dbef6f7def27fe0fbb5837222808c4aa.webp"
-   },
-   "b": {
-    "name": "Nemesis",
-    "short": "NEMESIS",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/98524cfc483ab1a2e256906d61ee14bc.webp"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 Europe Cup 14",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2401142",
-   "at": "2026-12-09T13:59:33.713Z",
-   "a": {
-    "name": "magic",
-    "short": "MAGIC",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/b7af379661a8e04f6ebc442f39434735.webp"
-   },
-   "b": {
-    "name": "33",
-    "short": "33",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/4cb113879694b523b9c748c4006faec1.webp"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 Europe Cup 14",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400853",
-   "at": "2026-12-09T15:00:00.000Z",
-   "a": {
-    "name": "Johnny Speeds",
-    "short": "JS",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/8a19aeb7d6d4dffb81b302211c1f1d26.webp"
-   },
-   "b": {
-    "name": "Spectre",
-    "short": "SPECTRE"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "CCT 2026 Europe Series 16",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2401069",
-   "at": "2026-12-09T17:00:00.000Z",
-   "a": {
-    "name": "OLDBOYS PL",
-    "short": "OP",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/eff54175ea6efaf94c14decdb411997b.webp"
-   },
-   "b": {
-    "name": "Al Ahli",
-    "short": "ALAHLI"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "ESEA Advanced Season 59 Europe",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2401143",
-   "at": "2026-12-09T18:00:00.000Z",
-   "a": {
-    "name": "WBT Academy",
-    "short": "WA",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/dbef6f7def27fe0fbb5837222808c4aa.webp"
-   },
-   "b": {
-    "name": "33",
-    "short": "33",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/4cb113879694b523b9c748c4006faec1.webp"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 Europe Cup 14",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2401144",
-   "at": "2026-12-09T18:00:00.000Z",
-   "a": {
-    "name": "Nemesis",
-    "short": "NEMESIS",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/98524cfc483ab1a2e256906d61ee14bc.webp"
-   },
-   "b": {
-    "name": "magic",
-    "short": "MAGIC",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/b7af379661a8e04f6ebc442f39434735.webp"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 Europe Cup 14",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400854",
-   "at": "2026-12-09T18:30:00.000Z",
-   "a": {
-    "name": "Butterfly",
-    "short": "BUTTERFL",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/fdd1f8a41c1042ac4139dd5a00d58c61.webp"
-   },
-   "b": {
-    "name": "Leo",
-    "short": "LEO",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/5edf6ccae4779dc22bb759938f629fa4.webp"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "CCT 2026 Europe Series 16",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2400982",
-   "at": "2026-12-09T21:58:09.326Z",
-   "a": {
-    "name": "DENDELE",
-    "short": "DENDELE",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/bdd130b51327ab22bcd342bca67e4608.webp"
-   },
-   "b": {
-    "name": "paiN",
-    "short": "PAIN",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/536b1fd4a83fbd5eb935e2d08bc51ab6.svg"
-   },
-   "sa": 2,
-   "sb": 1,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 South America Cup 4",
-   "bestOf": 3
-  },
-  {
-   "id": "cs2-match-2401012",
-   "at": "2026-12-10T01:54:26.134Z",
-   "a": {
-    "name": "Voca",
-    "short": "VOCA",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/97b7258809d8aa28407903d4fb47a86c.webp"
-   },
-   "b": {
-    "name": "Marsborne",
-    "short": "MARSBORN",
-    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/3da4ca9ea4931c597cd1bbca72aced80.webp"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "ESL Challenger League Season 52 North America Cup 4",
-   "bestOf": 3
-  },
   {
    "id": "cs2-match-2401090",
    "at": "2026-12-10T08:49:19.082Z",
@@ -6403,6 +6162,407 @@
    "sb": 2,
    "status": "completed",
    "event": "MaceMedia VOID Masters 2026",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401432",
+   "at": "2027-01-02T05:00:00.000Z",
+   "a": {
+    "name": "Chinggis Warriors",
+    "short": "CW",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/07f8aa3ca5e4006d68956e71b1e9d57c.webp"
+   },
+   "b": {
+    "name": "Avengers",
+    "short": "AVENGERS"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Hero Esports ACL Challenger 2027 Season 1: BLAST Premier Rising Event",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401433",
+   "at": "2027-01-02T07:00:00.000Z",
+   "a": {
+    "name": "5star",
+    "short": "5STAR",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/6771fb41728308e386d1c51a2d7e3f7e.webp"
+   },
+   "b": {
+    "name": "The Huns",
+    "short": "THEHUNS",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/1401d01a8a8e66775093948c81336f4a.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Hero Esports ACL Challenger 2027 Season 1: BLAST Premier Rising Event",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401434",
+   "at": "2027-01-02T09:00:00.000Z",
+   "a": {
+    "name": "TYLOO",
+    "short": "TYLOO",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/992d90188ac05d285d7a556d8f11dad9.svg"
+   },
+   "b": {
+    "name": "madlikewizards",
+    "short": "MADLIKEW",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/9cfe4a1e0b028145f77cced3bec1d001.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Hero Esports ACL Challenger 2027 Season 1: BLAST Premier Rising Event",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401439",
+   "at": "2027-01-02T10:00:00.000Z",
+   "a": {
+    "name": "BIG",
+    "short": "BIG",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/b6b03159d5cd2854818eef78d4060e1b.svg"
+   },
+   "b": {
+    "name": "1113",
+    "short": "1113"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "RES Showdown 5 Europe: BLAST Premier Rising Event",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401435",
+   "at": "2027-01-02T11:00:00.000Z",
+   "a": {
+    "name": "NEXVOID",
+    "short": "NEXVOID",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/3d2c04162ca17e9452df83d202bc56ed.webp"
+   },
+   "b": {
+    "name": "Morningstar",
+    "short": "MORNINGS",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/c25eb3b864b3a71da8c842f225be45f2.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Hero Esports ACL Challenger 2027 Season 1: BLAST Premier Rising Event",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401440",
+   "at": "2027-01-02T13:00:00.000Z",
+   "a": {
+    "name": "Inner Circle",
+    "short": "IC",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/9e5e492be07c91a959dee1d876392043.webp"
+   },
+   "b": {
+    "name": "KOI",
+    "short": "KOI",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/afee95c3f942f49603725d2abf469c16.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "RES Showdown 5 Europe: BLAST Premier Rising Event",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401446",
+   "at": "2027-01-02T15:00:00.000Z",
+   "a": {
+    "name": "DENDELE",
+    "short": "DENDELE",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/bdd130b51327ab22bcd342bca67e4608.webp"
+   },
+   "b": {
+    "name": "FAKEDOI",
+    "short": "FAKEDOI"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "RES Showdown 5 South America: BLAST Premier Rising Event",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401441",
+   "at": "2027-01-02T16:00:00.000Z",
+   "a": {
+    "name": "fnatic",
+    "short": "FNATIC",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/e26b4bd4a6b227b915b37099294d35a4.svg"
+   },
+   "b": {
+    "name": "Johnny Speeds",
+    "short": "JS",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/8a19aeb7d6d4dffb81b302211c1f1d26.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "RES Showdown 5 Europe: BLAST Premier Rising Event",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401447",
+   "at": "2027-01-02T18:00:00.000Z",
+   "a": {
+    "name": "ShindeN",
+    "short": "SHINDEN",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/5aecf8211fe6e34bd1c4863d1c2665ba.webp"
+   },
+   "b": {
+    "name": "tao toma",
+    "short": "TAOTOMA"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "RES Showdown 5 South America: BLAST Premier Rising Event",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401442",
+   "at": "2027-01-02T19:00:00.000Z",
+   "a": {
+    "name": "Virtus.pro",
+    "short": "VP",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/68db9c499141e90866a92cea2d99e411.svg"
+   },
+   "b": {
+    "name": "LUNTIKI",
+    "short": "LUNTIKI",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/0174f39ec144cec4b79ee0e97931bf32.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "RES Showdown 5 Europe: BLAST Premier Rising Event",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401448",
+   "at": "2027-01-02T21:00:00.000Z",
+   "a": {
+    "name": "Imperial",
+    "short": "IMPERIAL",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/29bbe10cc9d3db75d893f1dbe035dd17.png"
+   },
+   "b": {
+    "name": "DKR",
+    "short": "DKR"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "RES Showdown 5 South America: BLAST Premier Rising Event",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-2401449",
+   "at": "2027-01-03T00:00:00.000Z",
+   "a": {
+    "name": "paiN",
+    "short": "PAIN",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/536b1fd4a83fbd5eb935e2d08bc51ab6.svg"
+   },
+   "b": {
+    "name": "Telas",
+    "short": "TELAS"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "RES Showdown 5 South America: BLAST Premier Rising Event",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-78ca9c0e833e1ea6",
+   "at": "2027-01-03T09:00:00.000Z",
+   "a": {
+    "name": "PCIFIC",
+    "short": "PCIFIC",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/31173c1ac3ac276ed19e41d804ef8fdc.webp"
+   },
+   "b": {
+    "name": "Bad Beavers",
+    "short": "bad-beavers"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "United21 Christmas Cup 2026",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-949e6d39b846f80a",
+   "at": "2027-01-03T11:30:00.000Z",
+   "a": {
+    "name": "EAC",
+    "short": "EAC",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/d39295645751e8aa90c05259f406c3cd.webp"
+   },
+   "b": {
+    "name": "KOMANDA",
+    "short": "KOMANDA"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "United21 Christmas Cup 2026",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-52d173a23fdc7fe4",
+   "at": "2027-01-03T14:00:00.000Z",
+   "a": {
+    "name": "Toobisie",
+    "short": "TOOBISIE",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/87abc30a8e473aec3e3a2d3cab5c8efd.webp"
+   },
+   "b": {
+    "name": "Passion Academy",
+    "short": "passion-academy"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "United21 Christmas Cup 2026",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-fb4afa0ef4829fa4",
+   "at": "2027-01-03T16:30:00.000Z",
+   "a": {
+    "name": "WIMOK",
+    "short": "WIMOK",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/5a8d2e1a2b759fe546413b11be933339.webp"
+   },
+   "b": {
+    "name": "TheChampionGG",
+    "short": "thechampiongg"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "United21 Christmas Cup 2026",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-3271570ffa0441fb",
+   "at": "2027-01-04T11:30:00.000Z",
+   "a": {
+    "name": "PCIFIC",
+    "short": "PCIFIC",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/31173c1ac3ac276ed19e41d804ef8fdc.webp"
+   },
+   "b": {
+    "name": "Fortress",
+    "short": "FORTRESS",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/28e0a7a008387a1ce1d690123281fc2e.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "European Pro League Regular Season 8",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-7f08b3508e6f3acb",
+   "at": "2027-01-04T14:00:00.000Z",
+   "a": {
+    "name": "Invicta",
+    "short": "INVICTA",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/d469911f5c7eafbe326ca539f8e0df15.webp"
+   },
+   "b": {
+    "name": "NAVI Junior",
+    "short": "NJ",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/32a0d6fec7440beb8d7b356bbdc06fbc.svg"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "European Pro League Regular Season 8",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-7645b8a61a7fd9ae",
+   "at": "2027-01-06T09:00:00.000Z",
+   "a": {
+    "name": "Mix5",
+    "short": "mix5"
+   },
+   "b": {
+    "name": "TheChampionGG",
+    "short": "thechampiongg"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "European Pro League Regular Season 8",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-37f8fdb48de3b638",
+   "at": "2027-01-06T11:30:00.000Z",
+   "a": {
+    "name": "BALU TEAM",
+    "short": "balu-team"
+   },
+   "b": {
+    "name": "Bad Beavers",
+    "short": "bad-beavers"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "European Pro League Regular Season 8",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-ee7a0459b94a6ce6",
+   "at": "2027-01-07T09:00:00.000Z",
+   "a": {
+    "name": "Passion Academy",
+    "short": "passion-academy"
+   },
+   "b": {
+    "name": "OldMix",
+    "short": "oldmix"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "European Pro League Regular Season 8",
+   "bestOf": 3
+  },
+  {
+   "id": "cs2-match-8eec4028b5dc8418",
+   "at": "2027-01-07T11:30:00.000Z",
+   "a": {
+    "name": "South Park",
+    "short": "south-park"
+   },
+   "b": {
+    "name": "EAC",
+    "short": "EAC",
+    "logo": "https://api.citoapi.com/api/v1/public/images/cs2/logos/d39295645751e8aa90c05259f406c3cd.webp"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "European Pro League Regular Season 8",
    "bestOf": 3
   }
  ]

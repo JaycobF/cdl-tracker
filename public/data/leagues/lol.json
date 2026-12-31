@@ -1,8 +1,8 @@
 {
  "id": "lol",
- "updated": "2026-12-30T17:32:51.226Z",
- "upcomingFetched": "2026-12-30T02:42:41.964Z",
- "recentFetched": "2026-12-30T17:32:51.226Z",
+ "updated": "2026-12-31T03:35:46.008Z",
+ "upcomingFetched": "2026-12-31T03:35:46.008Z",
+ "recentFetched": "2026-12-31T03:35:46.008Z",
  "matches": [
   {
    "id": "lol-off-lpls5-wlgaming-esports-vs-colossal-gami-2d7eff3a45c7",
@@ -1491,9 +1491,9 @@
     "short": "BBK",
     "logo": "https://api.citoapi.com/img/m/AfvmCHO-RZ24-ovymvj7bzf6S8H5oAYwlWXgo6MzTW0YsfNr8hVVcKzQOOJoxrUVCho1jQx8V3KzIm5jmuup-I84fmDaTM60mw-JdUi0l5AU_e43lkDSmQ.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
    "event": "Legends Premier League Season 6",
    "bestOf": 3
   },
@@ -1509,9 +1509,9 @@
     "short": "FCN",
     "logo": "https://api.citoapi.com/img/m/AU0O822hmAz2WWWM6rfGVCrw7hDgT9mxSDZ2tcRLRHFaksL3RhluKcRTa68jA5Fy1SJwS11H_0oiBGqYBAqCuyuCwb17sFrYBpw9wCuBSCxr-FhCxiok4g.png"
    },
-   "sa": null,
-   "sb": null,
-   "status": "upcoming",
+   "sa": 2,
+   "sb": 1,
+   "status": "completed",
    "event": "Legends Premier League Season 6",
    "bestOf": 3
   },
