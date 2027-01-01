@@ -1,28 +1,9 @@
 {
  "id": "lol",
- "updated": "2026-12-31T03:35:46.008Z",
- "upcomingFetched": "2026-12-31T03:35:46.008Z",
+ "updated": "2027-01-01T07:41:01.923Z",
+ "upcomingFetched": "2027-01-01T07:41:01.923Z",
  "recentFetched": "2026-12-31T03:35:46.008Z",
  "matches": [
-  {
-   "id": "lol-off-lpls5-wlgaming-esports-vs-colossal-gami-2d7eff3a45c7",
-   "at": "2026-12-10T14:00:00.000Z",
-   "a": {
-    "name": "WLGaming",
-    "short": "WLG",
-    "logo": "https://api.citoapi.com/img/m/AWevJ4R0zw3buILKYk4HebuSUyTc4TJBffGhY2zLF8voYARbPo0vvsXjvJq-mNYE0iywgUfk2e4XLZANvlg7unlENGjwNlkNM6ZTwQ.png"
-   },
-   "b": {
-    "name": "Colossal Gaming",
-    "short": "CG",
-    "logo": "https://api.citoapi.com/img/m/AcS52wBPwYobACG9aOZUfPqoL39d6AQmdhnmyTdaugyDkGTCO_E52XWbOO1AROICKVv40B7emaoNTdEDaESWzPrQ0xCjXPx9sAPfX3XVPJ_RLW3SjIHzDtxIeJgHQFDdWQgrPChHOugvOuAXLx5t.png"
-   },
-   "sa": 3,
-   "sb": 2,
-   "status": "completed",
-   "event": "Legends Premier League Season 5",
-   "bestOf": 5
-  },
   {
    "id": "lol-off-lpls5-arctic-pandas-oy-vs-vlr-2026-12-1-f16c7776c3c1",
    "at": "2026-12-11T13:00:00.000Z",
@@ -1728,6 +1709,44 @@
     "name": "Movistar KOI",
     "short": "MKOI",
     "logo": "https://api.citoapi.com/img/m/AbFbjtqRhoIlJcnRxd4jSiPpCuCbvBGHMA1yHYhlhxPLL2FmEbwSHNu4kOmdFbMmmv4Ocx4a0lS6FBXRVheSFsCqScoe197WF_U8ao4wYqq_gT5jDC70qTYWqTfR-umJ4ZtAOBeY.png"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Winter 2027",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-match-117682466380217520",
+   "at": "2027-01-21T16:00:00.000Z",
+   "a": {
+    "name": "Shifters",
+    "short": "SHFT",
+    "logo": "https://api.citoapi.com/img/m/AddrwqqGC3ARsXyWnYmx8w4YkvIle3qoWzQUX-FzQB-goOka5fuj5HgSkazyUBENIV1ks4k5FMhyWHoEEFbnj2VNRXClDsrAlGNCBp-nYICv2mMg2khtUgr3Z3v4KCX5TZAyPM_GBBQp.png"
+   },
+   "b": {
+    "name": "SK Gaming",
+    "short": "SK",
+    "logo": "https://api.citoapi.com/img/m/AWjcM-7XC8ML3AxuOgURmd8XnsPVD7FXbV2JtzaKfYi8waJOmpYtUy5x2UjeC_yrxpJonT-fq3NVn9nY7lAxlTOuhLDP99RMhhFBNokoeXF8ZGxGif6DKwTSoPaDU0J9.png"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Winter 2027",
+   "bestOf": 3
+  },
+  {
+   "id": "lol-match-117682466380217464",
+   "at": "2027-01-21T18:15:00.000Z",
+   "a": {
+    "name": "Natus Vincere",
+    "short": "NAVI",
+    "logo": "https://api.citoapi.com/img/m/AT1QpLC-8ittUhTYjifjkDpItBtaYbpnfloTkQJQ-FXivR8Aou3LUMXGXLEyhzkkO10_52ojMM364sdqH_qmR5GEhsh6fYjfc6PGj0ku-mLTYF3rHwFSmUsZBzoMjHfIow.png"
+   },
+   "b": {
+    "name": "GIANTX",
+    "short": "GX",
+    "logo": "https://api.citoapi.com/img/m/AUHVsDSyetX2FBIf9Fwdl8a-4dD5I1lEv8IMrcSnteQyu1XRN6Rd-PuOlFnhOjgemJIPBgwcvkiCR7mk3H63Hov7YSFFZ7H6pYrkFdtgSkV8rAWqfF6Fx8gE5IYV-YgnSH5y1Wy9tXA.png"
    },
    "sa": null,
    "sb": null,

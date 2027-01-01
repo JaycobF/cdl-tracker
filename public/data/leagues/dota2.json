@@ -1,78 +1,9 @@
 {
  "id": "dota2",
- "updated": "2027-01-01T00:39:06.675Z",
- "upcomingFetched": "2026-12-31T03:35:46.008Z",
+ "updated": "2027-01-01T07:41:01.923Z",
+ "upcomingFetched": "2027-01-01T07:41:01.923Z",
  "recentFetched": "2027-01-01T00:39:06.675Z",
  "matches": [
-  {
-   "id": "dota-093ad13ae4",
-   "at": "2026-12-23T14:30:00.000Z",
-   "a": {
-    "name": "Yellow Submarine",
-    "short": "YeS",
-    "logo": "https://api.citoapi.com/img/m/Ad3Em55c11qMMst1JTV_Gpky9glmOMbxVuYfFfRPYzIWQi4lEgrJbnLK0UapZrvUyzqSWmEL3TLi6j5TMUXl74xbE4XGeV5oaGHasFwfaTyVM8gepRjge04hRshlZMluk-WSy3lY_c4XxustwbYq9F6BOeTjr7HWGzqa1PycRjdqAoM.jpg"
-   },
-   "b": {
-    "name": "ggsel",
-    "short": "ggsel"
-   },
-   "sa": 2,
-   "sb": 0,
-   "status": "completed",
-   "event": "CIS Battle 5",
-   "bestOf": 3
-  },
-  {
-   "id": "dota-3521e9e700",
-   "at": "2026-12-23T14:43:41.644Z",
-   "a": {
-    "name": "LV United",
-    "short": "lv-united"
-   },
-   "b": {
-    "name": "Night Force",
-    "short": "night-force"
-   },
-   "sa": 0,
-   "sb": 2,
-   "status": "completed",
-   "event": "Destiny League 2026 Season 56",
-   "bestOf": 3
-  },
-  {
-   "id": "dota-df22e91c05",
-   "at": "2026-12-23T15:11:43.507Z",
-   "a": {
-    "name": "无敌的2014",
-    "short": "cito-7d3396abde"
-   },
-   "b": {
-    "name": "野狗的2014",
-    "short": "cito-d838d04d08"
-   },
-   "sa": 0,
-   "sb": 1,
-   "status": "completed",
-   "event": "破晓之峰联赛",
-   "bestOf": 1
-  },
-  {
-   "id": "dota-923b120029",
-   "at": "2026-12-23T15:20:09.937Z",
-   "a": {
-    "name": "Team kreeed",
-    "short": "team-kreeed"
-   },
-   "b": {
-    "name": "Team nirali",
-    "short": "team-nirali"
-   },
-   "sa": 1,
-   "sb": 0,
-   "status": "completed",
-   "event": "PARI Mixer Cup",
-   "bestOf": 1
-  },
   {
    "id": "dota-3e4e58a776",
    "at": "2026-12-23T16:00:00.000Z",
@@ -6833,6 +6764,77 @@
    "sb": null,
    "status": "upcoming",
    "event": "Ultras Dota Pro League 2026-2027 Season 61",
+   "bestOf": 3
+  },
+  {
+   "id": "dota-726cd3d7c5773efc",
+   "at": "2027-01-03T09:00:00.000Z",
+   "a": {
+    "name": "Team Spirit Academy",
+    "short": " TS.Ac",
+    "logo": "https://api.citoapi.com/img/m/AYEiVS4Rt8iPlKv2ZrNTtxONjZ_IZ3lpwc9W7fxRNJswepmd7MO3lcYZaDjw296mBczCDagToJRTAd6ZDqYTJj3cvACuH_Pv_j1o9gL1WLQ-_RphzpG6xQG4xqtPthda4Hepb5rD_zhaD2dLeNjR8RhW0tqYkCSmEdlVcWFIVb7uajg.webp"
+   },
+   "b": {
+    "name": "Troll Division",
+    "short": "troll-division"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Esports Pro Circuit Season 5",
+   "bestOf": 3
+  },
+  {
+   "id": "dota-526636dcb2237577",
+   "at": "2027-01-03T12:00:00.000Z",
+   "a": {
+    "name": "V",
+    "short": ""
+   },
+   "b": {
+    "name": "ECLIPSE",
+    "short": "eclipse"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Esports Pro Circuit Season 5",
+   "bestOf": 3
+  },
+  {
+   "id": "dota-9c5c41c322064b02",
+   "at": "2027-01-03T15:00:00.000Z",
+   "a": {
+    "name": "potn9ki",
+    "short": "potn9ki",
+    "logo": "https://api.citoapi.com/img/m/AQRLnx41aLo5znWwx8Em_Owl5yr9zrrB3q_o01INwK32-BbREwMG3MO2yaeoVavz15VqgzxJTDhaen81fY86kVV9oFQ_pEBSiqcscW9-UQ.webp"
+   },
+   "b": {
+    "name": "ECLIPSE",
+    "short": "eclipse"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Esports Pro Circuit Season 5",
+   "bestOf": 3
+  },
+  {
+   "id": "dota-bcf8188039bf8888",
+   "at": "2027-01-03T18:00:00.000Z",
+   "a": {
+    "name": "potn9ki",
+    "short": "potn9ki",
+    "logo": "https://api.citoapi.com/img/m/AQRLnx41aLo5znWwx8Em_Owl5yr9zrrB3q_o01INwK32-BbREwMG3MO2yaeoVavz15VqgzxJTDhaen81fY86kVV9oFQ_pEBSiqcscW9-UQ.webp"
+   },
+   "b": {
+    "name": "Troll Division",
+    "short": "troll-division"
+   },
+   "sa": null,
+   "sb": null,
+   "status": "upcoming",
+   "event": "Esports Pro Circuit Season 5",
    "bestOf": 3
   }
  ]
