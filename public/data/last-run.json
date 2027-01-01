@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T11:37:47.773Z",
+ "at": "2027-01-01T00:39:06.675Z",
  "leagues": {
   "cdl": {
    "ok": true,
@@ -100,7 +100,6 @@
         "lastSyncedAt",
         "map_started_at",
         "draft_completed_at",
-        "draft_observed_at",
         "radiantScore",
         "direScore",
         "radiantWin",
